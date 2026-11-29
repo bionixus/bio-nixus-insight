@@ -1020,6 +1020,16 @@ const en: Record<string, MarketResearchCountryContent> = {
         answer:
           'Screeners separate citizen, resident expatriate, and medical-tourism or cross-border referral flows because reimbursement routes differ materially across those cohorts. Arabic and English instruments share a harmonised code frame; moderators use Gulf dialect where qualitative depth requires it. Outputs roll up to portfolio governance while preserving emirate, insurer, or ministry context that changes access recommendations.',
       },
+      {
+        question: 'How do GCC market research programmes support IQVIA or syndicated audit users?',
+        answer:
+          'National prescription and hospital audits answer category trend; they rarely explain why a brand loses at a named Saudi MOH hospital, a Dubai insurer network, or an HMC committee. BioNixus layers account-level procurement, pharmacy, and primary HCP and payer modules on top of syndicated feeds so GCC affiliates defend forecasts with traceable local evidence rather than extrapolated Gulf averages.',
+      },
+      {
+        question: 'What triggers a GCC multi-country refresh mid-launch?',
+        answer:
+          'NUPCO award cycles, EDE or SFDA repricing, UAE insurer formulary resets, and Ramadan seasonal supply patterns routinely invalidate an early GCC read. BioNixus runs event-triggered tracker waves on harmonised cores so portfolio committees update sequencing without rebuilding instruments from zero.',
+      },
     ],
     relatedLinks: [
       { to: '/gcc-pharma-market-report-2026', label: 'GCC pharmaceutical market 2026: size, companies, outlook' },
@@ -1049,6 +1059,7 @@ const en: Record<string, MarketResearchCountryContent> = {
         'Payer models diverge: Saudi Arabia combines a government-funded majority with fast-growing mandatory private insurance; the UAE is insurance-funded with mandatory cover in Abu Dhabi and Dubai; Qatar and Kuwait are predominantly single-payer ministry systems with expanding private segments; Oman and Bahrain remain government-dominated.',
         'Specialist care is concentrated in a small number of tertiary centres — KFSH&RC and the National Guard system in Saudi Arabia, Cleveland Clinic Abu Dhabi and SEHA in the UAE, Hamad Medical Corporation and Sidra in Qatar — so account-level research reaches most of the relevant demand for oncology, immunology, and rare disease in each country.',
         'Retail pharmacy is consolidating around large chains (Nahdi and Al-Dawaa in Saudi Arabia, Life and Aster in the UAE), and e-pharmacy is growing fastest in the UAE and Saudi Arabia, which changes how consumer-health and chronic-therapy research should be sampled.',
+        'Cross-border patient flows — especially into Dubai and Abu Dhabi private corridors and out of smaller Gulf states seeking tertiary care — distort national denominators when research assumes citizens only. GCC programmes segment by country of residence and treating emirate so sizing models do not treat a Dubai procedure volume as uniformly replicable in Manama or Muscat.',
       ],
     },
     services: {

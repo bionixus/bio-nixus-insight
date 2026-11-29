@@ -58,6 +58,21 @@ const faqItems = [
     answer:
       'Yes. US modules can run with comparable cells in the UK, EU5 (Germany, France, Italy, Spain), Brazil, Saudi Arabia, and UAE — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'What should US affiliates measure before an IRA or PBM pricing workshop?',
+    answer:
+      'Briefs should separate Medicare-exposed volume from commercially insured corridors, map which PBM medical directors control prior authorization for your MOA, and capture community IDN P&T sequencing — not only AMC KOL sentiment. BioNixus pairs payer depth interviews with structured HCP surveys so rebate and formulary assumptions in the model trace to named accounts rather than national audit trends.',
+  },
+  {
+    question: 'How does BioNixus recruit scarce US specialties without vanity sample sizes?',
+    answer:
+      'We validate treater pools against NCI centre rosters, society directories, and IDN affiliation data before quoting n counts. Rare disease and cell-therapy programmes default to qualitative depth at named centres when the treater universe is finite, then layer quant only where screening confirms reachable incidence — avoiding studies that report precision on unreachable specialists.',
+  },
+  {
+    question: 'When should US teams brief BioNixus instead of expanding syndicated dashboard licenses?',
+    answer:
+      'When the decision is account-level — which Southeast IDN blocks your GLP-1 step therapy, which community cardiologist cohort drives persistence, or which PBM rebate scenario survives medical director review — primary fieldwork answers what claims feeds smooth over. Affiliates keep IQVIA or NielsenIQ for national trend lines and add BioNixus for the “why we are losing” module ahead of launch or access committee.',
+  },
 ];
 
 const jsonLd = [
@@ -83,7 +98,7 @@ const jsonLd = [
     url: `https://www.bionixus.com${canonicalPath}`,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-27',
+    dateModified: '2026-11-29',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: {
       '@type': 'Organization',
@@ -178,6 +193,7 @@ export default function HealthcareMarketResearchUsa() {
           { href: '#methodology', label: 'Methodology' },
           { href: '#access', label: 'FDA · CMS · IRA' },
           { href: '#syndicated-vs-primary', label: 'Syndicated vs primary' },
+          { href: '#us-planning-checklist', label: 'Planning checklist' },
           { href: `#${faqSectionId}`, label: 'FAQ' },
         ]}
         faq={{
@@ -368,6 +384,54 @@ export default function HealthcareMarketResearchUsa() {
               Typical US primary programmes run 3–4 weeks for focused HCP waves and 6–10 weeks for mixed-method access
               work including PBM interviews. Custom research from $10,000 to $60,000. Proposal turnaround is typically 48 hours once objectives,
               audience, and geography are defined.
+            </p>
+          </div>
+        </ReportPremiumSection>
+
+        <ReportPremiumSection
+          id="us-planning-checklist"
+          title="US healthcare market research planning checklist"
+          countryName="United States"
+          marketSlug="usa"
+        >
+          <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <p>
+              Affiliate teams get the fastest US proposals when the brief names one decision, the payer or account
+              archetype that owns it, and whether Medicare, Medicaid managed care, or commercial PBM corridors dominate
+              exposure. A checklist reduces rework before IRB and sampling calendars are committed.
+            </p>
+            <ul className="list-disc pl-5 space-y-2 text-sm">
+              <li>
+                <strong className="text-foreground">Decision gate:</strong> formulary placement, KOL prioritization, IRA
+                scenario, launch sequencing, or messaging test — one primary outcome per wave.
+              </li>
+              <li>
+                <strong className="text-foreground">Audience map:</strong> AMC vs community IDN vs independent practice;
+                which PBM medical directors and hospital P&T chairs control access for your MOA.
+              </li>
+              <li>
+                <strong className="text-foreground">Geography:</strong> national cut vs priority CBSAs (Northeast corridor,
+                Texas IDNs, West Coast AMC networks) when account density drives the forecast.
+              </li>
+              <li>
+                <strong className="text-foreground">Syndicated complement:</strong> which IQVIA, Clarivate, or IRI feed
+                already sizes the category so primary work does not duplicate national trend reporting.
+              </li>
+              <li>
+                <strong className="text-foreground">Compliance path:</strong> IRB reliance vs single-site, HIPAA business
+                associate needs, and whether patient modules require documented consent workflows.
+              </li>
+            </ul>
+            <p>
+              Email{' '}
+              <a href="mailto:admin@bionixus.com" className="text-primary font-medium hover:underline">
+                admin@bionixus.com
+              </a>{' '}
+              or call{' '}
+              <a href="tel:+18884655557" className="text-primary font-medium hover:underline">
+                +1 888 465 5557
+              </a>{' '}
+              with this checklist complete — scoped US proposals typically return within 48 hours.
             </p>
           </div>
         </ReportPremiumSection>
