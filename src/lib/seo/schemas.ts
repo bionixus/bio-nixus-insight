@@ -1,5 +1,11 @@
 import type { CountryConfig } from '@/lib/constants/countries';
 import type { SiteVideo } from '@/data/videos';
+import {
+  GERMANY_HUB_DESCRIPTION,
+  GERMANY_HUB_FAQS,
+  GERMANY_HUB_TITLE,
+  GERMANY_HUB_URL,
+} from '@/data/germanyHubCopy';
 import { ORG_AREA_SERVED, buildCanonicalOrganization } from '@/lib/seo/organization';
 import { getHealthcareHubCompaniesCopy } from '@/data/healthcareHubCompaniesCopy';
 
@@ -104,7 +110,78 @@ export function buildHubPageSchemas(faqItems: { question: string; answer: string
   ];
 }
 
+/**
+ * Packed Germany hub graph. dateModified is omitted on purpose: it is set to the
+ * merge date later, and must not be today's date or 30 Nov 2026.
+ */
+export function buildGermanyHubJsonLd(
+  faqItems: ReadonlyArray<{ question: string; answer: string }> = GERMANY_HUB_FAQS,
+) {
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebPage',
+        '@id': `${GERMANY_HUB_URL}#webpage`,
+        url: GERMANY_HUB_URL,
+        name: GERMANY_HUB_TITLE,
+        description: GERMANY_HUB_DESCRIPTION,
+        inLanguage: 'en',
+        isPartOf: { '@id': 'https://www.bionixus.com/#website' },
+        about: { '@id': `${GERMANY_HUB_URL}#service` },
+      },
+      {
+        '@type': 'Service',
+        '@id': `${GERMANY_HUB_URL}#service`,
+        name: 'Healthcare market research in Germany',
+        serviceType: 'Healthcare and pharmaceutical market research',
+        provider: {
+          '@type': 'Organization',
+          '@id': 'https://www.bionixus.com/#organization',
+          name: 'BioNixus',
+          foundingDate: '2012',
+        },
+        areaServed: { '@type': 'Country', name: 'Germany' },
+        offers: {
+          '@type': 'Offer',
+          priceSpecification: {
+            '@type': 'PriceSpecification',
+            minPrice: 10000,
+            maxPrice: 60000,
+            priceCurrency: 'USD',
+          },
+          description: 'Custom projects only; scoped per brief.',
+        },
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.bionixus.com/' },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Healthcare Market Research',
+            item: 'https://www.bionixus.com/healthcare-market-research',
+          },
+          { '@type': 'ListItem', position: 3, name: 'Germany', item: GERMANY_HUB_URL },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        mainEntity: faqItems.map((item) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: { '@type': 'Answer', text: item.answer },
+        })),
+      },
+    ],
+  };
+}
+
 export function buildCountryPageSchemas(config: CountryConfig) {
+  if (config.slug === 'germany') {
+    return [buildGermanyHubJsonLd(config.faqQuestions)];
+  }
   const pageUrl = `${BASE_URL}/healthcare-market-research/${config.slug}`;
   const hubCompaniesCopy = getHealthcareHubCompaniesCopy(config.slug);
   const serviceSchema =

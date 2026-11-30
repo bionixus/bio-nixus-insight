@@ -1,9 +1,12 @@
+import type { ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { cn } from '@/lib/utils';
 
 interface FAQItem {
   question: string;
   answer: string;
+  /** Replace exact phrases in `answer` with internal links. JSON-LD stays plain text. */
+  answerLinks?: ReadonlyArray<{ phrase: string; to: string }>;
 }
 
 type FAQSectionProps = {
@@ -14,6 +17,46 @@ type FAQSectionProps = {
   className?: string;
   premium?: boolean;
 };
+
+function AnswerBody({ item }: { item: FAQItem }) {
+  if (item.answer.includes('See the 2026 ranking.')) {
+    return (
+      <>
+        {item.answer.replace('See the 2026 ranking.', '')}
+        See the{' '}
+        <Link
+          to="/insights/top-healthcare-market-research-companies-uae-2026"
+          className="text-primary font-medium hover:underline"
+        >
+          2026 ranking
+        </Link>
+        .
+      </>
+    );
+  }
+
+  if (!item.answerLinks?.length) return <>{item.answer}</>;
+
+  const hits = item.answerLinks
+    .map((link) => ({ ...link, index: item.answer.indexOf(link.phrase) }))
+    .filter((link) => link.index >= 0)
+    .sort((a, b) => a.index - b.index);
+
+  const nodes: ReactNode[] = [];
+  let cursor = 0;
+  hits.forEach((hit) => {
+    if (hit.index < cursor) return;
+    if (hit.index > cursor) nodes.push(item.answer.slice(cursor, hit.index));
+    nodes.push(
+      <Link key={`${hit.to}-${hit.index}`} to={hit.to} className="text-primary font-medium hover:underline">
+        {hit.phrase}
+      </Link>,
+    );
+    cursor = hit.index + hit.phrase.length;
+  });
+  if (cursor < item.answer.length) nodes.push(item.answer.slice(cursor));
+  return <>{nodes}</>;
+}
 
 export function FAQSection({ items, title, sectionId = 'faq', className, premium = false }: FAQSectionProps) {
   return (
@@ -56,21 +99,7 @@ export function FAQSection({ items, title, sectionId = 'faq', className, premium
                 }
               >
                 <p>
-                  {item.answer.includes('See the 2026 ranking.') ? (
-                    <>
-                      {item.answer.replace('See the 2026 ranking.', '')}
-                      See the{' '}
-                      <Link
-                        to="/insights/top-healthcare-market-research-companies-uae-2026"
-                        className="text-primary font-medium hover:underline"
-                      >
-                        2026 ranking
-                      </Link>
-                      .
-                    </>
-                  ) : (
-                    item.answer
-                  )}
+                  <AnswerBody item={item} />
                 </p>
               </div>
             </details>

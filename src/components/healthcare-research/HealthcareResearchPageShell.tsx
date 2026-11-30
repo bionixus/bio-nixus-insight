@@ -30,6 +30,7 @@ type HealthcareResearchPageShellProps = {
     marketSlug?: string;
     therapySlug?: string;
     metaLinks?: ReactNode;
+    leadSlot?: ReactNode;
   };
   tocItems?: { href: string; label: string }[];
   faq?: {
@@ -70,6 +71,7 @@ export function HealthcareResearchPageShell({
           stats={hero.stats}
           statsCaption={hero.statsCaption ?? ''}
           breadcrumbs={breadcrumbs}
+          leadSlot={hero.leadSlot}
         />
 
         {tocItems?.length ? <DirectoryJumpNav items={tocItems} /> : null}

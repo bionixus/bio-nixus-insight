@@ -9,12 +9,21 @@ type CountryMarketReferenceGuideProps = {
   region: CountryRegion;
 };
 
+function withoutEmDash(text: string, countrySlug: string): string {
+  if (countrySlug !== 'germany') return text;
+  return text.replace(/\s*—\s*/g, ', ').replace(/—/g, ', ');
+}
+
 export function CountryMarketReferenceGuide({
   countryName,
   countrySlug,
   region,
 }: CountryMarketReferenceGuideProps) {
-  const sections = buildCountryMarketReferenceSections(countryName, countrySlug, region);
+  const sections = buildCountryMarketReferenceSections(countryName, countrySlug, region).map((section) => ({
+    ...section,
+    title: withoutEmDash(section.title, countrySlug),
+    paragraphs: section.paragraphs.map((paragraph) => withoutEmDash(paragraph, countrySlug)),
+  }));
   const insertBandAfterIndex = Math.min(4, Math.max(2, Math.floor(sections.length / 2)));
 
   return (
@@ -60,7 +69,10 @@ export function CountryMarketReferenceGuide({
                   <ReferenceConversionBand
                     title={`Talk with BioNixus about ${countryName}`}
                     body="Bring your launch archetype, access thesis, or lifecycle defense scenario. We respond with a structured methodology map, indicative timelines, and the evidence modules that most efficiently reduce uncertainty for your affiliate and global governance stakeholders."
-                    contextLine="Typical replies within one business day — NDA-supported discussions available."
+                    contextLine={withoutEmDash(
+                      'Typical replies within one business day — NDA-supported discussions available.',
+                      countrySlug,
+                    )}
                   />
                 </div>
               ) : null}
