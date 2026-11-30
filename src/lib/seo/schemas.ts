@@ -1,6 +1,7 @@
 import type { CountryConfig } from '@/lib/constants/countries';
 import type { SiteVideo } from '@/data/videos';
 import {
+  GERMANY_HUB_DATE_MODIFIED,
   GERMANY_HUB_DESCRIPTION,
   GERMANY_HUB_FAQS,
   GERMANY_HUB_TITLE,
@@ -111,8 +112,8 @@ export function buildHubPageSchemas(faqItems: { question: string; answer: string
 }
 
 /**
- * Packed Germany hub graph. dateModified is omitted on purpose: it is set to the
- * merge date later, and must not be today's date or 30 Nov 2026.
+ * Packed Germany hub graph. WebPage.dateModified is the 2026-11-30 merge date
+ * (ISO date only). Service, BreadcrumbList, and FAQPage do not include it.
  */
 export function buildGermanyHubJsonLd(
   faqItems: ReadonlyArray<{ question: string; answer: string }> = GERMANY_HUB_FAQS,
@@ -126,6 +127,7 @@ export function buildGermanyHubJsonLd(
         url: GERMANY_HUB_URL,
         name: GERMANY_HUB_TITLE,
         description: GERMANY_HUB_DESCRIPTION,
+        dateModified: GERMANY_HUB_DATE_MODIFIED,
         inLanguage: 'en',
         isPartOf: { '@id': 'https://www.bionixus.com/#website' },
         about: { '@id': `${GERMANY_HUB_URL}#service` },

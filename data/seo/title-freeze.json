@@ -474,6 +474,13 @@
       "frozenAt": "2026-10-04",
       "override": null
     },
+    "/healthcare-market-research/germany": {
+      "frozenAt": "2026-11-30",
+      "override": {
+        "title": "Market Research Germany: Pharma & Healthcare | BioNixus",
+        "description": "Healthcare market research in Germany: physician, payer and hospital fieldwork for AMNOG and G-BA decisions. 127 studies in 2026. Proposal in 48 hours."
+      }
+    },
     "/healthcare-market-research/kuwait": {
       "impressions": 258,
       "frozenAt": "2026-10-04",

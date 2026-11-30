@@ -3,6 +3,7 @@ import { HelmetProvider } from 'react-helmet-async';
 import { render } from '@/entry-server';
 import { getCtrSeo } from '@/data/ctr-seo-overrides';
 import {
+  GERMANY_HUB_DATE_MODIFIED,
   GERMANY_HUB_DESCRIPTION,
   GERMANY_HUB_FAQS,
   GERMANY_HUB_H1,
@@ -106,10 +107,9 @@ describe('Germany healthcare hub recovery 30 Nov 2026', () => {
     expect(html).not.toContain('rare-diseases market research');
   });
 
-  it('emits the packed graph without dateModified and keeps competitor names out of the page', () => {
+  it('sets WebPage dateModified to the merge date and keeps competitor names out of the page', () => {
     const graph = buildGermanyHubJsonLd();
     const serialized = JSON.stringify(graph);
-    expect(serialized).not.toContain('dateModified');
     expect(serialized).not.toContain('—');
     expect(graph['@graph'].map((node) => node['@type'])).toEqual([
       'WebPage',
@@ -117,6 +117,14 @@ describe('Germany healthcare hub recovery 30 Nov 2026', () => {
       'BreadcrumbList',
       'FAQPage',
     ]);
+    const webPage = graph['@graph'].find((node) => node['@type'] === 'WebPage') as { dateModified?: string };
+    expect(webPage.dateModified).toBe(GERMANY_HUB_DATE_MODIFIED);
+    expect(GERMANY_HUB_DATE_MODIFIED).toBe('2026-11-30');
+    for (const node of graph['@graph']) {
+      if (node['@type'] === 'WebPage') continue;
+      expect(node).not.toHaveProperty('dateModified');
+    }
+    expect(serialized.match(/"dateModified"/g)).toEqual(['"dateModified"']);
     const faq = graph['@graph'].find((node) => node['@type'] === 'FAQPage') as {
       mainEntity: Array<{ name: string; acceptedAnswer: { text: string } }>;
     };
@@ -125,7 +133,8 @@ describe('Germany healthcare hub recovery 30 Nov 2026', () => {
     expect(buildCountryPageSchemas(COUNTRY_CONFIGS.germany)).toEqual([graph]);
     expect(head).toContain('"@type":"FAQPage"');
     expect(head).toContain('Healthcare market research in Germany');
-    expect(head).not.toContain('dateModified');
+    expect(head).toContain('"dateModified":"2026-11-30"');
+    expect(head.match(/dateModified/g)).toEqual(['dateModified']);
     expect(html).not.toMatch(/\b(Ipsos|IQVIA|Kantar|GfK)\b/);
     const packed = [GERMANY_HUB_TITLE, GERMANY_HUB_DESCRIPTION, GERMANY_HUB_H1, ...GERMANY_HUB_FAQS.flatMap((item) => [item.question, item.answer])].join('\n');
     expect(packed).not.toMatch(/\b(best|leading|top|#1|independent)\b/i);
