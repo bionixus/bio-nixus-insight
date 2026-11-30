@@ -1,4 +1,10 @@
 import {
+  GERMANY_HUB_DESCRIPTION,
+  GERMANY_HUB_FAQS,
+  GERMANY_HUB_H1,
+  GERMANY_HUB_TITLE,
+} from '@/data/germanyHubCopy';
+import {
   KSA_HUB_COMPANIES_COPY,
   UAE_HUB_COMPANIES_COPY,
 } from '@/data/healthcareHubCompaniesCopy';
@@ -671,38 +677,22 @@ export const COUNTRY_CONFIGS: Record<string, CountryConfig> = {
     name: 'Germany',
     slug: 'germany',
     region: 'europe',
-    metaSuffix: 'Germany pharmaceutical market research with AMNOG and G-BA HTA context.',
-    metaTitle: 'Healthcare Market Research Germany | AMNOG & G-BA | BioNixus',
-    metaDescription:
-      'Pharmaceutical market research in Germany: AMNOG-aware physician and payer evidence, hospital stakeholder access, and HTA-aligned study design for launch.',
-    ogDescription:
-      'BioNixus delivers pharmaceutical market research in Germany with AMNOG and G-BA context, multilingual fieldwork, and decision-focused outputs.',
-    h1: 'Pharmaceutical Market Research in Germany',
+    metaSuffix: 'Germany healthcare market research with AMNOG and G-BA fieldwork.',
+    metaTitle: GERMANY_HUB_TITLE,
+    metaDescription: GERMANY_HUB_DESCRIPTION,
+    ogDescription: GERMANY_HUB_DESCRIPTION,
+    h1: GERMANY_HUB_H1,
     relatedCountries: ['uk', 'europe', 'france'],
     relatedTherapies: ['oncology', 'immunology', 'biologics', 'rare-diseases'],
     keyStats: [
-      { label: 'Pharma Market Size', value: '$70B+ annually' },
+      { label: 'Founded', value: '2012' },
+      { label: 'Clients in 48 countries', value: '118' },
+      { label: 'Studies in 2026', value: '127' },
       { label: 'Key Bodies', value: 'BfArM / G-BA / AMNOG' },
       { label: 'Language Coverage', value: 'German–English fieldwork' },
       { label: 'Research Focus', value: 'HTA and hospital access' },
     ],
-    faqQuestions: [
-      {
-        question: 'How does BioNixus support pharmaceutical market research in Germany?',
-        answer:
-          'BioNixus designs Germany studies around AMNOG benefit assessment realities, hospital formulary behaviour, and specialist adoption patterns with outputs mapped to launch and access decisions.',
-      },
-      {
-        question: 'Which methods work best for Germany pharma insight?',
-        answer:
-          'Mixed quant–qual designs are common: structured physician surveys for confidence, plus qualitative depth on evidence interpretation and access barriers.',
-      },
-      {
-        question: 'Can Germany modules integrate with wider European programmes?',
-        answer:
-          'Yes. Harmonised EU instruments with Germany-specific HTA modules support regional portfolio planning.',
-      },
-    ],
+    faqQuestions: GERMANY_HUB_FAQS.map((item) => ({ question: item.question, answer: item.answer })),
   },
   france: {
     name: 'France',

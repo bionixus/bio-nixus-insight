@@ -59,6 +59,8 @@ type ReportPremiumHeroProps = {
   /** Optional real photography; falls back to programmatic SVG visual. */
   heroImage?: MediaFigure;
   breadcrumbs?: DirectoryBreadcrumb[];
+  /** Replaces the default sample-PDF gate. Used when this page must not offer a lead magnet. */
+  leadSlot?: ReactNode;
 };
 
 export function ReportPremiumHero({
@@ -75,6 +77,7 @@ export function ReportPremiumHero({
   statsCaption = 'Market sizing: BioNixus market analysis, 2026.',
   heroImage,
   breadcrumbs,
+  leadSlot,
 }: ReportPremiumHeroProps) {
   const heroRef = useScrollReveal<HTMLElement>({ stagger: 90, threshold: 0.08 });
   const whitePaper = getMarketReportWhitePaperForPath(config.canonicalPath);
@@ -121,16 +124,18 @@ export function ReportPremiumHero({
             <ReportEarlyCtaBar config={config} className="sr sr-up mb-8" tone="on-dark" />
 
             <div className="premium-card p-5 md:p-6 sr sr-up">
-              <ConversionCTA
-                variant="gated-asset"
-                reportName={countrySample?.reportName ?? whitePaper?.title ?? 'GCC Healthcare Market Report 2026'}
-                pdfPath={countrySample?.pdfPath ?? whitePaper?.htmlPath ?? '/downloads/gcc-pharma-medtech-databook-2026-sample.pdf'}
-                headline={countrySample ? undefined : whitePaper ? `Download the ${whitePaper.title}` : undefined}
-                buttonLabel={whitePaper && !countrySample ? 'Get the full report' : undefined}
-                submitLabel={whitePaper && !countrySample ? 'Get the full report' : undefined}
-                ctaId={`${config.canonicalPath.replace(/[^a-z0-9]+/gi, '_')}_hero_gated`}
-                ctaLocation="report_hero"
-              />
+              {leadSlot ?? (
+                <ConversionCTA
+                  variant="gated-asset"
+                  reportName={countrySample?.reportName ?? whitePaper?.title ?? 'GCC Healthcare Market Report 2026'}
+                  pdfPath={countrySample?.pdfPath ?? whitePaper?.htmlPath ?? '/downloads/gcc-pharma-medtech-databook-2026-sample.pdf'}
+                  headline={countrySample ? undefined : whitePaper ? `Download the ${whitePaper.title}` : undefined}
+                  buttonLabel={whitePaper && !countrySample ? 'Get the full report' : undefined}
+                  submitLabel={whitePaper && !countrySample ? 'Get the full report' : undefined}
+                  ctaId={`${config.canonicalPath.replace(/[^a-z0-9]+/gi, '_')}_hero_gated`}
+                  ctaLocation="report_hero"
+                />
+              )}
             </div>
           </div>
 

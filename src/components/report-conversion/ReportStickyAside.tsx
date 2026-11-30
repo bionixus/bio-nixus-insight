@@ -77,7 +77,9 @@ export function ReportStickyAside({ config, tocItems }: ReportStickyAsideProps) 
         <Link to="/services" className="font-medium text-primary hover:underline">
           Services overview
         </Link>
-        {config.routingHint ? ` — ${config.routingHint}` : null}
+        {config.routingHint
+          ? `${config.canonicalPath === '/healthcare-market-research/germany' ? ': ' : ' — '}${config.routingHint}`
+          : null}
       </p>
     </aside>
   );

@@ -1,13 +1,21 @@
 import { Link } from 'react-router-dom';
+import { therapyDisplayLabel } from '@/data/therapyDisplayLabels';
 import { COUNTRY_CONFIGS } from '@/lib/constants/countries';
 
 interface RelatedPagesProps {
   currentSlug: string;
   relatedCountries: string[];
   relatedTherapies: string[];
+  /** Display labels such as "Rare diseases" instead of the URL slug. */
+  useTherapyDisplayLabels?: boolean;
 }
 
-export function RelatedPages({ currentSlug, relatedCountries, relatedTherapies }: RelatedPagesProps) {
+export function RelatedPages({
+  currentSlug,
+  relatedCountries,
+  relatedTherapies,
+  useTherapyDisplayLabels = false,
+}: RelatedPagesProps) {
   return (
     <section className="py-12 bg-muted/30">
       <div className="container-wide max-w-6xl mx-auto">
@@ -46,9 +54,9 @@ export function RelatedPages({ currentSlug, relatedCountries, relatedTherapies }
                 <Link
                   key={therapy}
                   to={`/healthcare-market-research/therapy/${therapy}`}
-                  className="px-4 py-2 rounded-full border border-border bg-background text-sm text-foreground hover:border-primary/40 transition-colors capitalize"
+                  className={`px-4 py-2 rounded-full border border-border bg-background text-sm text-foreground hover:border-primary/40 transition-colors${useTherapyDisplayLabels ? '' : ' capitalize'}`}
                 >
-                  {therapy} market research
+                  {useTherapyDisplayLabels ? therapyDisplayLabel(therapy) : `${therapy} market research`}
                 </Link>
               ))}
             </div>

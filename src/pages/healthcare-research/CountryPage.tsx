@@ -20,7 +20,15 @@ import {
 } from '@/data/countryKeywordPages';
 import { SAUDI_ARABIA_COUNTRY_HUB_ENRICHMENT } from '@/data/saudiArabiaCountryHubEnrichment';
 import { getEditorialAuthorForCountrySlug } from '@/data/editorialAuthors';
+import { GERMANY_HUB_PROOF_STRIP, GERMANY_MARKET_REPORT_FAQ_LINKS } from '@/data/germanyHubCopy';
 import { getHealthcareHubCompaniesCopy } from '@/data/healthcareHubCompaniesCopy';
+import { therapyDisplayLabel } from '@/data/therapyDisplayLabels';
+import { getCtrSeo } from '@/data/ctr-seo-overrides';
+import {
+  GermanyHubOpener,
+  GermanyHubReportLinks,
+  GermanyHubServices,
+} from '@/pages/healthcare-research/GermanyHubSections';
 
 /**
  * Hub-and-spoke triad: /healthcare-market-research/{slug} ↔ /pharmaceutical-companies-{slug} ↔
@@ -212,25 +220,35 @@ export default function CountryPage() {
       ? (data.countryContent as Record<string, unknown>)
       : null;
 
+  const isGermany = config.slug === 'germany';
   const hubCompaniesCopy = getHealthcareHubCompaniesCopy(config.slug);
-  const baseFaqItems =
-    Array.isArray(countryContent?.faq) && countryContent.faq.length > 0
+  const baseFaqItems = isGermany
+    ? config.faqQuestions
+    : Array.isArray(countryContent?.faq) && countryContent.faq.length > 0
       ? (countryContent.faq as { question: string; answer: string }[])
       : config.faqQuestions.length > 0
         ? config.faqQuestions
         : buildCountryFaqFallback(config);
-  const faqItems = hubCompaniesCopy
-    ? [
-        { question: hubCompaniesCopy.faqQuestion, answer: hubCompaniesCopy.faqAnswer },
-        ...baseFaqItems.filter((item) => item.question !== hubCompaniesCopy.faqQuestion),
-      ]
-    : baseFaqItems;
+  const faqItems = isGermany
+    ? config.faqQuestions.map((item) =>
+        item.question === 'Do you sell Germany market size reports?'
+          ? { ...item, answerLinks: GERMANY_MARKET_REPORT_FAQ_LINKS }
+          : item,
+      )
+    : hubCompaniesCopy
+      ? [
+          { question: hubCompaniesCopy.faqQuestion, answer: hubCompaniesCopy.faqAnswer },
+          ...baseFaqItems.filter((item) => item.question !== hubCompaniesCopy.faqQuestion),
+        ]
+      : baseFaqItems;
   const evidenceSafeStats = buildEvidenceSafeStats(config);
-  const heroHeading = hubCompaniesCopy
-    ? hubCompaniesCopy.h1
-    : typeof countryContent?.title === 'string' && countryContent.title.length > 0
-      ? countryContent.title
-      : config.h1;
+  const heroHeading = isGermany
+    ? config.h1
+    : hubCompaniesCopy
+      ? hubCompaniesCopy.h1
+      : typeof countryContent?.title === 'string' && countryContent.title.length > 0
+        ? countryContent.title
+        : config.h1;
   const marketOverview =
     countryContent?.marketOverview && typeof countryContent.marketOverview === 'object'
       ? (countryContent.marketOverview as Record<string, unknown>)
@@ -263,17 +281,21 @@ export default function CountryPage() {
       : evidenceSafeStats.slice(0, 3).map((stat) => ({ value: stat.value, label: stat.label }));
   const faqSectionId = `healthcare-mr-country-${config.slug}-faq`;
   const countryAuthor = getEditorialAuthorForCountrySlug(config.slug);
+  const ctrSeo = getCtrSeo(`/healthcare-market-research/${config.slug}`);
 
   return (
     <>
       <SEOHead
-        title={config.metaTitle ?? `Healthcare Market Research in ${config.name} | BioNixus`}
+        title={ctrSeo?.title ?? config.metaTitle ?? `Healthcare Market Research in ${config.name} | BioNixus`}
         description={
+          ctrSeo?.description ??
           config.metaDescription ??
           `Healthcare & pharmaceutical market research in ${config.name}: physician, payer & hospital evidence for launch and access. Proposal in 24 hours.`
         }
         canonical={`/healthcare-market-research/${config.slug}`}
         jsonLd={buildCountryPageSchemas(config)}
+        exactMeta={Boolean(ctrSeo)}
+        ogImageAlt={isGermany ? 'BioNixus healthcare and pharmaceutical market research' : undefined}
       />
 
       <HealthcareResearchPageShell
@@ -289,7 +311,13 @@ export default function CountryPage() {
           countryName: config.name,
           marketSlug: config.slug,
           stats: heroStats,
-          statsCaption: config.slug === 'united-states' ? 'Healthcare sizing: CMS NHE projections 2025–34 (June 2026).' : '',
+          statsCaption:
+            config.slug === 'germany'
+              ? GERMANY_HUB_PROOF_STRIP
+              : config.slug === 'united-states'
+                ? 'Healthcare sizing: CMS NHE projections 2025–34 (June 2026).'
+                : '',
+          leadSlot: isGermany ? <GermanyHubReportLinks /> : undefined,
           badges:
             config.slug === 'united-states'
               ? ['Published by BioNixus', 'Updated September 2026', 'CMS NHE 2026', countryAuthor ? `By ${countryAuthor.name}` : ''].filter(
@@ -298,7 +326,9 @@ export default function CountryPage() {
               : countryAuthor
                 ? [`By ${countryAuthor.name}`]
                 : undefined,
-          description: (
+          description: isGermany ? (
+            <GermanyHubOpener />
+          ) : (
             <p>
               {config.slug === 'united-arab-emirates' ? (
                 <>
@@ -398,10 +428,14 @@ export default function CountryPage() {
         ]}
         faq={{
           sectionId: faqSectionId,
-          title: hubCompaniesCopy?.faqQuestion ?? `Frequently Asked Questions About Pharmaceutical Research in ${config.name}`,
+          title: isGermany
+            ? 'Frequently asked questions'
+            : hubCompaniesCopy?.faqQuestion ?? `Frequently Asked Questions About Pharmaceutical Research in ${config.name}`,
           items: faqItems,
         }}
       >
+        {isGermany ? <GermanyHubServices /> : null}
+
         {geoCluster ? (
           <div className="mb-8">
             <GeoMarketClusterCallout cluster={geoCluster} variant={geoClusterVariant} />
@@ -642,9 +676,9 @@ export default function CountryPage() {
               <Link
                 key={therapy}
                 to={`/healthcare-market-research/therapy/${therapy}`}
-                className="px-4 py-2 rounded-full border border-border bg-background text-sm capitalize hover:border-primary/40 transition-colors"
+                className={`px-4 py-2 rounded-full border border-border bg-background text-sm hover:border-primary/40 transition-colors${isGermany ? '' : ' capitalize'}`}
               >
-                {therapy} market research
+                {isGermany ? therapyDisplayLabel(therapy) : `${therapy} market research`}
               </Link>
             ))}
             {config.slug === 'egypt' && (
@@ -1140,6 +1174,7 @@ export default function CountryPage() {
         currentSlug={config.slug}
         relatedCountries={config.relatedCountries}
         relatedTherapies={config.relatedTherapies}
+        useTherapyDisplayLabels={isGermany}
       />
       </HealthcareResearchPageShell>
     </>
