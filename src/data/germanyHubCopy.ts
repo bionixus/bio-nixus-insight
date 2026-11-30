@@ -1,7 +1,10 @@
 /**
  * Paste-ready recovery copy for /healthcare-market-research/germany (30 Nov 2026).
- * dateModified is intentionally omitted until merge day.
+ * WebPage dateModified is the recovery merge date, ISO date only.
  */
+
+/** Merge date of the Germany hub recovery (PR #383). WebPage JSON-LD only. */
+export const GERMANY_HUB_DATE_MODIFIED = '2026-11-30';
 
 export const GERMANY_HUB_PATH = '/healthcare-market-research/germany';
 export const GERMANY_HUB_URL = 'https://www.bionixus.com/healthcare-market-research/germany';
