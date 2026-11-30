@@ -382,6 +382,7 @@ export const DEVELOPED_MARKET_MEDTECH_COUNTRIES: Record<
       'Germany\'s EUR 30–33 billion medical devices market is the largest in Europe, supported by 487,000 hospital beds (5.8 per 1,000 — highest in Europe) and EUR 440–460 billion total health expenditure. Charité, Heidelberg, and LMU Klinikum anchor national KOL networks.',
       'Aging demographics and high procedural volumes drive orthopaedic, cardiovascular, and diagnostic imaging demand. Digital health and hospital IT integration (KHZG funding) create procurement windows for connected device platforms.',
       'BioNixus Germany programmes deliver BfArM/MDR-aware research with verified KOL and hospital procurement networks — supporting EU5 launch, competitive defence, and GCC expansion from a German manufacturing base.',
+      'Robotic surgery adoption (da Vinci, Hugo, Mako) and hybrid imaging suites remain concentrated in university hospitals but diffuse through private groups when DRG margins and NUB status align. Research should capture both clinical champion influence and central procurement gatekeepers.',
     ],
   },
   france: {

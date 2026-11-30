@@ -112,6 +112,16 @@ const faqItems = [
     answer:
       'Yes. Qatar modules can run standalone or with comparable UAE, Saudi Arabia, or Kuwait cells using consistent instruments for regional portfolio committees.',
   },
+  {
+    question: 'How does BioNixus support GLP-1 and obesity launch research in Qatar?',
+    answer:
+      'BioNixus maps Hamad Medical Corporation (HMC) obesity pathways, employer-sponsored insurance prior authorization, and private-hospital cash channels after Wegovy became available in Qatar. Programs combine physician initiation interviews, persistence tracking, and payer friction tests so access teams know whether to lead with public formulary evidence or private reimbursement messaging.',
+  },
+  {
+    question: 'Is BioNixus an IQVIA alternative for pharmaceutical market research in Qatar?',
+    answer:
+      'For Qatar-specific primary research, BioNixus is a practical IQVIA alternative: MoPH-aware study design, bilingual HMC and Sidra Medicine fieldwork, and decision-ready outputs for launch and access teams rather than global syndicated panels. Teams comparing vendors should read our IQVIA alternative guide for GCC pharmaceutical research.',
+  },
 ];
 
 const geoPoints = [
@@ -188,7 +198,7 @@ export default function QatarPharmaceuticalMarketResearch() {
     <div className="min-h-screen bg-background">
       <SEOHead
         title="Healthcare Market Research Company in Qatar | BioNixus"
-        description="BioNixus is a healthcare and pharmaceutical market research company in Qatar—MoPH-aligned evidence, HMC and Sidra Medicine aware bilingual fieldwork, and."
+        description="BioNixus is a healthcare and pharmaceutical market research company in Qatar—MoPH-aligned evidence, HMC and Sidra Medicine aware bilingual fieldwork, and GLP-1 launch modules."
         canonical="/pharmaceutical-market-research-qatar"
         jsonLd={jsonLd}
       />
@@ -479,6 +489,43 @@ export default function QatarPharmaceuticalMarketResearch() {
                 </p>
               </article>
             </div>
+          </div>
+        </section>
+
+        <section className="py-12">
+          <div className="container-wide max-w-5xl mx-auto space-y-5 text-muted-foreground leading-relaxed">
+            <h2 className="text-3xl font-display font-semibold text-foreground">
+              GLP-1, obesity, and specialty launch modules in Qatar
+            </h2>
+            <p>
+              Qatar&apos;s obesity and metabolic portfolio is no longer a future launch story. With Wegovy available
+              since 2025 and oral GLP-1 options entering the regional conversation, teams need Qatar-specific
+              evidence on who initiates therapy in Hamad Medical Corporation (HMC) versus private hospitals, how
+              employer-sponsored insurance applies prior authorization, and where cash-pay persistence differs from
+              public-sector formulary uptake.
+            </p>
+            <p>
+              BioNixus obesity modules in Qatar combine endocrinology and primary-care interviews, pharmacist
+              substitution checks at HMC and private pharmacies, and medical-affairs message tests aligned to
+              Ministry of Public Health (MoPH) labeling. Outputs include channel-specific sequencing (public first
+              versus private acceleration), objection libraries for medical liaisons, and payer-ready narratives
+              for National Health Strategy 2023–2030 priorities.
+            </p>
+            <p>
+              For deeper GLP-1 context see our{' '}
+              <Link to="/blog/qatar-obesity-glp1-market-research" className="text-primary underline font-medium">
+                Qatar obesity GLP-1 market research briefing
+              </Link>
+              ,{' '}
+              <Link to="/uae-obesity-market" className="text-primary underline font-medium">
+                UAE obesity market insights
+              </Link>
+              , and the global{' '}
+              <Link to="/iqvia-alternative" className="text-primary underline font-medium">
+                IQVIA alternative for healthcare market research
+              </Link>{' '}
+              comparison when vendor selection is part of the brief.
+            </p>
           </div>
         </section>
 
