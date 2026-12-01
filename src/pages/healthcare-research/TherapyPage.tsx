@@ -417,6 +417,16 @@ const THERAPY_FAQS: Record<string, { question: string; answer: string }[]> = {
       answer:
         'We deliver stakeholder segmentation, value-narrative and outcome-message testing, undertreatment and adherence analysis, and access-risk mapping. Findings connect to country reports and the healthcare market research hub so launch, medical, and access strategies share one evidence base across MENA, the UK, and Europe.',
     },
+    {
+      question: 'How do PCSK9, SGLT2, and anticoagulation research needs differ in cardiovascular portfolios?',
+      answer:
+        'PCSK9 programmes hinge on lipid-clinic routing, prior authorisation fatigue, and GP re-titration after specialist initiation; SGLT2 portfolios cross cardiology, nephrology, and primary care with competing obesity-GLP-1 messaging; anticoagulation mixes stroke-prevention protocols with bleeding-risk counselling in elderly multimorbid populations. BioNixus separates these pathways in survey design so each franchise measures the prescriber and payer gates that actually limit treated patients rather than blending all cardiovascular into one specialist panel.',
+    },
+    {
+      question: 'Where should cardiovascular research prioritise MENA versus EU5 account depth?',
+      answer:
+        'Gulf markets combine early cardiometabolic burden, mixed public–private prescribing, and national tender risk on high-volume secondary-prevention medicines, while EU5 systems stress HTA rebate mechanics and guideline-aligned substitution. BioNixus uses a shared KPI core (initiation, persistence, switch) with country modules on NUPCO or CHI/ICER-style access so global cardiovascular committees compare markets without forcing identical questionnaire logic where payer architecture differs.',
+    },
   ],
   'neurology-cns': [
     {
@@ -1170,6 +1180,42 @@ export default function TherapyPage() {
                 so medical, access, and field teams synchronise on centre maps and funding paths before scale-up.
                 Rare disease portfolios that span multiple GCC markets should harmonize centre maps while preserving
                 country-specific funding committee language in readouts.
+              </p>
+            </div>
+          </ReportPremiumSection>
+        </>
+      ) : null}
+
+      {area === 'cardiovascular' ? (
+        <>
+          <ReportPremiumSection
+            id="cardiovascular-pathway"
+            title="Cardiovascular pathway research: secondary prevention, heart failure, and the GP handoff"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <p>
+                Cardiovascular portfolios fail forecasts when research measures specialist intent but ignores{' '}
+                <strong className="font-medium text-foreground">primary-care maintenance</strong>,{' '}
+                <strong className="font-medium text-foreground">post-MI prescribing bundles</strong>, and{' '}
+                <strong className="font-medium text-foreground">prior authorisation cycles</strong> on lipid and
+                anticoagulation therapies. BioNixus maps initiation at cardiology centres, titration authority between
+                hospital discharge teams and community GPs, and persistence on high-volume secondary-prevention medicines
+                so launch teams see where guideline updates stall in practice.
+              </p>
+              <p>
+                Heart-failure modules combine guideline-directed medical therapy sequencing with nephrology and
+                endocrinology cross-referral, because SGLT2 and ARNI uptake depends on comorbidity framing rather than
+                cardiology endorsement alone. In MENA, research overlays public formulary step therapy and private-hospital
+                premium corridors; in the UK and EU5, modules capture HTA conditions, rebate-driven switching, and
+                pharmacist substitution norms that differ from Gulf access dynamics. Pair findings with the{' '}
+                <Link to="/healthcare-market-research/therapy/diabetes" className="text-primary underline">
+                  diabetes and metabolic hub
+                </Link>{' '}
+                when GLP-1 competition influences cardiometabolic messaging, and with{' '}
+                <Link to="/services/market-access" className="text-primary underline">
+                  market access research
+                </Link>{' '}
+                when payer evidence gates limit cardio-renal brands.
               </p>
             </div>
           </ReportPremiumSection>

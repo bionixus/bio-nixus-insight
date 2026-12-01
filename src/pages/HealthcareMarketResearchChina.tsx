@@ -48,6 +48,16 @@ const faqItems = [
     answer:
       'Yes. Chinese modules can run with comparable cells in Japan, South Korea, Singapore, Australia, and global markets — using consistent instruments. This enables global portfolio committees managing Asia-Pacific launch sequencing and NHSA-to-PMDA-to-HIRA payer benchmarking from one research partner.',
   },
+  {
+    question: 'How should brand teams time NHSA NRDL negotiation and VBP research around the annual China calendar?',
+    answer:
+      'NHSA typically opens NRDL negotiation windows in late Q3–Q4, with hospital procurement lists refreshing into the following year — evidence strategy needs to start months earlier. VBP rounds run on a multi-year catalogue cadence (small molecules, biologics, and selected devices on different tracks), with hospital tendering often immediately after national price publication. BioNixus programmes align payer interviews, hospital pharmacy director panels, and physician attitude modules to these windows so teams do not field general surveys when negotiation testimony and pharmacy committee calendars are already closed.',
+  },
+  {
+    question: 'Does China healthcare research need separate modules for Class II/III devices and IVD DRG impact?',
+    answer:
+      'Yes. NMPA device approval does not predict adoption under national DRG reform — procedures compete on cost per episode, so adoption research must capture interventional cardiologists, orthopaedic theatres, and lab directors separately from pharma prescribers. IVD and companion diagnostic categories face provincial procurement lists distinct from NRDL drug negotiations. BioNixus mixes medtech KOL mapping, procedure-volume proxies, and DRG budget-holder interviews with traditional Tier 3A physician surveys so device and pharma franchises share comparable China uptake scenarios.',
+  },
 ];
 
 const jsonLd = [

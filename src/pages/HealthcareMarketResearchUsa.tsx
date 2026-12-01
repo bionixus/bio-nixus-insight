@@ -58,6 +58,11 @@ const faqItems = [
     answer:
       'Yes. US modules can run with comparable cells in the UK, EU5 (Germany, France, Italy, Spain), Brazil, Saudi Arabia, and UAE — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How should US teams research Medicare Part D redesign and IRA maximum fair price exposure in 2026?',
+    answer:
+      'Medicare Part D redesign (out-of-pocket caps, smoother coverage phases) and Inflation Reduction Act selection for small-molecule negotiation change how Medicare-heavy brands model erosion and physician prescribing confidence. Research needs dual tracks: PBM and Part D plan medical directors on formulary placement under new benefit design, and specialist attitudes on whether Medicare price publication signals spill into commercial contracting. BioNixus pairs those payer cells with hospital P&T and IDN pharmacy modules so US forecasts separate Medicare statutory risk from commercial book exposure.',
+  },
 ];
 
 const jsonLd = [
@@ -83,7 +88,7 @@ const jsonLd = [
     url: `https://www.bionixus.com${canonicalPath}`,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-27',
+    dateModified: '2026-12-01',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: {
       '@type': 'Organization',
@@ -212,6 +217,13 @@ export default function HealthcareMarketResearchUsa() {
         </ReportPremiumSection>
 
         <ReportPremiumSection id="indicators" title="US healthcare market indicators 2026" countryName="United States" marketSlug="usa">
+          <p className="text-muted-foreground leading-relaxed mb-6">
+            CMS National Health Expenditure projections frame how US affiliates size categories, but launch teams still
+            need account-level cuts — which IDNs accelerated biosimilar adoption, which PBMs tightened GLP-1 prior
+            auth, and which AMC centres drive off-label use. BioNixus indicators sections anchor custom research to those
+            commercial decisions instead of repeating headline GDP-style figures that syndicated dashboards already
+            publish weekly.
+          </p>
           <HealthcareStatPanel
             stats={[
               { label: 'National health expenditure 2026', value: '$6.017T' },
@@ -368,6 +380,14 @@ export default function HealthcareMarketResearchUsa() {
               Typical US primary programmes run 3–4 weeks for focused HCP waves and 6–10 weeks for mixed-method access
               work including PBM interviews. Custom research from $10,000 to $60,000. Proposal turnaround is typically 48 hours once objectives,
               audience, and geography are defined.
+            </p>
+            <p>
+              For Medicare-heavy brands, BioNixus pairs account-level HCP modules with Part D plan medical director
+              interviews and hospital pharmacy P&T readouts so teams can separate IRA price-publication risk from
+              commercial contracting. Southeast and Midwest IDN clusters often diverge from national IQVIA trends on the
+              same molecule — we field comparable cells in those geographies when affiliates need a named-account story
+              for 340B or GPO negotiations. Outputs include formulary scenario notes, KOL tier maps, and executive
+              summaries leadership can drop into access war rooms without re-interpreting raw transcripts.
             </p>
           </div>
         </ReportPremiumSection>
