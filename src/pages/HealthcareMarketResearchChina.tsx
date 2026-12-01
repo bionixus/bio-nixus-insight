@@ -6,6 +6,7 @@ import { BreadcrumbNav } from '@/components/seo/BreadcrumbNav';
 import { CTASection } from '@/components/shared/CTASection';
 import { buildBreadcrumbSchema, buildFAQSchema } from '@/lib/seo/schemas';
 import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
+import { ExecutiveDecisionBlock } from '@/components/page/PremiumPageSections';
 
 const faqItems = [
   {
@@ -47,6 +48,16 @@ const faqItems = [
     question: 'Can China healthcare research connect to Asia-Pacific and global benchmarking?',
     answer:
       'Yes. Chinese modules can run with comparable cells in Japan, South Korea, Singapore, Australia, and global markets — using consistent instruments. This enables global portfolio committees managing Asia-Pacific launch sequencing and NHSA-to-PMDA-to-HIRA payer benchmarking from one research partner.',
+  },
+  {
+    question: 'How does BioNixus research China medical device market access?',
+    answer:
+      'BioNixus maps NMPA device registration, provincial procurement catalogs, DRG procedure bundling, and Tier 3A hospital committee behaviour for implants, IVD, and connected diagnostics. Studies separate public hospital tender dynamics from private premium accounts and include VBP-exposed categories where centralised procurement resets prices.',
+  },
+  {
+    question: 'When should teams field VBP impact research in China?',
+    answer:
+      'Run VBP impact research before NRDL negotiation cycles and within 90 days of a relevant VBP award announcement so hospital pharmacy and physician samples reflect live substitution behaviour—not syndicated forecasts from the prior tender round.',
   },
 ];
 
@@ -142,6 +153,24 @@ export default function HealthcareMarketResearchChina() {
             />
           </div>
         </section>
+
+        <ExecutiveDecisionBlock
+          heading="China executive decision framework"
+          points={[
+            {
+              title: 'NRDL listing does not equal hospital use',
+              body: 'A successful NHSA NRDL negotiation unlocks reimbursement nationally, but Tier 3A hospital formulary committees still gate adoption. Research must pair payer intelligence with pharmacy-director and clinical pharmacist interviews.',
+            },
+            {
+              title: 'VBP resets the price floor before launch',
+              body: 'Volume-Based Procurement awards change the reference price physicians and pharmacists cite in the same quarter. China launch models that ignore live VBP rounds misstate willingness-to-pay and switching risk.',
+            },
+            {
+              title: 'Province mix matters as much as tier',
+              body: 'Beijing, Shanghai, Guangdong, Jiangsu, and Sichuan drive early adoption signals, but inland provinces shape volume. Sample frames should reflect both coastal innovation hubs and PRLS supplementary listing variance.',
+            },
+          ]}
+        />
 
         {/* Therapeutic areas */}
         <section className="section-padding py-10">
@@ -275,6 +304,38 @@ export default function HealthcareMarketResearchChina() {
                 Law (PIPL) requirements including consent documentation and data localisation.
               </p>
             </div>
+          </div>
+        </section>
+
+        <section className="section-padding py-10 bg-muted/10">
+          <div className="container-wide max-w-5xl mx-auto space-y-4 text-muted-foreground leading-relaxed">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-4">
+              NRDL, VBP, and fieldwork calendar for China programs
+            </h2>
+            <p>
+              China healthcare market research should align to predictable payer and procurement clocks. The NHSA
+              NRDL negotiation window each autumn is the anchor for innovative drug access; pharmacoeconomic dossiers,
+              budget-impact models, and payer perception work need to complete in Q2–Q3 so submissions reflect current
+              hospital prescribing—not last year&apos;s treatment mix.
+            </p>
+            <p>
+              VBP rounds run on a separate rhythm. When a therapy category enters centralised procurement, hospital
+              pharmacies rebid within weeks and physicians adjust algorithms immediately. BioNixus schedules VBP pulse
+              studies after award publication and before the next NRDL cycle so brand teams see substitution, stocking,
+              and messaging effects while decisions are still reversible.
+            </p>
+            <p>
+              Medical device teams face the same dual clock: NMPA clearance, provincial listing, and DRG procedure
+              economics. Compare device access with{' '}
+              <Link to="/china-medical-devices-market-report" className="text-primary underline font-medium">
+                China medical devices market report
+              </Link>{' '}
+              and pharmaceutical depth on{' '}
+              <Link to="/pharmaceutical-market-research-china" className="text-primary underline font-medium">
+                China pharmaceutical market research
+              </Link>
+              .
+            </p>
           </div>
         </section>
 
