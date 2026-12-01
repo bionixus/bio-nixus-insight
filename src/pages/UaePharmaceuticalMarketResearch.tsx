@@ -63,6 +63,16 @@ const faqItems = [
     answer:
       'We send a scoped, project-priced proposal within 48 hours of a brief. Priority modules typically move to field-ready instruments in 2–4 weeks.',
   },
+  {
+    question: 'How does EDE’s 2026 price-cut cycle change UAE pharmaceutical market research?',
+    answer:
+      'When the Emirates Drug Establishment reprices chronic and critical-care molecules, switch risk, pharmacy substitution, and insurer re-listing speed become the research questions — not only physician attitude. BioNixus runs parallel modules with pharmacists and payer reviewers so launch teams see whether a list cut triggers volume loss at hospital accounts or chronic retail corridors before national syndicated feeds show the trend.',
+  },
+  {
+    question: 'What should global teams document before briefing UAE payer research?',
+    answer:
+      'Name the emirate priority (Dubai DHA, Abu Dhabi DOH UPP, or Northern Emirates MOHAP facilities), the licensed distributor holding import rights, and whether the decision is federal EDE registration or emirate formulary listing. Studies that omit that map produce averages that no affiliate committee can operationalise.',
+  },
 ];
 
 const services = [
@@ -156,7 +166,7 @@ const jsonLd = [
     '@id': `${PAGE_URL}#webpage`,
     name: 'BioNixus: Healthcare Market Research Company in Dubai, UAE',
     url: PAGE_URL,
-    dateModified: '2026-11-05',
+    dateModified: '2026-11-29',
     about: { '@id': AE_ID },
     publisher: { '@id': ORG_ID },
   },
@@ -425,6 +435,9 @@ export default function UaePharmaceuticalMarketResearch() {
             </h2>
             <p>
               UAE research has to follow how a product moves through <strong className="text-foreground">four decision layers</strong>. The <strong className="text-foreground">Emirates Drug Establishment (EDE)</strong> took over federal pricing and registration functions from MOHAP under Federal Decree-Law 38/2024, effective December 2025. <strong className="text-foreground">MOHAP</strong> facilities and protocols still matter in the Northern Emirates. The <strong className="text-foreground">Dubai Health Authority (DHA)</strong> sets Dubai formularies and licensing. The <strong className="text-foreground">Department of Health – Abu Dhabi (DOH)</strong> runs Abu Dhabi payer rules, including the Unified Purchasing Program (UPP) from April 2025. BioNixus designs a separate evidence module for each layer, so launch sequencing reflects what regulators, insurers and hospitals actually do.
+            </p>
+            <p>
+              Mandatory health insurance in Dubai and Abu Dhabi means insurer medical directors and pharmacy benefit managers often gate adoption after regulators list a product — especially for high-cost biologics and chronic therapies affected by EDE price revisions. Field modules therefore include payer-adjacent interviews and hospital pharmacy leads alongside specialist prescribers, so access narratives tested in qualitative work survive real prior-authorisation and substitution rules rather than collapsing at the first formulary committee.
             </p>
           </div>
         </section>
