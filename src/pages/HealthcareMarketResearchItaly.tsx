@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does BioNixus research portable diagnostics and medical device connectivity in Italy?',
+    answer:
+      'Italy’s hospital digitization programmes and EU MDR transition are accelerating adoption of connected monitors, point-of-care diagnostics, and remote patient monitoring inside IRCCS networks and regional SSR procurement. BioNixus maps hospital pharmacy committee behaviour, regional PT formulary criteria, and specialist adoption at Italian university centres — so device and pharma-affiliate teams see where connectivity tenders compete with legacy capital budgets rather than assuming national averages from desk data alone.',
+  },
 ];
 
 const jsonLd = [
@@ -310,6 +315,21 @@ export default function HealthcareMarketResearchItaly() {
                 perception studies, prescriber compliance research, and SSR adoption barrier studies.
               </p>
             </div>
+          </div>
+        </section>
+
+        <section className="section-padding py-10">
+          <div className="container-wide max-w-5xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-4">
+              Connected diagnostics and MedTech evidence in Italian hospitals
+            </h2>
+            <p className="text-muted-foreground leading-relaxed">
+              Portable diagnostic devices and hospital connectivity platforms increasingly sit on the same committee
+              agendas as innovative pharmaceuticals — especially where AIFA PFN listing, regional SSR PT adoption, and
+              IRCCS capital planning overlap. BioNixus combines physician and procurement interviews with SSR formulary
+              intelligence so launch teams understand whether adoption is blocked by clinical inertia, reimbursement
+              class, or competing robotic and imaging capex — not by a single national “Italy average” assumption.
+            </p>
           </div>
         </section>
 

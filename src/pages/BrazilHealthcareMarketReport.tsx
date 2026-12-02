@@ -48,6 +48,10 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus support Brazil-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Brazilian and Latin American pharmaceutical and medical device companies in entering GCC and MENA markets. From our London office, we provide SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender and hospital formulary data; physician panel surveys across all major therapeutic areas; and comparative Brazil vs. GCC market intelligence. Brazil and the GCC share several commercial parallels — large generic medicine markets, centralized public procurement, and premium private hospital sectors — that make BioNixus\'s cross-regional intelligence particularly relevant for Brazilian pharma companies planning MENA expansion.',
   },
+  {
+    question: 'How do ANVISA reforms and CONITEC decisions affect Brazil pharma market access in 2026?',
+    answer: 'ANVISA continues to refine priority-review criteria and local clinical-data expectations while CONITEC backlog and PCDT updates determine which innovations reach SUS populations at scale. Private ANS coverage moves faster than SUS incorporation — creating a dual-speed market where branded oncology and GLP-1 portfolios depend on Einstein, Sírio-Libanês, and BP hospital adoption even when CONITEC review is pending. BioNixus tracks payer, physician, and procurement behaviour across SUS and supplementary channels so forecasts reflect institution-level adoption rather than regulatory approval alone.',
+  },
 ], 'brazil');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/brazil-healthcare-market-report');
@@ -117,6 +121,12 @@ const BrazilHealthcareMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Brazil is Latin America's largest healthcare market and a dual-channel commercial environment — SUS universal public healthcare serving 170+ million patients alongside a 50-million-strong ANS-regulated private insurance sector. For methods and multi-country coverage, start from BioNixus's <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">healthcare market research hub</Link>. The CONITEC HTA pathway for SUS incorporation and CMED price regulation are the dominant access mechanisms; premium private hospitals operate at international price points with minimal regulation.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            Regulatory and science-policy headlines in 2026 still move prescriber sentiment faster than SUS listing
+            mechanics — especially in oncology, diabetes, and infectious disease, where CONITEC queue timing and ANS Rol
+            expansions create months-long gaps between ANVISA approval and volume. BioNixus primary research closes that
+            gap with physician and payer fieldwork across SUS reference centres and premium private hospitals.
+          </p>
           <p className="text-muted-foreground leading-relaxed">For GCC/MENA intelligence, see our <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">GCC Pharmaceutical Market Report 2026</Link>.</p>
         </div>
       </section>
