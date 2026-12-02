@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. New Zealand modules can run with comparable cells in the USA, UK, EU5 (Germany, France, Italy, Spain), Canada, Japan, Singapore, South Korea, and Australia — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does PHARMAC influence digital health and connected device research in New Zealand?',
+    answer:
+      'Medsafe registration alone does not secure uptake — PHARMAC’s Pharmaceutical Schedule, MTAC assessment for devices, and Health New Zealand regional procurement cycles determine whether connected diagnostics and remote monitoring scale beyond early adopter centres. BioNixus interviews hospital biomedical engineers, cardiologists, and PHARMAC-aware formulary leads so device and pharma teams see regional variation across Auckland, Wellington, and Christchurch networks instead of a single national narrative.',
+  },
 ];
 
 const jsonLd = [

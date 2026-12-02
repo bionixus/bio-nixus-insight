@@ -47,6 +47,10 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus serve Turkey-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Turkish pharmaceutical and medical device companies in expanding into GCC and MENA markets. Turkey\'s pharma industry (including major exporters such as Abdi İbrahim, Eczacıbaşı, Zentiva Turkey) has natural market connections to MENA. BioNixus provides SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender intelligence; physician panel surveys; and comparative Turkey vs. GCC market intelligence. Turkey\'s medical device and pharmaceutical manufacturers — particularly generic and biosimilar producers — have significant commercial opportunities in GCC markets where BioNixus provides the access intelligence needed.',
   },
+  {
+    question: 'What is the outlook for the Turkey diabetes therapy market in 2026?',
+    answer: 'Turkey carries one of Europe\'s highest type 2 diabetes burdens, with SGK SUT criteria governing insulin analogues, GLP-1 agonists, and SGLT-2 inhibitors under tight reference-pricing and prescribing-quota rules. Commercial teams need primary data on endocrinologist versus primary-care titration behaviour, private-hospital uptake outside SGK caps, and exchange-rate-driven list-price revisions — not syndicated sales panels alone. BioNixus fieldwork maps physician adoption, patient out-of-pocket leakage into private clinics, and competitive switching as Turkish manufacturers expand GLP-1 portfolios alongside EU-origin brands.',
+  },
 ], 'turkey');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/turkey-healthcare-market-report');
@@ -117,6 +121,12 @@ const TurkeyHealthcareMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Turkey is the largest healthcare market between Europe and the GCC — a 87-million-population market with near-universal SGK coverage, EMA-aligned regulation, and the world's fourth-largest medical tourism sector. Its position at the Europe-MENA crossroads creates natural strategic relevance for pharmaceutical companies managing multi-regional portfolios.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            Cardiometabolic demand — especially diabetes and hypertension — remains the highest-volume SGK therapy corridor,
+            while oncology and immunology drive private-hospital premium growth. Teams entering Turkey should model SGK SUT
+            reference pricing, euro-linked revisions, and private-insurer supplemental riders together rather than treating
+            TİTCK approval as a single commercial gate.
+          </p>
           <p className="text-muted-foreground leading-relaxed">For GCC/MENA intelligence, see our <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">GCC Pharmaceutical Market Report 2026</Link>.</p>
         </div>
       </section>

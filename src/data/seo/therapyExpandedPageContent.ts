@@ -245,6 +245,11 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'Yes. Cardiometabolic overlap is common; combined modules reduce duplicate fieldwork and clarify where messaging, access, and medical education should coordinate across specialty boundaries rather than compete for clinician attention.',
     },
+    {
+      question: 'When should cardiovascular teams commission primary research instead of syndicated data?',
+      answer:
+        'Syndicated audits explain what sold; they rarely explain why GDMT uptitration stalled, why pharmacist substitution beat a new brand, or why a payer added step therapy mid-year. BioNixus primary cardiovascular programmes combine HCP, pharmacist, and payer interviews with institution-type segmentation across GCC, UK, EU5, and USA markets so launch, access, and medical teams share one evidence base for positioning and forecast assumptions.',
+    },
   ],
   'neurology-cns': [
     {
