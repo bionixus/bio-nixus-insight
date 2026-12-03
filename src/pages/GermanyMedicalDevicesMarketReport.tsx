@@ -47,6 +47,10 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneMedDeviceFaqs([
     question: 'How does BioNixus support German medtech companies entering the GCC and MENA market?',
     answer: 'BioNixus supports German and European medical device manufacturers in entering and growing in GCC and MENA markets. Our services include: regulatory pathway mapping for SFDA (Saudi Arabia), MOHAP/DHA/DOH (UAE), HMC (Qatar), and all GCC competent authorities; hospital procurement intelligence at Saudi Arabia\'s MOH, NGHA, and private hospital networks; distributor network mapping and evaluation across all six GCC countries plus Egypt; primary research with biomedical engineers and clinical specialists; and comparative Germany vs. GCC commercial strategy analysis. BioNixus operates from London with in-country research teams across the GCC and Egypt.',
   },
+  {
+    question: 'How do university hospital consortiums and Helios/Asclepios groups split Germany device procurement?',
+    answer: 'Universitätsklinikums negotiate capital imaging and robotics through central medical-technology committees, while large private groups run category tenders across orthopaedics, cardiovascular and laparoscopic platforms. Smaller community hospitals often buy via regional GPO frameworks tied to GKV DRG economics. BioNixus maps which committee sets preference for your segment — NUB applicants need different evidence than mature DRG procedures — and where distributor versus direct manufacturer contracts still win share.',
+  },
 ], 'germany');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/germany-medical-devices-market-report');
@@ -62,7 +66,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-03',
     mainEntityOfPage: 'https://www.bionixus.com/germany-medical-devices-market-report',
   },
   {
@@ -77,7 +81,7 @@ const jsonLd = [
     countryName: "Germany",
     marketSlug: "germany",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-03",
   })
 ];
 

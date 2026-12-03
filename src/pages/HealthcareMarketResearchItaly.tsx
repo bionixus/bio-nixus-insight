@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does BioNixus research portable diagnostics and connected devices in Italy?',
+    answer:
+      'Italy\'s hospital and regional SSR layers treat connected diagnostics, POC platforms and remote monitoring as distinct from classic pharma — with CE MDR classification, AIFA device pricing where applicable, and regional PT lists governing where a technology can be used. BioNixus fields biomedical engineers, lab directors and specialty HCPs at IRCCS and university centres to test adoption drivers, interoperability requirements and procurement pathways for portable and connectivity-enabled devices, alongside payer perception of budget impact versus inpatient alternatives.',
+  },
 ];
 
 const jsonLd = [

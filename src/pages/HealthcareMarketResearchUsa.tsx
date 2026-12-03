@@ -58,6 +58,21 @@ const faqItems = [
     answer:
       'Yes. US modules can run with comparable cells in the UK, EU5 (Germany, France, Italy, Spain), Brazil, Saudi Arabia, and UAE — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'When should US teams add primary research before an IRA or PBM formulary decision?',
+    answer:
+      'Syndicated claims data shows share movement; it rarely explains why a PBM moved your GLP-1 to non-preferred tier or how a Medicare Maximum Fair Price changes hospital outpatient purchasing. BioNixus runs paired physician–PBM modules, IDN P&T simulations and patient affordability studies so US access committees see negotiation levers before contracts close. Typical timelines are 3–4 weeks for a focused HCP wave and 6–10 weeks when payer depth interviews are bundled with KOL message testing.',
+  },
+  {
+    question: 'Does BioNixus support account-level research for US IDNs and GPOs?',
+    answer:
+      'Yes. Beyond national ATU, BioNixus fields hospital pharmacy directors, P&T chairs and system-wide formulary leads at named IDNs and GPO-affiliated networks — including prior-authorization friction, step therapy compliance and competitor switching triggers. Outputs are structured for account planning and MSL prioritisation, not only national share slides, and can be linked to parallel GCC or EU5 cells when a global brand committee needs one narrative across regions.',
+  },
+  {
+    question: 'Which US syndicated vendors do clients typically keep alongside BioNixus?',
+    answer:
+      'Most sponsors keep IQVIA or Symphony Health for national prescription and claims trending, Clarivate for pipeline context, and IRI or NielsenIQ where OTC retail matters. BioNixus is briefed when those feeds cannot explain account-level access, specialist message resonance, or launch sequencing across Medicare, commercial and Medicaid segments in the same quarter.',
+  },
 ];
 
 const jsonLd = [
@@ -83,7 +98,7 @@ const jsonLd = [
     url: `https://www.bionixus.com${canonicalPath}`,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-27',
+    dateModified: '2026-12-03',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: {
       '@type': 'Organization',
