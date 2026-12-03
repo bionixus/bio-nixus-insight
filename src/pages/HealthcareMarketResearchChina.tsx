@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. Chinese modules can run with comparable cells in Japan, South Korea, Singapore, Australia, and global markets — using consistent instruments. This enables global portfolio committees managing Asia-Pacific launch sequencing and NHSA-to-PMDA-to-HIRA payer benchmarking from one research partner.',
   },
+  {
+    question: 'How should multinational teams model VBP renewal and provincial PRLS listing together?',
+    answer:
+      'National VBP rounds set the price ceiling for selected molecules and often drag adjacent SKUs through renewal negotiations, while each province maintains a PRLS supplementary list with its own hospital adoption pace. A product can win NHSA NRDL yet stall in Jiangsu if provincial tender timing and hospital formulary committees lag. BioNixus pairs VBP impact tracking with Tier 3A formulary interviews and distributor channel checks so launch committees see where volume actually turns on — not only where the national policy headline says it should.',
+  },
 ];
 
 const jsonLd = [

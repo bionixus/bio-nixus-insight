@@ -63,6 +63,11 @@ const faqItems = [
     answer:
       'We send a scoped, project-priced proposal within 48 hours of a brief. Priority modules typically move to field-ready instruments in 2–4 weeks.',
   },
+  {
+    question: 'Who should brief UAE research when the query is “pharma companies in Dubai” or “medical companies in UAE”?',
+    answer:
+      'Directory-style searches mix manufacturers, distributors, hospital groups and research vendors. BioNixus is the primary-research layer for brand and access teams that already know the market size but need emirate-level HCP, payer and patient evidence under DHA, DOH, MOHAP and EDE — including Dubai mainland versus free-zone operations and Abu Dhabi UPP dynamics. For a ranked list of vendors, see our Dubai and UAE company shortlists; brief BioNixus when the decision is launch, formulary or pricing inside a named account.',
+  },
 ];
 
 const services = [

@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. New Zealand modules can run with comparable cells in the USA, UK, EU5 (Germany, France, Italy, Spain), Canada, Japan, Singapore, South Korea, and Australia — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does PHARMAC\'s Factors for Consideration framework affect launch sequencing in New Zealand?',
+    answer:
+      'PHARMAC does not use a simple cost-per-QALY threshold like NICE. Its nine Factors for Consideration weigh health need, health benefits, costs and savings, appropriateness, and Māori health equity alongside implementation risk. Brands often need parallel evidence for Medsafe approval, PHARMAC clinical assessment and regional Te Whatu Ora operational adoption. BioNixus designs NZ modules to stress-test which factor will dominate the listing conversation for your therapy — and which real-world or equity data can move the decision without waiting for another annual assessment cycle.',
+  },
 ];
 
 const jsonLd = [
