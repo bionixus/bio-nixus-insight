@@ -199,7 +199,20 @@ export const europeMarketIntelligence: Record<string, MarketIntelligence> = {
       { step: 5, action: "AIFA 648/96 use in non-approved indications", body: "AIFA", timeline: "Case-by-case hospital authorisation", notes: "—" },
       { step: 6, action: "Regional PTR (Piano Terapeutico Regionale) formulary inclusion", body: "Regional health authorities", timeline: "3–12 months; fastest in Emilia-Romagna, Lombardy, Tuscany", notes: "Significant regional variation — some regions delay adoption by 12+ months vs. others" },
     ],
+    therapySegments: [
+      { area: "Oncology", marketSize2026: "EUR 5.5–6.2B", cagr: "7% CAGR", keyDrivers: "IRCCS cancer centres; AIFA Law 648/96 compassionate use; immuno-oncology at INT Milan and IEO" },
+      { area: "Immunology & biologics", marketSize2026: "EUR 4.0–4.5B", cagr: "9% CAGR", keyDrivers: "AIFA biosimilar switching mandates; regional SSR variation; IL-17 and JAK inhibitor uptake" },
+      { area: "Diabetes & metabolic", marketSize2026: "EUR 2.8–3.2B", cagr: "11% CAGR", keyDrivers: "GLP-1 and SGLT-2 SSN uptake; obesity clinic growth; AIFA Class A listing competition" },
+      { area: "Cardiovascular", marketSize2026: "EUR 3.5–4.0B", cagr: "4% CAGR", keyDrivers: "PCSK9 and NOAC volume; nota limitativa prescribing restrictions; regional PTR delays" },
+      { area: "Rare disease", marketSize2026: "EUR 1.8–2.2B", cagr: "12% CAGR", keyDrivers: "AIFA registro managed entry; gene therapy pilots; IRCCS rare disease networks" },
+    ],
     majorHospitals: [
+      { name: "IRCCS Istituto Nazionale Tumori Milan (INT)", type: 'academic', beds: "650 beds", specialties: "Italy's leading cancer centre; AIOM reference; oncology trials" },
+      { name: "Policlinico Universitario A. Gemelli Rome", type: 'academic', beds: "1,500 beds", specialties: "Catholic University teaching hospital; transplant, cardiology, oncology" },
+      { name: "IRCCS Ospedale San Raffaele Milan", type: 'academic', beds: "1,300 beds", specialties: "Gene therapy and advanced oncology; private-university partnership" },
+      { name: "Humanitas Research Hospital Rozzano (Milan)", type: 'private', beds: "700 beds", specialties: "Robotic surgery; oncology; international patients" },
+      { name: "Azienda Ospedaliero-Universitaria Careggi Florence", type: 'academic', beds: "1,200 beds", specialties: "Tuscany referral; neurology, transplant, rare disease" },
+      { name: "Azienda Ospedaliera Universitaria Sant'Orsola Bologna", type: 'academic', beds: "1,400 beds", specialties: "Emilia-Romagna tertiary; oncology, paediatrics" },
     ],
     accessTimeline: {
       regulatoryApproval: "12–24 months",
@@ -211,6 +224,13 @@ export const europeMarketIntelligence: Record<string, MarketIntelligence> = {
       { condition: "Cancer", stat: "~400,000 new diagnoses/year; breast, colorectal, lung, prostate most prevalent", source: "AIRTUM Italian Cancer Registry 2023" },
       { condition: "Cardiovascular disease", stat: "~120,000 acute MI hospitalisations/year", source: "ISS Istituto Superiore di Sanità 2023" },
       { condition: "Diabetes", stat: "~3.7 million (~6.3% of adults); T2DM ~90%", source: "SID (Società Italiana di Diabetologia) 2023" },
+    ],
+    bionixusCapabilities: [
+      "AIFA CTS/CPR process intelligence and regional SSR formulary committee mapping",
+      "Italian-language HCP surveys across IRCCS networks and community practices in all 20 regions",
+      "AIFA Law 648/96 compassionate access and registro managed entry agreement tracking",
+      "EU5 benchmarking modules with comparable cells in Germany, France, Spain, and the UK",
+      "Medical device CE/MDR and hospital procurement committee research for Italian hospital networks",
     ],
   },
   'spain': {
