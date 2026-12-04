@@ -534,7 +534,21 @@ export const menaMarketIntelligence: Record<string, MarketIntelligence> = {
       { step: 6, action: "Price registration", body: "MOH Pricing Commission", timeline: "2–4 months", notes: "Reference basket: 5 EU countries (lowest of 5); TL exchange rate adjustment mechanism" },
       { step: 7, action: "Hospital formulary adoption", body: "MOH City Hospital pharmacy committees + Private hospital P&T committees", timeline: "3–6 months", notes: "City Hospitals Alliance (Şehir Hastaneleri) has joint procurement — critical for access to ~50,000-bed network" },
     ],
+    therapySegments: [
+      { area: "Oncology", marketSize2026: "USD 1.1–1.3B", cagr: "11% CAGR", keyDrivers: "Hacettepe and Istanbul university cancer institutes; SGK oncology biologic criteria tightening; CAR-T pilots at Ankara City Hospital" },
+      { area: "Cardiovascular", marketSize2026: "USD 1.0–1.2B", cagr: "6% CAGR", keyDrivers: "High HTN and CAD burden; PCSK9 and SGLT-2 SGK step therapy; private hospital cardiac tourism" },
+      { area: "Diabetes & metabolic", marketSize2026: "USD 850M–1.0B", cagr: "12% CAGR", keyDrivers: "GLP-1 supply constraints; SGK insulin analogue quotas; obesity clinic growth in private chains" },
+      { area: "Immunology & biologics", marketSize2026: "USD 700–850M", cagr: "10% CAGR", keyDrivers: "Aggressive biosimilar substitution; adalimumab and rituximab clones; IL-17/23 access criteria in SUT" },
+      { area: "Medical tourism & aesthetics", marketSize2026: "USD 2.5B+ sector revenue", cagr: "8% CAGR", keyDrivers: "Hair transplant and dental tourism; MENA patient inflows; JCI-accredited private hospitals in Istanbul and Antalya" },
+    ],
     majorHospitals: [
+      { name: "Hacettepe University Hospital Ankara", type: 'academic', beds: "3,200 beds", specialties: "National referral; oncology, transplant, paediatrics, rare disease" },
+      { name: "Istanbul University Cerrahpaşa Medical Faculty Hospital", type: 'academic', beds: "2,800 beds", specialties: "Tertiary general; surgery, oncology, internal medicine" },
+      { name: "Ankara City Hospital (Şehir Hastanesi)", type: 'public', beds: "3,810 beds", specialties: "Largest public hospital campus in Europe; oncology, cardiac, transplant" },
+      { name: "Acıbadem Healthcare Group", type: 'private', beds: "12,000+ beds network-wide", specialties: "All specialties; leading private group; international patient programmes" },
+      { name: "Memorial Healthcare Group Istanbul", type: 'private', beds: "multi-site", specialties: "Oncology, IVF, cardiac surgery; JCI accreditation; MENA medical tourism hub" },
+      { name: "Medipol Mega University Hospital Istanbul", type: 'private', beds: "470 beds", specialties: "Tertiary; oncology, cardiology, orthopaedics" },
+      { name: "Medicana International Istanbul", type: 'private', beds: "multi-site", specialties: "General tertiary; medical tourism destination" },
     ],
     accessTimeline: {
       regulatoryApproval: "",
@@ -546,6 +560,13 @@ export const menaMarketIntelligence: Record<string, MarketIntelligence> = {
       { condition: "Cardiovascular disease", stat: "37% of all-cause mortality — #1 cause of death", source: "TÜİK Turkey Cause of Death Statistics 2023" },
       { condition: "Cancer", stat: "~260,000 new diagnoses/year; lung, breast, colorectal, prostate most prevalent", source: "Turkey Cancer Statistics 2023 (Sağlık Bakanlığı)" },
       { condition: "Diabetes", stat: "~8.5 million adults with T2DM (~14% adult prevalence)", source: "IDF Diabetes Atlas 2023" },
+    ],
+    bionixusCapabilities: [
+      "SGK SUT reimbursement criteria tracking by molecule class and prescribing restriction (rapor koşulları)",
+      "TİTCK registration status and EMA reliance pathway intelligence for Turkey launch sequencing",
+      "Physician panel surveys across Istanbul elite private hospitals and Anatolian public referral centres",
+      "Turkey-to-GCC export corridor intelligence for Turkish pharma manufacturers entering Saudi and UAE",
+      "Medical tourism patient flow estimates by country of origin for elective procedure categories",
     ],
   },
 };

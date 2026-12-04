@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. New Zealand modules can run with comparable cells in the USA, UK, EU5 (Germany, France, Italy, Spain), Canada, Japan, Singapore, South Korea, and Australia — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does PHARMAC’s nine-factor framework shape medicine access in New Zealand?',
+    answer:
+      'PHARMAC applies a unique nine-factor Factors for Consideration framework — spanning health need, health benefits, costs and savings, suitability, and direct health impacts — when prioritising medicines for the Pharmaceutical Schedule. Medsafe approval alone does not guarantee listing; manufacturers need New Zealand–relevant clinical and economic evidence, often with budget impact analysis for Health New Zealand Te Whatu Ora. BioNixus supports PHARMAC stakeholder research, clinician adoption studies post-listing, and Named Patient Programme intelligence so launch teams model realistic uptake rather than assuming automatic Schedule inclusion after regulatory approval.',
+  },
 ];
 
 const jsonLd = [

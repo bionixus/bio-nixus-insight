@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How do Lombardia, Lazio, and Veneto SSR systems affect pharma access in Italy?',
+    answer:
+      'National AIFA PFN listing is necessary but not sufficient: each of Italy\'s 20 regional SSR systems (Servizi Sanitari Regionali) maintains a Piano Terapeutico Regionale that can add prescribing restrictions, budget caps, or delay adoption after national GU publication. Lombardia, Lazio, Veneto, and Emilia-Romagna typically adopt fastest; Calabria, Sicily, and some southern regions may lag 6–12 months. BioNixus maps regional SSR committee behaviour, hospital pharmacy adoption timing, and IRCCS centre formulary decisions so launch forecasts reflect Italy\'s two-layer access reality rather than a single national assumption.',
+  },
 ];
 
 const jsonLd = [

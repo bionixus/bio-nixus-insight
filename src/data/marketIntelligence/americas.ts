@@ -80,7 +80,20 @@ export const americasMarketIntelligence: Record<string, MarketIntelligence> = {
       { step: 6, action: "RENAME/RENASES listing", body: "Ministry of Health", timeline: "—", notes: "RENAME (essential medicines) and RENASES (health services) listings required for SUS coverage" },
       { step: 7, action: "ANS incorporation for private insurance", body: "ANS", timeline: "90-day statutory review", notes: "Rol de Procedimentos e Eventos em Saúde — mandatory benefit basket for private plans; significant coverage for ~50M insured" },
     ],
+    therapySegments: [
+      { area: "Oncology", marketSize2026: "USD 4.5–5.2B", cagr: "9% CAGR", keyDrivers: "INCA expansion; private oncology chains; CONITEC oncology HTA backlog; immuno-oncology at Rede D'Or" },
+      { area: "Diabetes & metabolic", marketSize2026: "USD 3.8–4.5B", cagr: "12% CAGR", keyDrivers: "High T2DM prevalence; GLP-1 demand; ANS supplemental coverage for obesity therapies" },
+      { area: "Cardiovascular", marketSize2026: "USD 3.5–4.0B", cagr: "5% CAGR", keyDrivers: "SUS hypertension volume; PCSK9 and SGLT-2 CONITEC decisions; structural heart in private centres" },
+      { area: "Immunology & biologics", marketSize2026: "USD 2.8–3.2B", cagr: "11% CAGR", keyDrivers: "Biosimilar Law 13.003/2014 switching; adalimumab and rituximab clones; IL-17 access via SUS exceptional pathways" },
+      { area: "Infectious disease (HIV/HCV)", marketSize2026: "USD 1.5–1.8B", cagr: "4% CAGR", keyDrivers: "SUS universal ARV programme; HCV elimination targets; specialty centre concentration in São Paulo and Rio" },
+    ],
     majorHospitals: [
+      { name: "Hospital Israelita Albert Einstein São Paulo", type: 'private', beds: "650 beds", specialties: "Brazil's top-ranked hospital; oncology, cardiology, transplant; ANS reference centre" },
+      { name: "Hospital Sírio-Libanês São Paulo", type: 'private', beds: "900 beds", specialties: "Oncology, haematology, neurology; leading private tertiary" },
+      { name: "Hospital das Clínicas FMUSP", type: 'academic', beds: "2,200 beds", specialties: "Latin America's largest academic medical centre; all specialties" },
+      { name: "Rede D'Or São Luiz", type: 'private', beds: "70+ hospitals network", specialties: "Largest private hospital group; oncology flagship units nationally" },
+      { name: "INCA — Instituto Nacional de Câncer José Alencar Gomes da Silva", type: 'public', beds: "350 beds", specialties: "National cancer institute; SUS oncology reference; clinical trials" },
+      { name: "Hospital de Clínicas de Porto Alegre (HCPA)", type: 'academic', beds: "900 beds", specialties: "Southern Brazil referral; oncology, transplant, rare disease" },
     ],
     accessTimeline: {
       regulatoryApproval: "12–24 months (priority)",
@@ -92,6 +105,13 @@ export const americasMarketIntelligence: Record<string, MarketIntelligence> = {
       { condition: "Cancer", stat: "~625,000 new diagnoses/year; breast, prostate, colorectal, cervix most prevalent", source: "INCA (Instituto Nacional de Câncer) 2023" },
       { condition: "Cardiovascular disease", stat: "~400,000 deaths/year from CVD — #1 cause of mortality", source: "SBC (Sociedade Brasileira de Cardiologia) 2023" },
       { condition: "Diabetes", stat: "~16.8 million adults with diabetes (~15.7% adult prevalence)", source: "IDF Diabetes Atlas 2023" },
+    ],
+    bionixusCapabilities: [
+      "CONITEC HTA dossier expectations and Brazilian cost-effectiveness threshold intelligence",
+      "ANS Rol de Procedimentos incorporation tracking for private insurance access",
+      "Physician and payer research across SUS reference centres and São Paulo private chains",
+      "Brazil-to-GCC and Latin America export market intelligence for multinational portfolio teams",
+      "ANVISA registration pathway timing for innovator, biosimilar, and medical device classes",
     ],
   },
   'canada': {
