@@ -68,6 +68,20 @@ export const europeMarketIntelligence: Record<string, MarketIntelligence> = {
       { condition: "Cancer", stat: "~375,000 new diagnoses/year; breast, lung, colorectal, prostate most prevalent", source: "Cancer Research UK 2024" },
       { condition: "Cardiovascular disease", stat: "170,000 heart attacks/year; ~7.6 million living with CVD", source: "BHF Heart Statistics 2024" },
       { condition: "Type 2 Diabetes", stat: "4.4 million diagnosed with diabetes in UK (90% T2DM)", source: "Diabetes UK 2024" },
+      { condition: "Respiratory disease", stat: "~12.7 million people living with lung disease; COPD and asthma biologics on NICE pathway", source: "Asthma + Lung UK 2024" },
+    ],
+    deviceRegistrationSteps: [
+      { step: 1, action: "Determine UKCA vs CE marking route (GB vs NI) and appoint UK Responsible Person", body: "MHRA / manufacturer", timeline: "Before placement", notes: "Great Britain requires UKCA for long-term compliance; Northern Ireland retains CE under Windsor Framework" },
+      { step: 2, action: "Register device with MHRA and prepare technical documentation", body: "MHRA device database", timeline: "2–8 weeks", notes: "Class I self-declaration; IIa/IIb/III require UK Approved Body assessment" },
+      { step: 3, action: "UK Approved Body conformity assessment (Class IIa+)", body: "BSI, SGS, UL etc.", timeline: "6–18 months", notes: "Parallel EU Notified Body certificate does not replace UK Approved Body for UKCA" },
+      { step: 4, action: "NHS Supply Chain framework / trust tender qualification", body: "NHS Supply Chain category towers", timeline: "6–24 months", notes: "Framework inclusion prerequisite for volume NHS England procurement" },
+      { step: 5, action: "Scotland / Wales / NI parallel listings", body: "NSS, NHS Wales Shared Services, BSO NI", timeline: "3–12 months after England frameworks", notes: "Devolved procurement bodies maintain separate award calendars" },
+    ],
+    bionixusCapabilities: [
+      "MHRA UKCA and NHS Supply Chain procurement intelligence",
+      "NICE and Cancer Drugs Fund contextual research for device-drug combinations",
+      "KOL and procurement research across NHS trusts and private groups (HCA, Spire)",
+      "GCC expansion intelligence for UK-based medtech exporters",
     ],
   },
   'germany': {
