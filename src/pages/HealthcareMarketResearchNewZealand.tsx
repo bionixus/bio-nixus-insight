@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. New Zealand modules can run with comparable cells in the USA, UK, EU5 (Germany, France, Italy, Spain), Canada, Japan, Singapore, South Korea, and Australia — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does PHARMAC funding policy affect healthcare market research design in New Zealand?',
+    answer:
+      'PHARMAC uses a fixed medicines budget and a competitive prioritisation process — so launch teams need evidence on incremental benefit, budget impact, and clinician willingness to switch within capped spend. BioNixus designs payer-style depth interviews with PHARMAC clinical advisers and DHB/Te Whatu Ora committee stakeholders, physician surveys on substitution and initiation behaviour, and scenario models that align with PHARMAC’s Factors for Consideration before a funding application is filed.',
+  },
 ];
 
 const jsonLd = [
@@ -99,9 +104,14 @@ export default function HealthcareMarketResearchNewZealand() {
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               BioNixus is a healthcare and pharmaceutical market research company in New Zealand, designing and executing
-              primary studies for pharma and biotech teams launching or growing in the New Zealand market. Our research
-              covers HCP insights, KOL mapping, PHARMAC Pharmaceutical Schedule payer and formulary research, patient
-              journey studies, and HEOR evidence — purpose-built for New Zealand's nationally administered,
+              primary studies for pharma and biotech teams launching or growing in the New Zealand market. Our New
+              Zealand programmes connect to the{' '}
+              <Link to="/healthcare-market-research" className="text-primary underline font-medium">
+                global healthcare market research hub
+              </Link>{' '}
+              for methods, ethics governance, and cross-market benchmarking with Australia, ASEAN, and EU5 cells. Our
+              research covers HCP insights, KOL mapping, PHARMAC Pharmaceutical Schedule payer and formulary research,
+              patient journey studies, and HEOR evidence — purpose-built for New Zealand&apos;s nationally administered,
               Medsafe-regulated healthcare environment.
             </p>
             <p className="text-muted-foreground leading-relaxed">

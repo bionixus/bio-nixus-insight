@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does BioNixus support Italy medical device and IVD market access research?',
+    answer:
+      'Italy combines EU MDR/IVDR CE marking with AIFA vigilance for certain device classes and hospital-level HTA-style evaluation at major IRCCS procurement committees. BioNixus conducts adoption research with clinical engineers, cath-lab directors, laboratory medicine heads, and hospital pharmacy buyers; maps competitive installed bases; and links device uptake to AIFA nota limitative and SSR PT dynamics when procedures are bundled with reimbursed drugs.',
+  },
 ];
 
 const jsonLd = [
@@ -99,10 +104,16 @@ export default function HealthcareMarketResearchItaly() {
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               BioNixus is a healthcare and pharmaceutical market research company in Italy, designing and executing
-              primary studies for pharma and biotech teams launching or growing in the Italian market. Our research
-              covers HCP insights in Italian, KOL mapping at IRCCS institutions, AIFA CTS/CPR payer and SSN
-              formulary research, patient journey studies, and HEOR evidence — purpose-built for Italy's
-              AIFA-regulated, SSN-administered healthcare environment with 20 regional SSR systems.
+              primary studies for pharma and biotech teams launching or growing in the Italian market. Our Italy work
+              sits inside the broader{' '}
+              <Link to="/healthcare-market-research" className="text-primary underline font-medium">
+                global healthcare market research hub
+              </Link>{' '}
+              — same EphMRA-aligned methods, GDPR governance, and primary fieldwork standards used across GCC, EU5,
+              and North America programmes. Our research covers HCP insights in Italian, KOL mapping at IRCCS
+              institutions, AIFA CTS/CPR payer and SSN formulary research, patient journey studies, and HEOR
+              evidence — purpose-built for Italy&apos;s AIFA-regulated, SSN-administered healthcare environment with
+              20 regional SSR systems.
             </p>
             <p className="text-muted-foreground leading-relaxed">
               Looking for pharmaceutical-specific research?{' '}
