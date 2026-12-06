@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How should teams plan research around AIFA CPR negotiations and regional SSR overlays?',
+    answer:
+      'National AIFA CPR pricing and CTS innovation classification set the ceiling, but Lombardia, Lazio, Veneto, and other SSR systems can impose additional formulary restrictions, regional tendering, or budget caps that delay uptake after national PFN listing. Effective Italy research therefore pairs national payer interviews with regional formulary and hospital pharmacy modules — especially for oncology biologics, rare diseases, and high-cost hospital-administered therapies where IRCCS concentration and SSR variation compound access risk.',
+  },
 ];
 
 const jsonLd = [
