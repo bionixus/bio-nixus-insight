@@ -15,7 +15,10 @@ import {
   ReportReadingProgress,
 } from '@/components/report-conversion';
 import { ReportPremiumHero } from '@/components/report-premium';
+import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
 import { finalizeStandaloneHealthcareFaqs } from '@/data/standaloneCountryReportContent';
+
+const PAGE_MODIFIED = '2026-12-06';
 
 const breadcrumbItems = [
   { name: 'Home', href: '/' },
@@ -48,6 +51,14 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus support Brazil-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Brazilian and Latin American pharmaceutical and medical device companies in entering GCC and MENA markets. From our London office, we provide SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender and hospital formulary data; physician panel surveys across all major therapeutic areas; and comparative Brazil vs. GCC market intelligence. Brazil and the GCC share several commercial parallels — large generic medicine markets, centralized public procurement, and premium private hospital sectors — that make BioNixus\'s cross-regional intelligence particularly relevant for Brazilian pharma companies planning MENA expansion.',
   },
+  {
+    question: 'How does CMED price regulation interact with private ANS channels in Brazil?',
+    answer: 'CMED caps factory (PCF) and consumer (PMC) prices for medicines sold in Brazil, with periodic adjustments tied to inflation, exchange rates, and industry negotiation frameworks. SUS procurement and ANS-regulated private plans must operate within those ceilings, but premium hospitals and supplemental insurance can still accelerate uptake of innovative brands when clinical differentiation justifies out-of-pocket top-ups. Forecasts that extrapolate only from SUS incorporation timelines routinely miss the ANS/private corridor where oncology biologics, GLP-1 agents, and specialty devices often reach meaningful share first.',
+  },
+  {
+    question: 'What should launch teams expect from CONITEC and PCDT timelines?',
+    answer: 'CONITEC reviews cost-effectiveness and budget impact from the SUS perspective; positive recommendations lead to incorporation into SUS protocols and PCDT treatment guidelines that define which patients qualify for reimbursed care. Even after incorporation, state and municipal implementation varies, and hospital-level P&T decisions at premium private networks proceed on independent calendars. BioNixus maps both public incorporation friction and private-hospital adoption pockets so access and medical teams stage investments where treated-in-practice volume actually emerges.',
+  },
 ], 'brazil');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/brazil-healthcare-market-report');
@@ -63,7 +74,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-08-22',
+    dateModified: PAGE_MODIFIED,
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {
@@ -78,7 +89,7 @@ const jsonLd = [
     countryName: "Brazil",
     marketSlug: "brazil",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-08-22",
+    modifiedDate: PAGE_MODIFIED,
   })
 ];
 
@@ -106,6 +117,21 @@ const BrazilHealthcareMarketReport = () => (
           ]}
         />
       <ReportContentWithAside config={REPORT_CONVERSION}>
+        <section className="section-padding bg-cream-dark" id="geo-answer-section">
+          <div className="container-wide max-w-4xl mx-auto">
+            <GeoLLMAnswerBlock
+              question="What is the Brazil healthcare market size in 2026?"
+              answer="Brazil's healthcare market is approximately USD 155–175 billion in 2026 — Latin America's largest — with a USD 26–30 billion pharmaceutical sector under ANVISA, dual SUS public and ANS private channels, and CONITEC/PCDT driving SUS incorporation."
+              points={[
+                { title: 'Market size', description: '~USD 165B healthcare; ~USD 28B pharma; ~USD 12B devices — SUS universal coverage plus ~50M ANS lives.' },
+                { title: 'Regulatory access', description: 'ANVISA registration; CONITEC HTA; PCDT protocols; CMED price ceilings.' },
+                { title: 'Channel strategy', description: 'SUS incorporation vs premium hospital (Einstein, Sírio-Libanês) acceleration paths.' },
+                { title: 'BioNixus intelligence', description: 'LATAM-to-GCC expansion research and Brazil in-country HCP/payer fieldwork.' },
+              ]}
+              summary="Use this Brazil healthcare market report for ANVISA/SUS context; brief BioNixus when forecasts must split public incorporation from private-hospital uptake."
+            />
+          </div>
+        </section>
         <section className="section-padding bg-cream-dark" id="executive-summary">
         <div className="container-wide max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Executive Summary</h2>

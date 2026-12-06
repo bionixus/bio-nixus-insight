@@ -24,6 +24,10 @@ function mergeThinTherapyFaqs(
   return [...base, ...appended];
 }
 
+function isCardiologyCorridor(area: string): boolean {
+  return area === 'cardiology' || area === 'cardiovascular';
+}
+
 const BIOLOGICS_SEO_TITLE = 'Biologics Market Research Services for Pharma | BioNixus';
 
 const IMMUNOLOGY_SEO_TITLE = 'Immunology Research Guide: Biologics & Patient Pathways | BioNixus';
@@ -658,7 +662,7 @@ export default function TherapyPage() {
                   { href: '#aesthetic-pathway', label: 'Demand dynamics' },
                   { href: '#aesthetic-modules', label: 'Research modules' },
                 ]
-              : area === 'cardiology'
+              : isCardiologyCorridor(area)
                 ? [
                     { href: '#cardiology-pathway', label: 'Pathway research' },
                     { href: '#cardiology-modules', label: 'Research modules' },
@@ -943,7 +947,7 @@ export default function TherapyPage() {
                   markets.
                 </p>
               </>
-            ) : area === 'cardiology' ? (
+            ) : isCardiologyCorridor(area) ? (
               <>
                 <p>
                   Cardiovascular portfolios depend on{' '}
@@ -1835,7 +1839,7 @@ export default function TherapyPage() {
         </>
       ) : null}
 
-      {area === 'cardiology' ? (
+      {isCardiologyCorridor(area) ? (
         <>
           <ReportPremiumSection
             id="cardiology-pathway"
