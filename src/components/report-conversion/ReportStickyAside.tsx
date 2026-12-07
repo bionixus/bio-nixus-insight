@@ -78,7 +78,12 @@ export function ReportStickyAside({ config, tocItems }: ReportStickyAsideProps) 
           Services overview
         </Link>
         {config.routingHint
-          ? `${config.canonicalPath === '/healthcare-market-research/germany' ? ': ' : ' — '}${config.routingHint}`
+          ? `${
+              config.canonicalPath === '/healthcare-market-research/germany' ||
+              config.canonicalPath === '/healthcare-market-research/uk'
+                ? ': '
+                : ' — '
+            }${config.routingHint}`
           : null}
       </p>
     </aside>

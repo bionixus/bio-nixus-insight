@@ -5,6 +5,13 @@ import {
   GERMANY_HUB_TITLE,
 } from '@/data/germanyHubCopy';
 import {
+  UK_HUB_DESCRIPTION,
+  UK_HUB_FAQS,
+  UK_HUB_H1,
+  UK_HUB_OG_DESCRIPTION,
+  UK_HUB_TITLE,
+} from '@/data/ukHubCopy';
+import {
   KSA_HUB_COMPANIES_COPY,
   UAE_HUB_COMPANIES_COPY,
 } from '@/data/healthcareHubCompaniesCopy';
@@ -256,50 +263,20 @@ export const COUNTRY_CONFIGS: Record<string, CountryConfig> = {
     name: 'United Kingdom',
     slug: 'uk',
     region: 'uk',
-    metaSuffix: 'UK pharmaceutical market research for NHS and private sector strategy decisions.',
-    ogDescription:
-      'BioNixus, headquartered in London, delivers UK pharmaceutical market research with MHRA and NICE awareness and broad NHS stakeholder coverage.',
-    h1: 'Pharmaceutical Market Research in the United Kingdom',
+    metaSuffix: 'UK healthcare and pharmaceutical market research for NICE and launch decisions.',
+    metaTitle: UK_HUB_TITLE,
+    metaDescription: UK_HUB_DESCRIPTION,
+    ogDescription: UK_HUB_OG_DESCRIPTION,
+    h1: UK_HUB_H1,
     relatedCountries: ['europe', 'saudi-arabia'],
     relatedTherapies: ['oncology', 'respiratory', 'immunology', 'biologics'],
     keyStats: [
-      { label: 'Pharma Market Size', value: '$35B+ annually' },
+      { label: 'Founded', value: '2012' },
+      { label: 'Clients in 48 countries', value: '118' },
+      { label: 'Studies in 2026', value: '127' },
       { label: 'Key Bodies', value: 'MHRA / NICE' },
-      { label: 'BioNixus Base', value: 'London HQ (Reg. 14408704)' },
-      { label: 'Healthcare Reach', value: '50+ NHS trust coverage' },
     ],
-    faqQuestions: [
-      {
-        question:
-          'What UK pharmaceutical market research capabilities does BioNixus provide?',
-        answer:
-          'BioNixus provides UK pharmaceutical market research programs that support commercial, medical, and access decisions across therapy areas. As a London-headquartered organization, we align studies with NHS and private-sector realities, including evidence expectations and stakeholder behavior patterns. Typical programs include physician attitude and usage studies, segmentation, treatment pathway analysis, message testing, and KOL mapping. We design outputs around decision usability, so teams can directly apply findings to launch planning, positioning, and engagement strategies. Our execution model combines rigorous methodology with practical interpretation, helping clients avoid data overload and focus on high-value actions. This is especially important in UK markets where timing, evidence quality, and stakeholder relevance strongly influence strategic outcomes.',
-      },
-      {
-        question:
-          'How does BioNixus support MHRA and NICE-sensitive market access insight in the UK?',
-        answer:
-          'In the UK, market access strategy requires evidence that aligns with both clinical and value expectations. BioNixus supports this by generating insight on stakeholder evidence thresholds, adoption barriers, and practical pathway dynamics relevant to MHRA and NICE-influenced decisions. We combine qualitative depth with quantitative confidence so teams can identify where value narratives resonate and where additional support is needed. Our studies help clarify trade-offs between clinical positioning, communication strategy, and payer-facing priorities. By connecting findings to specific access decisions, we help clients improve readiness for UK submissions and downstream stakeholder engagement. The result is a clearer, evidence-linked strategy that reduces misalignment risk between market access objectives and real-world stakeholder behavior.',
-      },
-      {
-        question:
-          'Can BioNixus conduct UK research across diverse specialties and NHS settings?',
-        answer:
-          'Yes. BioNixus supports research across a wide range of UK specialties and care settings, including primary, secondary, and tertiary environments where relevant to the study objective. We select respondents based on decision influence and pathway relevance, not just availability. This improves the quality of insight for therapy-specific planning and avoids overreliance on narrow samples. We also structure studies to capture differences in behavior between institutions and stakeholder types, which is critical when developing scalable UK strategy. Whether the need is launch-oriented, access-focused, or optimization-driven, this approach provides a balanced view of market reality and supports stronger cross-functional planning.',
-      },
-      {
-        question:
-          'What methods are most effective for UK healthcare and pharmaceutical market research?',
-        answer:
-          'The strongest UK programs usually combine quantitative and qualitative methods in a sequence tied to the business question. Quantitative work provides measurable confidence on segment demand, adoption intent, and trend patterns. Qualitative interviews provide the context behind those numbers, including evidence interpretation, practical barriers, and decision dynamics. BioNixus uses method combinations such as CATI, online studies, and focused depth interviews to produce balanced evidence for strategic use. We prioritize methodological fit over format preference, ensuring that outputs remain decision-ready and aligned with the timeline and objective. This approach helps teams act faster with higher confidence in the UK market.',
-      },
-      {
-        question:
-          'Why do UK and global teams use BioNixus for cross-market research planning?',
-        answer:
-          'Teams use BioNixus for cross-market planning because we connect UK insight with broader regional context in a consistent framework. For organizations operating across MENA and Europe, this is critical: they need local precision without losing strategic comparability. Our studies are designed with comparable core indicators plus market-specific modules, enabling leadership teams to identify what can be scaled and what must be adapted. This supports better portfolio decisions, sequencing choices, and resource allocation across markets. By combining UK depth with international integration, BioNixus helps teams build coherent growth strategies grounded in practical evidence rather than disconnected country snapshots.',
-      },
-    ],
+    faqQuestions: UK_HUB_FAQS.map((item) => ({ question: item.question, answer: item.answer })),
   },
   europe: {
     name: 'Europe',

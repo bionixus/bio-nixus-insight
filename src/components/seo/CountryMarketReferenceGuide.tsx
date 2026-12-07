@@ -10,7 +10,7 @@ type CountryMarketReferenceGuideProps = {
 };
 
 function withoutEmDash(text: string, countrySlug: string): string {
-  if (countrySlug !== 'germany') return text;
+  if (countrySlug !== 'germany' && countrySlug !== 'uk') return text;
   return text.replace(/\s*—\s*/g, ', ').replace(/—/g, ', ');
 }
 

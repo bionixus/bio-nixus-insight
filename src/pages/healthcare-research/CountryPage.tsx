@@ -21,6 +21,7 @@ import {
 import { SAUDI_ARABIA_COUNTRY_HUB_ENRICHMENT } from '@/data/saudiArabiaCountryHubEnrichment';
 import { getEditorialAuthorForCountrySlug } from '@/data/editorialAuthors';
 import { GERMANY_HUB_PROOF_STRIP, GERMANY_MARKET_REPORT_FAQ_LINKS } from '@/data/germanyHubCopy';
+import { UK_HUB_PROOF_STRIP, UK_MARKET_REPORT_FAQ_LINKS } from '@/data/ukHubCopy';
 import { getHealthcareHubCompaniesCopy } from '@/data/healthcareHubCompaniesCopy';
 import { therapyDisplayLabel } from '@/data/therapyDisplayLabels';
 import { getCtrSeo } from '@/data/ctr-seo-overrides';
@@ -29,6 +30,11 @@ import {
   GermanyHubReportLinks,
   GermanyHubServices,
 } from '@/pages/healthcare-research/GermanyHubSections';
+import {
+  UkHubOpener,
+  UkHubReportLinks,
+  UkHubServices,
+} from '@/pages/healthcare-research/UkHubSections';
 
 /**
  * Hub-and-spoke triad: /healthcare-market-research/{slug} ↔ /pharmaceutical-companies-{slug} ↔
@@ -221,8 +227,9 @@ export default function CountryPage() {
       : null;
 
   const isGermany = config.slug === 'germany';
+  const isUk = config.slug === 'uk';
   const hubCompaniesCopy = getHealthcareHubCompaniesCopy(config.slug);
-  const baseFaqItems = isGermany
+  const baseFaqItems = isGermany || isUk
     ? config.faqQuestions
     : Array.isArray(countryContent?.faq) && countryContent.faq.length > 0
       ? (countryContent.faq as { question: string; answer: string }[])
@@ -235,6 +242,12 @@ export default function CountryPage() {
           ? { ...item, answerLinks: GERMANY_MARKET_REPORT_FAQ_LINKS }
           : item,
       )
+    : isUk
+      ? config.faqQuestions.map((item) =>
+          item.question === 'Do you sell UK market size reports?'
+            ? { ...item, answerLinks: UK_MARKET_REPORT_FAQ_LINKS }
+            : item,
+        )
     : hubCompaniesCopy
       ? [
           { question: hubCompaniesCopy.faqQuestion, answer: hubCompaniesCopy.faqAnswer },
@@ -242,7 +255,7 @@ export default function CountryPage() {
         ]
       : baseFaqItems;
   const evidenceSafeStats = buildEvidenceSafeStats(config);
-  const heroHeading = isGermany
+  const heroHeading = isGermany || isUk
     ? config.h1
     : hubCompaniesCopy
       ? hubCompaniesCopy.h1
@@ -295,7 +308,7 @@ export default function CountryPage() {
         canonical={`/healthcare-market-research/${config.slug}`}
         jsonLd={buildCountryPageSchemas(config)}
         exactMeta={Boolean(ctrSeo)}
-        ogImageAlt={isGermany ? 'BioNixus healthcare and pharmaceutical market research' : undefined}
+        ogImageAlt={isGermany || isUk ? 'BioNixus healthcare and pharmaceutical market research' : undefined}
       />
 
       <HealthcareResearchPageShell
@@ -314,10 +327,12 @@ export default function CountryPage() {
           statsCaption:
             config.slug === 'germany'
               ? GERMANY_HUB_PROOF_STRIP
-              : config.slug === 'united-states'
-                ? 'Healthcare sizing: CMS NHE projections 2025–34 (June 2026).'
-                : '',
-          leadSlot: isGermany ? <GermanyHubReportLinks /> : undefined,
+              : config.slug === 'uk'
+                ? UK_HUB_PROOF_STRIP
+                : config.slug === 'united-states'
+                  ? 'Healthcare sizing: CMS NHE projections 2025–34 (June 2026).'
+                  : '',
+          leadSlot: isGermany ? <GermanyHubReportLinks /> : isUk ? <UkHubReportLinks /> : undefined,
           badges:
             config.slug === 'united-states'
               ? ['Published by BioNixus', 'Updated September 2026', 'CMS NHE 2026', countryAuthor ? `By ${countryAuthor.name}` : ''].filter(
@@ -328,6 +343,8 @@ export default function CountryPage() {
                 : undefined,
           description: isGermany ? (
             <GermanyHubOpener />
+          ) : isUk ? (
+            <UkHubOpener />
           ) : (
             <p>
               {config.slug === 'united-arab-emirates' ? (
@@ -428,13 +445,13 @@ export default function CountryPage() {
         ]}
         faq={{
           sectionId: faqSectionId,
-          title: isGermany
+          title: isGermany || isUk
             ? 'Frequently asked questions'
             : hubCompaniesCopy?.faqQuestion ?? `Frequently Asked Questions About Pharmaceutical Research in ${config.name}`,
           items: faqItems,
         }}
       >
-        {isGermany ? <GermanyHubServices /> : null}
+        {isGermany ? <GermanyHubServices /> : isUk ? <UkHubServices /> : null}
 
         {geoCluster ? (
           <div className="mb-8">
@@ -1147,7 +1164,7 @@ export default function CountryPage() {
       {isPharmaInsightsRweCountry(config.slug) ? (
         <ReportPremiumSection
           id="pharma-insights-rwe"
-          title={`Pharma insights & RWE — ${config.name}`}
+          title={isUk ? `Pharma insights and RWE: ${config.name}` : `Pharma insights & RWE — ${config.name}`}
           subtitle="Country spokes for pharmaceutical insight briefs and real-world evidence programmes."
           variant="muted"
         >

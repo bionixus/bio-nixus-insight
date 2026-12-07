@@ -552,15 +552,23 @@ export function getHealthcareMarketResearchCountryConfig(
     emailSubject:
       countrySlug === 'germany'
         ? 'Germany healthcare market research: BioNixus'
-        : `${countryName} healthcare market research — BioNixus`,
+        : countrySlug === 'uk'
+          ? 'UK healthcare market research: BioNixus'
+          : `${countryName} healthcare market research — BioNixus`,
     routingHint: `Mention ${regulator} formulary or tender priorities and your therapy area for faster routing.`,
     primaryCtaLabel:
-      countrySlug === 'germany' ? 'Request a Germany proposal' : `Schedule a ${countryName} research briefing`,
+      countrySlug === 'germany'
+        ? 'Request a Germany proposal'
+        : countrySlug === 'uk'
+          ? 'Request a UK proposal'
+          : `Schedule a ${countryName} research briefing`,
     consultationHeadline: `Ready for ${countryName} pharmaceutical market intelligence?`,
     consultationBody:
       countrySlug === 'germany'
         ? 'Germany studies are run from the Europe office in London, with German–English fieldwork for physician, payer and hospital research. Custom projects typically cost $10,000–$60,000. Request a scoped proposal.'
-        : countrySlug === 'united-states'
+        : countrySlug === 'uk'
+          ? 'UK studies are run from the Europe office in London for physician, payer and hospital research. Custom projects typically cost $10,000–$60,000. Request a scoped proposal.'
+          : countrySlug === 'united-states'
           ? 'BioNixus designs FDA-, CMS- and PBM-aware instruments, recruits US physicians and payers, and packages board-ready narratives for pharma, biotech, and medtech teams.'
           : HEALTHCARE_MR_HUB_BASE.consultationBody,
     asideDeskLabel: `${countryName} research desk`,
