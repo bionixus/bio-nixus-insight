@@ -56,7 +56,9 @@ export function ReportSectionVisual({
             <g transform="translate(48, 52)">
               <rect x="0" y="0" width="384" height="216" rx="16" fill="white" opacity="0.92" stroke="hsl(220 15% 90%)" />
               <text x="24" y="36" fill="hsl(220 47% 15%)" fontSize="13" fontWeight="600" fontFamily="Inter, sans-serif">
-                {label === 'Germany' ? `${label}: indexed growth outlook` : `${label} — indexed growth outlook`}
+                {label === 'Germany' || label === 'United Kingdom'
+                  ? `${label}: indexed growth outlook`
+                  : `${label} — indexed growth outlook`}
               </text>
               {[0, 1, 2, 3].map((i) => (
                 <line

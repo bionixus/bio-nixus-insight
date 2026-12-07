@@ -519,8 +519,11 @@
     },
     "/healthcare-market-research/uk": {
       "impressions": 2165,
-      "frozenAt": "2026-10-04",
-      "override": null
+      "frozenAt": "2026-12-07",
+      "override": {
+        "title": "Healthcare & Pharma Market Research in the UK | BioNixus",
+        "description": "Healthcare market research in the UK: NHS clinician, payer and KOL research for NICE and launch decisions. 127 studies in 2026. Proposal in 48 hours."
+      }
     },
     "/healthcare-market-research/united-states": {
       "impressions": 587,
