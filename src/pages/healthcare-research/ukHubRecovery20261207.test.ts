@@ -8,11 +8,11 @@ import {
   UK_HUB_DATE_MODIFIED,
   UK_HUB_DESCRIPTION,
   UK_HUB_FAQS,
-  UK_HUB_FREEZE_AT_TODO,
   UK_HUB_H1,
   UK_HUB_OG_DESCRIPTION,
   UK_HUB_PROOF_STRIP,
   UK_HUB_TITLE,
+  ukHubReviewedLabel,
 } from '@/data/ukHubCopy';
 import { COUNTRY_CONFIGS } from '@/lib/constants/countries';
 import { buildCountryPageSchemas, buildUkHubJsonLd } from '@/lib/seo/schemas';
@@ -101,7 +101,8 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
     expect(html).not.toContain('50+ NHS');
     expect(html).not.toMatch(/headquartered in London/i);
     expect(html).not.toMatch(/London-headquartered/i);
-    expect(html).not.toContain('Last reviewed');
+    expect(html).toContain(ukHubReviewedLabel(UK_HUB_DATE_MODIFIED));
+    expect(UK_HUB_DATE_MODIFIED).toBe('2026-12-07');
     const heroAt = html.indexOf('id="report-hero-title"');
     const footerAt = html.indexOf('<footer', heroAt);
     const pageBody = html.slice(heroAt, footerAt === -1 ? undefined : footerAt);
@@ -111,7 +112,6 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
       from = i + 1;
     }
     expect(emDashes, emDashes.join('\n')).toEqual([]);
-    expect(UK_HUB_DATE_MODIFIED).toBeNull();
   });
 
   it('replaces the GCC download with UK report links and shows six FAQs', () => {
@@ -138,7 +138,7 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
     expect(html).toContain('How we price');
   });
 
-  it('ships WebPage, Service, named breadcrumbs and FAQPage, and leaves dateModified for the merge date', () => {
+  it('sets WebPage dateModified to the merge date and keeps named breadcrumbs and FAQPage', () => {
     const graph = buildUkHubJsonLd();
     const serialized = JSON.stringify(graph);
     expect(serialized).not.toContain('—');
@@ -149,11 +149,13 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
       'FAQPage',
     ]);
     const webPage = graph['@graph'].find((node) => node['@type'] === 'WebPage') as { dateModified?: string };
-    expect(webPage).not.toHaveProperty('dateModified');
+    expect(webPage.dateModified).toBe(UK_HUB_DATE_MODIFIED);
+    expect(UK_HUB_DATE_MODIFIED).toBe('2026-12-07');
     for (const node of graph['@graph']) {
+      if (node['@type'] === 'WebPage') continue;
       expect(node).not.toHaveProperty('dateModified');
     }
-    expect(serialized).not.toContain('dateModified');
+    expect(serialized.match(/"dateModified"/g)).toEqual(['"dateModified"']);
     const crumbs = graph['@graph'].find((node) => node['@type'] === 'BreadcrumbList') as {
       itemListElement: Array<{ name: string; item: string }>;
     };
@@ -175,7 +177,8 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
     expect(head).toContain('"@type":"Service"');
     expect(head).toContain('Healthcare market research in the UK');
     expect(head).toContain('"name":"United Kingdom"');
-    expect(head).not.toContain('dateModified');
+    expect(head).toContain('"dateModified":"2026-12-07"');
+    expect(head.match(/dateModified/g)).toEqual(['dateModified']);
     expect(html).not.toMatch(/\b(Ipsos|IQVIA|Kantar|GfK)\b/);
     const packed = [
       UK_HUB_TITLE,
@@ -190,7 +193,7 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
     const freeze = JSON.parse(readFileSync(resolve(process.cwd(), 'data/seo/title-freeze.json'), 'utf8')) as {
       entries: Record<string, { frozenAt?: string; override?: { title: string; description: string } | null }>;
     };
-    expect(freeze.entries[PATH].frozenAt).toBe(UK_HUB_FREEZE_AT_TODO);
+    expect(freeze.entries[PATH].frozenAt).toBe('2026-12-07');
     expect(freeze.entries[PATH].override).toEqual({
       title: UK_HUB_TITLE,
       description: UK_HUB_DESCRIPTION,

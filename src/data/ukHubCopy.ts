@@ -1,18 +1,10 @@
 /**
- * Recovery copy for /healthcare-market-research/uk (7 Dec 2026 pack).
- *
- * TODO(merge-date): set UK_HUB_DATE_MODIFIED to the ISO merge date (YYYY-MM-DD)
- * and set data/seo/title-freeze.json frozenAt for this path to that same date.
- * Do not guess. #383 shipped the Germany hub without a date; #384 filled
- * 2026-11-30 only after that recovery merged. While the date is null, WebPage
- * JSON-LD omits dateModified and the page does not show a "Last reviewed" line.
+ * Recovery copy for /healthcare-market-research/uk.
+ * WebPage dateModified is the merge date, ISO date only.
  */
 
-/** ISO merge date, or null until this draft is merged. WebPage JSON-LD only. */
-export const UK_HUB_DATE_MODIFIED: string | null = null;
-
-/** title-freeze.json frozenAt until the merge date is known. */
-export const UK_HUB_FREEZE_AT_TODO = 'TODO-SET-ON-MERGE-DATE';
+/** Merge date of the UK hub recovery. WebPage JSON-LD only. */
+export const UK_HUB_DATE_MODIFIED = '2026-12-07';
 
 export const UK_HUB_PATH = '/healthcare-market-research/uk';
 export const UK_HUB_URL = 'https://www.bionixus.com/healthcare-market-research/uk';
