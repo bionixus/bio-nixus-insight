@@ -267,6 +267,11 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'We deliver centre concentration maps, KOL connectivity dossiers, persistence and discontinuation analysis, caregiver burden narratives, and access-risk registers tied to step therapy or funding exceptions—outputs medical, access, and brand teams can operationalise without reinterpretation.',
     },
+    {
+      question: 'How long does neurology market research take with BioNixus?',
+      answer:
+        'Feasibility and proposal turnaround is typically within 48 hours for GCC, UK, and European cells. Fieldwork duration depends on rarity of the indication and committee access requirements; most engagements complete core quant within 6–10 weeks with qual modules running in parallel where KOL depth is required.',
+    },
   ],
   'digital-health': [
     {
@@ -289,6 +294,11 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'We pair clinician adoption studies with payer-adjacent interviews, procurement stakeholder mapping, and pricing scenario tests—linking findings to diabetes, cardiology, or respiratory hubs where companion services intersect pharmaceutical franchises.',
     },
+    {
+      question: 'What evidence do hospital CIOs require before scaling digital health?',
+      answer:
+        'Beyond clinical pilots, buyers typically require penetration-test summaries, DPIA or GDPR-equivalent documentation, uptime SLAs, EHR integration specs, and a named clinical owner who will absorb workflow change. BioNixus documents these gates in procurement maps so product teams invest in release criteria that unlock budget—not demo features that stall at security review.',
+    },
   ],
   dermatology: [
     {
@@ -310,6 +320,11 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       question: 'How does BioNixus support dermatology teams?',
       answer:
         'We deliver step-therapy maps, KOL and centre archetypes, message tests on safety monitoring and flare fear, and competitive scenarios for biosimilar or small-molecule entry—linked to aesthetic-medicine and GCC pharmaceutical context where portfolios overlap.',
+    },
+    {
+      question: 'Why combine dermatology and aesthetic medicine research?',
+      answer:
+        'Injectable portfolios, energy-based devices, and prescription biologics increasingly share commercial teams and influencer-driven demand curves. Combined modules prevent double-counting HCP time in fieldwork and clarify where medical versus cosmetic positioning changes payer and patient expectations in Gulf private markets.',
     },
   ],
   biosimilars: [

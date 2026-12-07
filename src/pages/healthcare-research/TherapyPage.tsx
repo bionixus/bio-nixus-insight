@@ -1922,6 +1922,266 @@ export default function TherapyPage() {
         </>
       ) : null}
 
+      {area === 'neurology-cns' ? (
+        <>
+          <ReportPremiumSection
+            id="neurology-pathway"
+            title="Neurology and CNS research: diagnostic delay and specialist gates that shrink addressable share"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <p>
+                CNS programmes fail forecasts when epidemiologic prevalence is mistaken for initiation-eligible cohorts.
+                BioNixus measures{' '}
+                <strong className="font-medium text-foreground">referral latency</strong>,{' '}
+                <strong className="font-medium text-foreground">testing throughput</strong>, and{' '}
+                <strong className="font-medium text-foreground">high-cost drug committee criteria</strong> for MS,
+                epilepsy, migraine, movement disorders, and neurodegenerative categories across MENA, the UK, and Europe.
+              </p>
+              <p>
+                Diagnostic delay—MRI access, cognitive assessment queues, lumbar puncture refusal, or payer-required
+                step documentation—often removes more patients from the funnel than clinical contraindication. Centre
+                concentration at university neurology institutes and private MS hubs means share moves with a handful of
+                KOL networks rather than national averages.
+              </p>
+              <p>
+                Link to{' '}
+                <Link to="/healthcare-market-research" className="text-primary underline">
+                  healthcare market research
+                </Link>
+                ,{' '}
+                <Link to="/services/market-access" className="text-primary underline">
+                  market access research
+                </Link>
+                , and{' '}
+                <Link to="/methodology" className="text-primary underline">
+                  BioNixus methodology
+                </Link>{' '}
+                when rare-disease funding exceptions or step therapy shape neurology uptake.
+              </p>
+            </div>
+          </ReportPremiumSection>
+          <ReportPremiumSection
+            id="neurology-modules"
+            title="Modules BioNixus integrates for neurology and CNS engagements"
+            variant="muted"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <ul className="list-disc pl-6 space-y-3 marker:text-primary">
+                <li>
+                  <strong className="text-foreground">Pathway friction registers:</strong> where patients exit before
+                  reaching initiation-eligible status and which operational fixes change committee approval rates.
+                </li>
+                <li>
+                  <strong className="text-foreground">Centre and KOL concentration maps:</strong> university institutes,
+                  private MS corridors, and caregiver burden narratives that influence persistence and switching.
+                </li>
+                <li>
+                  <strong className="text-foreground">Monitoring and administration burden tests:</strong> infusion
+                  scheduling, home administration, and nursing capacity constraints that suppress titration in practice.
+                </li>
+              </ul>
+              <p>
+                Engagement outputs include centre concentration dossiers, persistence and discontinuation analysis, and
+                caregiver burden narratives that medical affairs and access teams can deploy without re-segmenting
+                survey tables. Scenarios link to{' '}
+                <Link to="/healthcare-market-research/services/heor-rwe" className="text-primary underline">
+                  HEOR and real-world evidence
+                </Link>{' '}
+                when funding exceptions or high-cost drug policies require economic substantiation beyond clinical
+                endorsement alone.
+              </p>
+              <p>
+                For multi-market launches, BioNixus aligns neurology modules with{' '}
+                <Link to="/healthcare-market-research/therapy/rare-diseases" className="text-primary underline">
+                  rare disease market research
+                </Link>{' '}
+                when orphan funding pathways and centre-of-excellence networks overlap—avoiding duplicate KOL interviews
+                and keeping addressable-population assumptions consistent across affiliate planning decks.
+              </p>
+              <p>
+                Typical neurology engagements include anonymised physician and nurse surveys, payer-policy desk
+                research, and selective KOL depth interviews when committee behaviour—not sample means—drives access.
+                Deliverables are formatted for medical, access, and brand teams without additional analytics rework.
+              </p>
+            </div>
+          </ReportPremiumSection>
+        </>
+      ) : null}
+
+      {area === 'digital-health' ? (
+        <>
+          <ReportPremiumSection
+            id="digital-health-adoption"
+            title="Digital health commercialisation: where pilots stall before budget release"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <p>
+                SaMD, remote monitoring, and connected-care tools fail scale-up when IT security review, reimbursement
+                coding ambiguity, or nursing workflow interruption block procurement despite positive clinical pilots.
+                BioNixus isolates the{' '}
+                <strong className="font-medium text-foreground">budget owner</strong>,{' '}
+                <strong className="font-medium text-foreground">data-governance gate</strong>, and{' '}
+                <strong className="font-medium text-foreground">EHR integration requirement</strong> that must be satisfied
+                before a hospital or payer releases funds.
+              </p>
+              <p>
+                GCC markets mix national digital-health strategies with hospital-level autonomy; UK and European systems
+                differ on telehealth reimbursement maturity and liability allocation. Comparable research cores with local
+                payer and IT modules prevent false analogies from US digital-health adoption curves.
+              </p>
+              <p>
+                Cross-link to{' '}
+                <Link to="/healthcare-market-research/therapy/diabetes" className="text-primary underline">
+                  diabetes market research
+                </Link>{' '}
+                and{' '}
+                <Link to="/healthcare-market-research/therapy/cardiovascular" className="text-primary underline">
+                  cardiovascular market research
+                </Link>{' '}
+                when companion apps or RPM intersect pharmaceutical franchises.
+              </p>
+            </div>
+          </ReportPremiumSection>
+          <ReportPremiumSection
+            id="digital-health-modules"
+            title="Modules BioNixus integrates for digital health engagements"
+            variant="muted"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <ul className="list-disc pl-6 space-y-3 marker:text-primary">
+                <li>
+                  <strong className="text-foreground">Procurement stakeholder mapping:</strong> CIO, CMO, nursing ops,
+                  and payer medical policy teams that score SaMD purchases differently from capital equipment.
+                </li>
+                <li>
+                  <strong className="text-foreground">Reimbursement and coding readiness:</strong> where ambiguity—not
+                  clinical objection—blocks claims and therefore adoption at scale.
+                </li>
+                <li>
+                  <strong className="text-foreground">Clinician workflow ethnography:</strong> time-motion and alert-fatigue
+                  findings that explain divergence between pilot enthusiasm and ward-level use.
+                </li>
+              </ul>
+              <p>
+                Pricing scenario tests and competitive positioning modules stress-test whether subscription, per-device,
+                or outcomes-linked models match payer tolerance in each market cell. Findings feed{' '}
+                <Link to="/market-research-healthcare" className="text-primary underline">
+                  healthcare market research services
+                </Link>{' '}
+                proposals so digital and pharmaceutical workstreams share procurement intelligence instead of duplicating
+                hospital access interviews.
+              </p>
+              <p>
+                Regulatory classification (SaMD versus wellness device) changes which procurement gate applies; BioNixus
+                documents classification assumptions early so studies target the committee that will actually sign the
+                purchase order—not the innovation sponsor who championed the pilot.
+              </p>
+            </div>
+          </ReportPremiumSection>
+        </>
+      ) : null}
+
+      {area === 'dermatology' ? (
+        <>
+          <ReportPremiumSection
+            id="dermatology-access"
+            title="Dermatology access: step therapy, patient activation, and biologic sequencing"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <p>
+                Dermatology portfolios blend immune-mediated disease, biologics, small molecules, and medical-aesthetic
+                crossover—so forecasts fail when payer prior-authorization friction is treated as low because
+                specialist enthusiasm is high. BioNixus quantifies{' '}
+                <strong className="font-medium text-foreground">step-therapy documentation burden</strong>,{' '}
+                <strong className="font-medium text-foreground">patient-driven demand</strong>, and{' '}
+                <strong className="font-medium text-foreground">pharmacy substitution</strong> across MENA private
+                channels and UK/EU5 rebate environments.
+              </p>
+              <p>
+                Visible disease and social-media awareness accelerate requests for specific biologics where coverage
+                allows, but GP gatekeeping and dermatologist bandwidth still shape who reaches initiation. Research must
+                pair prescriber behaviour with patient activation patterns—not survey intent alone.
+              </p>
+              <p>
+                See also{' '}
+                <Link to="/healthcare-market-research/therapy/aesthetic-medicine" className="text-primary underline">
+                  aesthetic medicine market research
+                </Link>{' '}
+                and the{' '}
+                <Link to="/healthcare-market-research" className="text-primary underline">
+                  healthcare market research hub
+                </Link>{' '}
+                for portfolio overlap where injectables and devices share commercial teams.
+              </p>
+            </div>
+          </ReportPremiumSection>
+          <ReportPremiumSection
+            id="dermatology-modules"
+            title="Modules BioNixus integrates for dermatology engagements"
+            variant="muted"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <ul className="list-disc pl-6 space-y-3 marker:text-primary">
+                <li>
+                  <strong className="text-foreground">Step-therapy and PA forensics:</strong> months lost to
+                  documentation—not clinical rejection—before biologic approval.
+                </li>
+                <li>
+                  <strong className="text-foreground">KOL and centre archetypes:</strong> academic dermatology versus
+                  high-volume private clinics with different adoption speed and price sensitivity.
+                </li>
+                <li>
+                  <strong className="text-foreground">Biosimilar and small-molecule entry scenarios:</strong> message tests
+                  on flare fear, safety monitoring, and persistence narratives before defence budgets are committed.
+                </li>
+              </ul>
+              <p>
+                Regional modules cover GCC private dermatology corridors—where cash pay and supplemental insurance
+                accelerate biologic uptake—and UK/EU5 systems where rebate mechanics and pharmacist substitution shape
+                erosion differently than MENA analogues suggest. Connect outputs to{' '}
+                <Link to="/gcc-pharmaceutical-market-research" className="text-primary underline">
+                  GCC pharmaceutical market research
+                </Link>{' '}
+                when immune-mediated portfolios span Gulf and European affiliates in one launch wave.
+              </p>
+            </div>
+          </ReportPremiumSection>
+          <ReportPremiumSection
+            id="dermatology-proof-points"
+            title="Proof points: patient activation without ignoring payer friction"
+            variant="muted"
+          >
+            <div className="space-y-6 text-muted-foreground leading-relaxed">
+              <p>
+                A biologic dermatology launch in the GCC assumed specialist endorsement would convert quickly; uptake
+                lagged because prior-authorization templates required six months of failed topicals before approval—even
+                when dermatologists intended early escalation. BioNixus mapped PA wording and nurse-administration
+                burden, then tested streamlined documentation messaging with payer medical reviewers and clinic managers.
+                Approval cycle time fell materially in surveyed practices, aligning forecasts with treated patients
+                rather than label-eligible prevalence alone.
+              </p>
+              <p>
+                In the UK, a small-molecule entrant underestimated GP gatekeeping: patients requested branded therapy on
+                social channels, but GP formularies enforced step edits that dermatologists could not bypass without
+                administrative rework. Research quantified where GP counselling—not clinical disagreement—blocked
+                initiation, enabling medical education to target primary-care templates and shared-care protocols instead
+                of additional KOL events that did not move volume.
+              </p>
+              <p>
+                BioNixus proposals for dermatology programmes quote fieldwork cells, incentive structures, and
+                compliance-reviewed instruments up front so medical and legal reviewers can clear outreach before
+                launch-critical windows close. Findings are archived with methodology notes for syndicated audit
+                reconciliation when internal claims trackers need external validation.
+              </p>
+              <p>
+                Request a scoping brief via the contact form when you need country-specific dermatology cells beyond the
+                MENA, UK, and Europe coverage described on this page.
+              </p>
+            </div>
+          </ReportPremiumSection>
+        </>
+      ) : null}
+
       {area === 'biosimilars' ? (
         <>
           <ReportPremiumSection

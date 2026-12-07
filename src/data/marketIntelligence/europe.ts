@@ -69,6 +69,21 @@ export const europeMarketIntelligence: Record<string, MarketIntelligence> = {
       { condition: "Cardiovascular disease", stat: "170,000 heart attacks/year; ~7.6 million living with CVD", source: "BHF Heart Statistics 2024" },
       { condition: "Type 2 Diabetes", stat: "4.4 million diagnosed with diabetes in UK (90% T2DM)", source: "Diabetes UK 2024" },
     ],
+    deviceRegistrationSteps: [
+      { step: 1, action: "Confirm UKCA or accepted CE marking pathway for Great Britain", body: "Manufacturer / UK Responsible Person", timeline: "Before MHRA listing", notes: "Northern Ireland continues to accept CE marking under the Windsor Framework; GB requires UKCA for long-term market placement" },
+      { step: 2, action: "Appoint UK Responsible Person (where manufacturer is outside UK)", body: "UKRP", timeline: "Parallel to technical file prep", notes: "UKRP holds vigilance and registration accountability for imported devices" },
+      { step: 3, action: "MHRA device registration on the UK database", body: "MHRA", timeline: "4–8 weeks typical", notes: "All Class I (sterile/measuring), IIa, IIb, and III devices must be registered before supply" },
+      { step: 4, action: "Notified Body assessment (Class IIa+ under UKCA route)", body: "UK Approved Body", timeline: "3–12 months by class", notes: "Legacy CE certificates accepted transitionally; manufacturers plan separate EU MDR and UKCA dossiers post-Brexit" },
+      { step: 5, action: "NHS Supply Chain framework application (England acute procurement)", body: "NHS Supply Chain category towers", timeline: "6–18 months", notes: "Framework inclusion is prerequisite for high-volume NHS trust procurement across surgical, imaging, cardiovascular, and diagnostics categories" },
+      { step: 6, action: "Scotland / Wales / Northern Ireland parallel listing", body: "NSS, NHS Wales Shared Services, BSO NI", timeline: "3–9 months post-England listing", notes: "Devolved procurement organisations mirror but do not automatically inherit England framework awards" },
+      { step: 7, action: "Private hospital commercial contracting", body: "HCA UK, Spire, Nuffield, Ramsay", timeline: "3–6 months", notes: "Independent procurement outside NHS frameworks — faster adoption corridors for robotics and premium implants" },
+    ],
+    bionixusCapabilities: [
+      "NHS Supply Chain and ICB adoption intelligence for novel implants and diagnostics",
+      "MHRA / UKCA regulatory pathway mapping for GB versus Northern Ireland supply",
+      "Primary research with biomedical engineers, cath-lab leads, and trust procurement managers",
+      "GCC/MENA distributor and SFDA/MOHAP entry support for UK manufacturers expanding east",
+    ],
   },
   'germany': {
     slug: "germany",
@@ -136,6 +151,21 @@ export const europeMarketIntelligence: Record<string, MarketIntelligence> = {
       { condition: "Cancer", stat: "~510,000 new diagnoses/year; prostate, breast, colorectal, lung most prevalent", source: "Robert Koch Institut (RKI) Cancer Report 2023" },
       { condition: "Cardiovascular disease", stat: "~350,000 myocardial infarctions/year; leading cause of mortality", source: "DGK Deutsche Gesellschaft für Kardiologie 2023" },
       { condition: "Type 2 Diabetes", stat: "~8.5 million diagnosed; prevalence ~10.5% of adults", source: "DZD (Deutsches Zentrum für Diabetesforschung) 2024" },
+    ],
+    deviceRegistrationSteps: [
+      { step: 1, action: "EU MDR CE marking via Notified Body (Class IIa+)", body: "Notified Body under Regulation (EU) 2017/745", timeline: "6–18 months by class", notes: "Germany is a major reference market; EUDAMED registration and SSCP obligations apply for implantable and Class III devices" },
+      { step: 2, action: "BfArM market surveillance registration and vigilance setup", body: "BfArM", timeline: "Parallel to first commercial supply", notes: "National competent authority for incident reporting, FSCA coordination, and market surveillance inspections" },
+      { step: 3, action: "NUB application to InEK (novel hospital technology surcharge)", body: "InEK / hospital operators", timeline: "Annual window; decision within assessment year", notes: "NUB Status 1 unlocks temporary DRG surcharge negotiations — critical for robots, advanced implants, and novel diagnostics" },
+      { step: 4, action: "DRG procedure mapping and hospital contracting", body: "University centres (UKM, Charité) and Maximalversorger", timeline: "3–12 months post-NUB or standard DRG", notes: "Bundled DRG payment includes device cost unless separate supply contract negotiated for high-value implants" },
+      { step: 5, action: "GKV Hilfsmittelverzeichnis listing (outpatient / home-care devices)", body: "GKV-Spitzenverband", timeline: "6–12 months", notes: "Applies to glucose monitors, wound care, CPAP, orthotics, and other ambulatory device categories" },
+      { step: 6, action: "Private hospital group central procurement (Helios, Asklepios, Sana)", body: "Group purchasing organisations", timeline: "3–9 months", notes: "Category managers benchmark EU tenders; faster corridors for proven interventional platforms" },
+      { step: 7, action: "GCC/MENA distributor alignment for export-focused SME manufacturers", body: "Commercial / authorized rep network", timeline: "Post-EU launch", notes: "German SME medtech (KARL STORZ, Dräger, B. Braun portfolio companies) often sequence EU MDR first, then SFDA/MOHAP Gulf filings" },
+    ],
+    bionixusCapabilities: [
+      "NUB and DRG reimbursement forensics for hospital novel technologies",
+      "University hospital and private group procurement intelligence across 34 Universitätsklinikums",
+      "Primary research with cardiac surgeons, radiology service leads, and biomedical engineering heads",
+      "GCC hospital tender and SFDA pathway support for German manufacturers entering Saudi Arabia and UAE",
     ],
   },
   'france': {
