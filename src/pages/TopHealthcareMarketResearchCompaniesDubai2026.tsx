@@ -446,7 +446,7 @@ export default function TopHealthcareMarketResearchCompaniesDubai2026() {
                   pharmaceutical market research Dubai guide
                 </Link>{' '}
                 and{' '}
-                <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline">
+                <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">
                   UAE pharmaceutical market research guide
                 </Link>.
               </p>
@@ -628,7 +628,7 @@ export default function TopHealthcareMarketResearchCompaniesDubai2026() {
                   pharmaceutical market research Dubai guide
                 </Link>{' '}
                 and{' '}
-                <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline">
+                <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">
                   UAE pharmaceutical market research overview
                 </Link>{' '}
                 for methodology details.
@@ -714,7 +714,7 @@ export default function TopHealthcareMarketResearchCompaniesDubai2026() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { to: '/pharmaceutical-market-research-dubai', label: 'Pharmaceutical Market Research Dubai', desc: 'Full-service pharma research for Dubai and UAE market entry and commercial strategy.' },
-                { to: '/uae-pharmaceutical-market-research', label: 'UAE Pharmaceutical Market Research', desc: 'Comprehensive guide to pharmaceutical market research across the UAE.' },
+                { to: '/healthcare-market-research/uae', label: 'UAE Pharmaceutical Market Research', desc: 'Comprehensive guide to pharmaceutical market research across the UAE.' },
                 { to: '/insights/top-market-research-companies-uae-2026', label: 'Top Market Research Companies UAE', desc: 'General and consumer market research firms across the UAE for 2026.' },
                 { to: '/insights/top-healthcare-market-research-companies-abu-dhabi-2026', label: 'Top Healthcare MRC in Abu Dhabi', desc: 'City-specific guide for Abu Dhabi pharma and healthcare research (DoH).' },
                 { to: '/insights/top-healthcare-market-research-companies-saudi-arabia-2026', label: 'Top Healthcare MRC in Saudi Arabia', desc: 'SFDA-aware healthcare research companies in the KSA market.' },

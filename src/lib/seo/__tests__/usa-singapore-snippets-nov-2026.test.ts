@@ -15,7 +15,6 @@ const sitemap = read('public/sitemap.xml');
 
 /** Frozen URLs: the live title stays byte-identical; only the clipped "..." description is replaced. */
 const FROZEN_DESCRIPTION_ONLY: Record<string, string> = {
-  '/healthcare-market-research/united-states': 'Healthcare Market Research in United States | BioNixus',
   '/usa-healthcare-market-report': 'USA Healthcare Market Research Report 2026 | BioNixus',
   '/usa-medical-devices-market-report': 'USA Medical Devices Market Report 2026 | BioNixus Research',
   '/healthcare-market-research-singapore': 'Healthcare Market Research Company in Singapore | BioNixus',
@@ -26,7 +25,8 @@ const FROZEN_DESCRIPTION_ONLY: Record<string, string> = {
 };
 
 const UNFROZEN = [
-  '/healthcare-market-research-usa',
+  // 2026-12-08: /healthcare-market-research-usa 301s into this hub, which took the company-intent title.
+  '/healthcare-market-research/united-states',
   '/pharmaceutical-market-research-usa',
   '/pharmaceutical-companies-usa',
   '/pharmaceutical-market-research-singapore',

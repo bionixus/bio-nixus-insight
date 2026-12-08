@@ -107,7 +107,7 @@ export function GermanyHubServices() {
           <h3 className="text-lg font-semibold text-foreground mb-1">KOL mapping</h3>
           <p>
             Influence at university hospitals and specialty societies by therapy area.{' '}
-            <Link to="/healthcare-market-research/services/kol-mapping" className="text-primary font-medium hover:underline">
+            <Link to="/services/kol-stakeholder-mapping" className="text-primary font-medium hover:underline">
               KOL mapping
             </Link>
             .

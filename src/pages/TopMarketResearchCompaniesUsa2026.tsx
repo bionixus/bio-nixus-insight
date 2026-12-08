@@ -589,7 +589,7 @@ export default function TopMarketResearchCompaniesUsa2026() {
                 { to: '/pharmaceutical-companies-usa', label: 'Pharmaceutical companies in the USA', desc: 'The companies we study — manufacturers, MNCs, and distributors.' },
                 { to: '/insights/top-healthcare-market-research-companies-usa-2026', label: 'Top Healthcare MRC in USA', desc: 'Deep dive into the top healthcare and pharma research firms in the US — IRB compliance, KOL mapping, PBM payer research.' },
                 { to: '/pharmaceutical-market-research-usa', label: 'US Pharmaceutical Market Research', desc: 'FDA-aligned pharmaceutical research covering HCP surveys, KOL mapping, PBM payer research, and IRA intelligence.' },
-                { to: '/healthcare-market-research-usa', label: 'Healthcare Market Research USA', desc: 'US healthcare research overview — HCP surveys, payer research, HEOR, and patient studies.' },
+                { to: '/healthcare-market-research/united-states', label: 'Healthcare Market Research USA', desc: 'US healthcare research overview — HCP surveys, payer research, HEOR, and patient studies.' },
                 { to: '/usa-healthcare-market-report', label: 'USA Healthcare Market Report', desc: 'Market sizing, FDA/CMS landscape, IRA impact, and regulatory outlook for the US healthcare market.' },
                 { to: '/insights/top-market-research-companies-uae-2026', label: 'Top MRC in UAE', desc: 'General market research firms operating across the UAE for 2026.' },
                 { to: '/insights/top-healthcare-market-research-companies-uae-2026', label: 'Top Healthcare MRC in UAE', desc: 'MOHAP/DHA/DOH-aware healthcare research firms across the UAE.' },

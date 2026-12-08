@@ -17,7 +17,7 @@ export default function SpecialistPhysicianPanelUae() {
       links={[
         { to: '/gcc-hcp-recruitment-market-research', label: 'GCC HCP recruitment market research', primary: true },
         { to: '/pharma-fieldwork-uae', label: 'Pharma fieldwork UAE', primary: true },
-        { to: '/uae-pharmaceutical-market-research', label: 'UAE pharmaceutical market research' },
+        { to: '/healthcare-market-research/uae', label: 'UAE pharmaceutical market research' },
         { to: '/brand-tracking-pharma-gcc', label: 'Brand tracking pharma GCC' },
         { to: '/contact', label: 'Request panel feasibility' },
       ]}

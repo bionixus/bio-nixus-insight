@@ -105,7 +105,7 @@ describe('GSC 17 Sep–14 Oct 2026 buyer CTR rewrites', () => {
 
   it('targets the GSC queries in titles and leaves URLs unchanged', () => {
     expect(getCtrSeo('/healthcare-market-research')?.title).toBe(
-      'Healthcare Market Research Company | Saudi, UAE & GCC',
+      'Healthcare Market Research Company for Pharma | BioNixus',
     );
     expect(getCtrSeo('/blog/healthcare-overview-egypt-market-2026')?.title).toBe(
       'Cairo Hospitals Ranked 2026 | Kasr Al-Ainy & Cleopatra',
@@ -236,9 +236,9 @@ describe('GSC 17 Sep–14 Oct 2026 SSR titles, H1s and FAQs', () => {
       .join('\n');
   });
 
-  it('SSRs the hub with the GCC company title, unchanged H1 and a matching FAQPage', () => {
+  it('SSRs the hub with the global company title, unchanged H1 and a matching FAQPage', () => {
     expect(hubHead.replace(/&amp;/g, '&')).toContain(
-      'Healthcare Market Research Company | Saudi, UAE & GCC',
+      'Healthcare Market Research Company for Pharma | BioNixus',
     );
     expect(h1Text(hubHtml)).toBe('Healthcare Market Research Company for Pharma & MedTech');
     expect(hubHtml.match(/<h1[\s>]/g)?.length).toBe(1);

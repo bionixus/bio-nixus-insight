@@ -1960,7 +1960,7 @@ const BlogPost = ({ fixedSlug }: BlogPostProps = {}) => {
                 {slug === 'market-access-research-uae-2026' ? (
                   <p className="text-sm text-muted-foreground mb-4">
                     Need a partner to run it?{' '}
-                    <Link to="/uae-pharmaceutical-market-research" className="text-primary font-medium hover:underline">
+                    <Link to="/healthcare-market-research/uae" className="text-primary font-medium hover:underline">
                       Healthcare market research company in UAE
                     </Link>{' '}
                     (Dubai office, DHA/DOH/MOHAP/EDE).

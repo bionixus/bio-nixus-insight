@@ -98,7 +98,7 @@ const About = () => {
   const contactPath = localizedContactPath(language);
   const homePath = getLocalizedPathForLanguage('/', language);
   const saPath = '/market-research-saudi-arabia-pharmaceutical';
-  const uaePath = '/uae-pharmaceutical-market-research';
+  const uaePath = '/healthcare-market-research/uae';
   const egyptPath = '/egypt-pharmaceutical-market-research';
   const pharmaIndustriesPath = '/pharma-healthcare-industries';
   const industriesHubPath = '/bionixus-industries';

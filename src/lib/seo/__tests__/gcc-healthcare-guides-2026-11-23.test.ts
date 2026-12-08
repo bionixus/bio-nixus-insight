@@ -21,7 +21,7 @@ const PAGES = [
     datePublished: '2026-06-12',
     places: 'Cairo · Alexandria · Upper Egypt',
     links: [
-      '/egypt-healthcare-market-research',
+      '/healthcare-market-research/egypt',
       '/insights/top-pharmaceutical-market-research-companies-egypt-2026',
       '/insights/top-market-research-companies-egypt-2026',
       '/egypt-obesity-market',

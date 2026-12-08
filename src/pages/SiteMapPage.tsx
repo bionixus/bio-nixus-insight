@@ -76,7 +76,6 @@ const staticLinks = [
   { to: '/market-research-saudi', label: 'Market Research Saudi' },
   { to: '/market-research-saudi-arabia-pharmaceutical', label: 'Healthcare Market Research Company Saudi Arabia' },
   { to: '/pharma-fieldwork-saudi-arabia', label: 'Pharma Fieldwork Saudi Arabia' },
-  { to: '/uae-pharmaceutical-market-research', label: 'Healthcare Market Research Company UAE' },
   { to: '/pharma-fieldwork-uae', label: 'Pharma Fieldwork UAE' },
   { to: '/egypt-pharmaceutical-market-research', label: 'Healthcare Market Research Company Egypt' },
   { to: '/pharma-fieldwork-egypt', label: 'Pharma Fieldwork Egypt' },
@@ -116,7 +115,7 @@ const staticLinks = [
 const globalWebsitesCountryLinks = [
   { to: '/healthcare-market-research/saudi-arabia', label: 'Saudi Arabia — pharma market entry blueprint' },
   { to: '/healthcare-market-research/uae', label: 'UAE — pharmaceutical go-to-market blueprint' },
-  { to: '/healthcare-market-research-usa', label: 'United States — pharmaceutical market entry' },
+  { to: '/healthcare-market-research/united-states', label: 'United States — pharmaceutical market entry' },
   { to: '/healthcare-market-research/uk', label: 'United Kingdom — pharmaceutical market entry' },
   { to: '/healthcare-market-research/germany', label: 'Germany — pharmaceutical market entry' },
   { to: '/healthcare-market-research/france', label: 'France — pharmaceutical market entry' },
@@ -875,7 +874,7 @@ export default function SiteMapPage() {
                   id="section-global"
                   icon={Globe2}
                   title="Global websites — market entry blueprints"
-                  description="Go-to-market and commercialization intelligence by country (distinct from healthcare MR service hubs). Proposal in 24 hours."
+                  description="Go-to-market and commercialization intelligence by country (distinct from healthcare MR service hubs). Proposal in 48 hours."
                   countLabel={`${globalWebsitesCountryLinks.length} countries`}
                 >
                   <ul className="grid gap-2 sm:grid-cols-2">
@@ -907,7 +906,7 @@ export default function SiteMapPage() {
                   id="section-reports"
                   icon={BarChart3}
                   title="Market intelligence reports"
-                  description="Healthcare and medical devices outlooks across GCC, key EU markets, Americas, and APAC corridors. Proposal in 24 hours."
+                  description="Healthcare and medical devices outlooks across GCC, key EU markets, Americas, and APAC corridors. Proposal in 48 hours."
                   countLabel={`${marketReportLinks.length} reports`}
                 >
                   <ul className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">
@@ -958,7 +957,7 @@ export default function SiteMapPage() {
                   id="section-locales"
                   icon={Globe2}
                   title="Languages & localized hubs"
-                  description="Regional language routes mirroring flagship healthcare positioning pages. Proposal in 24 hours."
+                  description="Regional language routes mirroring flagship healthcare positioning pages. Proposal in 48 hours."
                   countLabel={`${localizedLinks.length} routes`}
                 >
                   <ul className="grid gap-2 sm:grid-cols-2">

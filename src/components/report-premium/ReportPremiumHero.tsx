@@ -20,10 +20,6 @@ const COUNTRY_SAMPLE_PDF: Record<string, { reportName: string; pdfPath: string }
     reportName: 'USA Healthcare Market Report 2026',
     pdfPath: '/downloads/usa-healthcare-market-report-2026-sample.pdf',
   },
-  '/healthcare-market-research-usa': {
-    reportName: 'USA Healthcare Market Report 2026',
-    pdfPath: '/downloads/usa-healthcare-market-report-2026-sample.pdf',
-  },
   '/brazil-healthcare-market-report': {
     reportName: 'Brazil Healthcare Market Report 2026',
     pdfPath: '/downloads/brazil-healthcare-market-report-2026-sample.pdf',

@@ -347,7 +347,7 @@ export function getMidFunnelPathForIndexCountry(country: MarketResearchIndexCoun
   if (isMatrixCountrySlug(country.slug)) {
     return MATRIX_COUNTRIES[country.slug].midFunnelPath;
   }
-  if (country.slug === 'usa') return '/healthcare-market-research-usa';
+  if (country.slug === 'usa') return '/healthcare-market-research/united-states';
   if (country.slug === 'uk') return '/healthcare-market-research-uk';
   return undefined;
 }

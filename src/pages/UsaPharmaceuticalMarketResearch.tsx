@@ -177,7 +177,7 @@ export default function UsaPharmaceuticalMarketResearch() {
                 healthcare market research hub
               </Link>{' '}
               or the{' '}
-              <Link to="/healthcare-market-research-usa" className="text-primary font-medium hover:underline">
+              <Link to="/healthcare-market-research/united-states" className="text-primary font-medium hover:underline">
                 US healthcare market research overview
               </Link>
               .
@@ -263,7 +263,7 @@ export default function UsaPharmaceuticalMarketResearch() {
                 step: '2. PBM formulary negotiations',
                 detail:
                   'UnitedHealth/Optum Rx, CVS/Caremark, and Express Scripts/Cigna collectively manage formulary placement for the majority of US commercial and Medicare Part D lives. Formulary tier and co-pay dynamics determine real-world uptake.',
-                to: '/healthcare-market-research-usa',
+                to: '/healthcare-market-research/united-states',
                 label: 'US healthcare market research',
               },
               {
@@ -331,7 +331,7 @@ export default function UsaPharmaceuticalMarketResearch() {
         <ReportPremiumSection id="services" title="US pharmaceutical research services" variant="muted" countryName="United States" marketSlug="usa">
           <div className="grid md:grid-cols-2 gap-4">
             <HealthcareNavCard to="/healthcare-market-research/services/physician-insights" title="HCP and physician surveys" description="IRB-compliant quantitative surveys and qualitative IDIs with US physicians across AMCs and community practices." />
-            <HealthcareNavCard to="/healthcare-market-research/services/kol-mapping" title="KOL mapping and advisory boards" description="Influence mapping across US AMCs, NCI cancer centres, and specialty society advisory structures." />
+            <HealthcareNavCard to="/services/kol-stakeholder-mapping" title="KOL mapping and advisory boards" description="Influence mapping across US AMCs, NCI cancer centres, and specialty society advisory structures." />
             <HealthcareNavCard to="/services/market-access" title="Payer and PBM research" description="Interviews with PBM medical directors, Medicare plan directors, and commercial pharmacy directors." />
             <HealthcareNavCard to="/usa-healthcare-market-report" title="HEOR and market access evidence" description="PRO development, cost-effectiveness strategy, and pre-ICER research for US access dossiers." />
           </div>

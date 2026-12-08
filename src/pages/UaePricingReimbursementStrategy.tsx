@@ -98,7 +98,7 @@ export default function UaePricingReimbursementStrategy() {
           intro="Achieving formulary access in the UAE requires navigating three independent health authorities — DHA, DOH, and MOHAP — each with distinct evidence requirements, committee review cycles, and price-sensitivity thresholds. BioNixus delivers payer primary research, international reference pricing analysis, and value dossier development that translate clinical evidence into the decision-ready formats UAE formulary committees expect."
           links={[
             { to: '/uae-market-access-research', label: 'UAE market access research' },
-            { to: '/uae-pharmaceutical-market-research', label: 'UAE pharmaceutical market research' },
+            { to: '/healthcare-market-research/uae', label: 'UAE pharmaceutical market research' },
             { to: '/heor-consulting-saudi-arabia', label: 'HEOR consulting Saudi Arabia' },
             { to: '/real-world-evidence-gcc', label: 'Real world evidence GCC' },
             { to: '/contact', label: 'Request pricing and reimbursement scope' },
@@ -319,7 +319,7 @@ export default function UaePricingReimbursementStrategy() {
               <Link to="/uae-market-access-research" className="rounded-lg bg-primary px-4 py-2.5 text-sm font-semibold text-primary-foreground">
                 UAE market access research
               </Link>
-              <Link to="/uae-pharmaceutical-market-research" className="rounded-lg border border-border px-4 py-2.5 text-sm font-semibold text-foreground hover:bg-muted">
+              <Link to="/healthcare-market-research/uae" className="rounded-lg border border-border px-4 py-2.5 text-sm font-semibold text-foreground hover:bg-muted">
                 UAE pharmaceutical market research
               </Link>
               <Link to="/heor-consulting-saudi-arabia" className="rounded-lg border border-border px-4 py-2.5 text-sm font-semibold text-foreground hover:bg-muted">

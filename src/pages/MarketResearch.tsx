@@ -96,7 +96,7 @@ const PRIORITY_MARKETS = [
     primaryLabel: 'Pharmaceutical market research →',
     extraLinks: [
       { to: '/healthcare-market-research/united-states', label: 'Healthcare hub' },
-      { to: '/healthcare-market-research-usa', label: 'Market research overview' },
+      { to: '/pharmaceutical-market-research-usa', label: 'Pharmaceutical market research USA' },
       { to: '/market-research/usa', label: 'MENA outbound from the USA' },
     ],
   },

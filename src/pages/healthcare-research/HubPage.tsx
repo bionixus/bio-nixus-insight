@@ -812,7 +812,7 @@ export default function HubPage() {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
             <HealthcareNavCard to="/healthcare-market-research/uae" title="UAE healthcare market research" />
             <HealthcareNavCard
-              to="/uae-pharmaceutical-market-research"
+              to="/healthcare-market-research/uae"
               title="Healthcare market research company in UAE"
             />
             <HealthcareNavCard to="/market-research-uae" title="Market research in the UAE" />
@@ -1357,7 +1357,7 @@ export default function HubPage() {
               <p className="text-sm text-muted-foreground">BOFU page for SFDA, NUPCO, bilingual fieldwork, and KSA launch evidence.</p>
             </Link>
             <Link
-              to="/uae-pharmaceutical-market-research"
+              to="/healthcare-market-research/uae"
               className="block p-5 rounded-xl border border-border bg-card hover:border-primary/40 transition-colors"
             >
               <h3 className="text-base font-semibold text-foreground mb-2">Healthcare Market Research Company in UAE</h3>

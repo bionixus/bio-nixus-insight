@@ -66,7 +66,7 @@ const jsonLd = [
   buildBreadcrumbSchema([
     { name: 'Home', href: '/' },
     { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
-    { name: 'Healthcare Market Research in Egypt', href: '/egypt-healthcare-market-research' },
+    { name: 'Healthcare Market Research in Egypt', href: '/healthcare-market-research/egypt' },
   ]),
   buildFAQSchema(faqItems),
 ];
@@ -77,7 +77,7 @@ export default function HealthcareMarketResearchInEgypt() {
       <SEOHead
         title="Healthcare Market Research Company in Egypt | BioNixus"
         description="Healthcare market research firms in Egypt delivering HCP, KOL, patient, and payer studies. EDA and UHI-aligned healthcare market research for Egyptian."
-        canonical="/egypt-healthcare-market-research"
+        canonical="/healthcare-market-research/egypt"
         jsonLd={jsonLd}
       />
       <Navbar />
@@ -86,7 +86,7 @@ export default function HealthcareMarketResearchInEgypt() {
           items={[
             { name: 'Home', href: '/' },
             { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
-            { name: 'Healthcare Market Research Egypt', href: '/egypt-healthcare-market-research' },
+            { name: 'Healthcare Market Research Egypt', href: '/healthcare-market-research/egypt' },
           ]}
         />
 

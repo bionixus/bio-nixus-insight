@@ -112,7 +112,7 @@ export function UkHubServices() {
           <p>
             Influence across NHS trusts, specialty societies and academic centres by therapy area.{' '}
             <Link
-              to="/healthcare-market-research/services/kol-mapping"
+              to="/services/kol-stakeholder-mapping"
               className="text-primary font-medium hover:underline"
             >
               KOL mapping

@@ -256,7 +256,7 @@ export const DEVELOPED_MARKET_MEDTECH_COUNTRIES: Record<
     regulatorShort: 'FDA CDRH',
     marketSize: 'USD 175–200 billion',
     domesticFirms: 'AdvaMed member companies and thousands of SME device manufacturers',
-    healthcareResearchPath: '/healthcare-market-research-usa',
+    healthcareResearchPath: '/healthcare-market-research/united-states',
     medDevicesReportPath: '/usa-medical-devices-market-report',
     relatedSlugs: ['canada', 'uk'],
     languages: 'English (Spanish where relevant in border states)',

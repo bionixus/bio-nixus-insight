@@ -424,7 +424,7 @@ export default function TopHealthcareMarketResearchCompaniesAbuDhabi2026() {
               </p>
               <p>
                 For additional UAE market context, see our{' '}
-                <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline">
+                <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">
                   UAE pharmaceutical market research guide
                 </Link>{' '}
                 and{' '}
@@ -607,7 +607,7 @@ export default function TopHealthcareMarketResearchCompaniesAbuDhabi2026() {
                 BioNixus conducts KOL mapping and HCP research in Abu Dhabi across oncology, cardiovascular,
                 diabetes, immunology, rare diseases, and other specialty areas — with verified SEHA and CCAD
                 recruitment and Arabic-English bilingual instruments. See our{' '}
-                <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline">
+                <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">
                   UAE pharmaceutical market research guide
                 </Link>{' '}
                 and{' '}
@@ -667,7 +667,7 @@ export default function TopHealthcareMarketResearchCompaniesAbuDhabi2026() {
             <h2 className="text-xl font-display font-semibold text-foreground mb-6">Related Resources</h2>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
-                { to: '/uae-pharmaceutical-market-research', label: 'UAE Pharmaceutical Market Research', desc: 'Full-service pharma research across the UAE including Abu Dhabi.' },
+                { to: '/healthcare-market-research/uae', label: 'UAE Pharmaceutical Market Research', desc: 'Full-service pharma research across the UAE including Abu Dhabi.' },
                 { to: '/uae-market-access-research', label: 'UAE Market Access Research', desc: 'Payer, formulary, and market access research for the UAE market.' },
                 { to: '/insights/top-market-research-companies-uae-2026', label: 'Top Market Research Companies UAE', desc: 'General and consumer market research firms across the UAE for 2026.' },
                 { to: '/insights/top-healthcare-market-research-companies-dubai-2026', label: 'Top Healthcare MRC in Dubai', desc: 'City-specific guide for Dubai pharma and healthcare research (DHA, DHCC).' },
@@ -706,7 +706,7 @@ export default function TopHealthcareMarketResearchCompaniesAbuDhabi2026() {
                 Request a Proposal <ArrowRight className="w-4 h-4" />
               </Link>
               <Link
-                to="/uae-pharmaceutical-market-research"
+                to="/healthcare-market-research/uae"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white/10 border border-white/20 text-primary-foreground font-semibold hover:bg-white/20 transition-colors"
               >
                 View UAE Research Capabilities

@@ -333,7 +333,7 @@ export default function HealthcareMarketResearchCanada() {
                 { to: '/canada-healthcare-market-report', label: 'Canada healthcare market report' },
                 { to: '/insights/top-healthcare-market-research-companies-canada-2026', label: 'Top healthcare MR companies Canada 2026' },
                 { to: '/insights/top-market-research-companies-canada-2026', label: 'Top market research companies Canada 2026' },
-                { to: '/healthcare-market-research-usa', label: 'Healthcare market research USA' },
+                { to: '/healthcare-market-research/united-states', label: 'Healthcare market research USA' },
                 { to: '/healthcare-market-research/uae', label: 'Healthcare market research UAE' },
               ].map((link) => (
                 <Link

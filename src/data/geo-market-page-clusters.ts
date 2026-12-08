@@ -28,7 +28,7 @@ export const GEO_MARKET_PAGE_CLUSTERS: Record<string, GeoMarketPageCluster> = {
   },
   uae: {
     countryName: 'United Arab Emirates',
-    globalWebsitesPath: '/uae-pharmaceutical-market-research',
+    globalWebsitesPath: '/healthcare-market-research/uae',
     globalWebsitesLabel: 'UAE pharmaceutical go-to-market blueprint',
     globalRole:
       'Dubai DHA, Abu Dhabi DOH, MOHAP, and Emirates-wide launch sequencing for pharma commercialization teams',

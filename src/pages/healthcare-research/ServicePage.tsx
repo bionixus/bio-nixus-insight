@@ -1,4 +1,5 @@
-import { Link, useParams } from 'react-router-dom';
+import { Link, Navigate, useParams } from 'react-router-dom';
+import NotFound from '@/pages/NotFound';
 import { SEOHead } from '@/components/seo/SEOHead';
 import { HealthcareResearchPageShell } from '@/components/healthcare-research/HealthcareResearchPageShell';
 import { HealthcareNavCard } from '@/components/healthcare-research/healthcareResearchUi';
@@ -135,8 +136,32 @@ const SERVICES_WITH_DEEP_DIVES = new Set([
   'qualitative-research',
 ]);
 
+/**
+ * Slugs consolidated into the /services/* pages (2026-12-08). The server and
+ * vercel.json 301 these; this covers client-side navigation.
+ */
+const CONSOLIDATED_SERVICE_PATHS: Record<string, string> = {
+  'market-access': '/services/market-access',
+  'kol-mapping': '/services/kol-stakeholder-mapping',
+  'quantitative-research': '/services/quantitative-research',
+  'qualitative-research': '/services/qualitative-research',
+  'competitive-intelligence': '/services/competitive-intelligence',
+};
+
+/** Exact titles and H1s for slugs this template still serves. */
+const SERVICE_SEO: Record<string, { title: string; h1: string }> = {
+  'physician-insights': {
+    title: 'Physician Insights Research for Pharma | BioNixus',
+    h1: 'Physician insights research',
+  },
+};
+
 export default function ServicePage() {
   const { service = '' } = useParams<{ service: string }>();
+  const consolidatedPath = CONSOLIDATED_SERVICE_PATHS[service];
+  if (consolidatedPath) return <Navigate to={consolidatedPath} replace />;
+  // Unknown slugs used to render 200 boilerplate (soft 404s that duplicated /services/*).
+  if (!SERVICE_COPY[service]) return <NotFound />;
   const titleService = service.replace(/-/g, ' ');
   const copy =
     SERVICE_COPY[service] ||
@@ -173,12 +198,13 @@ export default function ServicePage() {
 
   const conversionConfig = getHealthcareMarketResearchServiceConfig(titleService, service);
   const faqSectionId = `healthcare-mr-service-${service}-faq`;
-  const displayTitle = `${titleService.charAt(0).toUpperCase() + titleService.slice(1)} research service`;
+  const displayTitle =
+    SERVICE_SEO[service]?.h1 ?? `${titleService.charAt(0).toUpperCase() + titleService.slice(1)} research service`;
 
   return (
     <>
       <SEOHead
-        title={`${titleService} Healthcare Research Service | BioNixus`}
+        title={SERVICE_SEO[service]?.title ?? `${displayTitle} | BioNixus`}
         description={copy}
         canonical={`/healthcare-market-research/services/${service}`}
         jsonLd={jsonLd}
@@ -453,7 +479,7 @@ export default function ServicePage() {
                     physician insight studies
                   </Link>
                   ,{' '}
-                  <Link to="/healthcare-market-research/services/qualitative-research" className="text-primary underline">
+                  <Link to="/services/qualitative-research" className="text-primary underline">
                     qualitative payer forensics
                   </Link>
                   , and country reports on the{' '}
@@ -491,11 +517,11 @@ export default function ServicePage() {
                 </p>
                 <p>
                   Pair with{' '}
-                  <Link to="/healthcare-market-research/services/quantitative-research" className="text-primary underline">
+                  <Link to="/services/quantitative-research" className="text-primary underline">
                     quantitative healthcare research
                   </Link>
                   ,{' '}
-                  <Link to="/healthcare-market-research/services/qualitative-research" className="text-primary underline">
+                  <Link to="/services/qualitative-research" className="text-primary underline">
                     qualitative forensics
                   </Link>
                   , and the{' '}
@@ -569,7 +595,7 @@ export default function ServicePage() {
                     specialist physician panels in the UAE
                   </Link>
                   ,{' '}
-                  <Link to="/healthcare-market-research/services/kol-mapping" className="text-primary underline">
+                  <Link to="/services/kol-stakeholder-mapping" className="text-primary underline">
                     KOL mapping
                   </Link>
                   , and country reports on the{' '}
@@ -730,7 +756,7 @@ export default function ServicePage() {
                     quantitative healthcare market research methodology guide
                   </Link>
                   ,{' '}
-                  <Link to="/healthcare-market-research/services/qualitative-research" className="text-primary underline">
+                  <Link to="/services/qualitative-research" className="text-primary underline">
                     qualitative research service
                   </Link>
                   , and the{' '}

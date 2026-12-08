@@ -21,7 +21,7 @@ import {
 } from '@/data/marketResearchCountryContent';
 
 const SAUDI_BOFU_PATH = '/market-research-saudi-arabia-pharmaceutical';
-const UAE_BOFU_PATH = '/uae-pharmaceutical-market-research';
+const UAE_BOFU_PATH = '/healthcare-market-research/uae';
 const EGYPT_BOFU_PATH = '/egypt-pharmaceutical-market-research';
 
 type MarketResearchCountryLandingProps = {

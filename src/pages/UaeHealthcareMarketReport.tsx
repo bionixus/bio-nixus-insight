@@ -197,7 +197,7 @@ const UaeHealthcareMarketReport = () => {
                 UAE Market Access Research
               </Link>
               {' '}and{' '}
-              <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline font-medium">
+              <Link to="/healthcare-market-research/uae" className="text-primary hover:underline font-medium">
                 healthcare market research company in UAE
               </Link>
               . For the year-ahead commercial agenda, see{' '}

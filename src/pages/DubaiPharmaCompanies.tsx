@@ -213,7 +213,7 @@ const DubaiPharmaCompanies = () => {
           <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-3">How BioNixus Researches Pharmaceutical Accounts in Dubai</h2>
           <p className="text-muted-foreground mb-10 max-w-3xl">
             BioNixus runs UAE and GCC healthcare market research from its Dubai office: physician and pharmacist surveys across DHA and private hospitals, KOL mapping, payer and insurer research, competitive intelligence, and account-level consumption data for Dubai hospital groups and pharmacy chains. For company-level UAE programmes see{' '}
-            <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline font-medium">UAE pharmaceutical market research</Link>, the{' '}
+            <Link to="/healthcare-market-research/uae" className="text-primary hover:underline font-medium">UAE pharmaceutical market research</Link>, the{' '}
             <Link to="/healthcare-market-research/uae" className="text-primary hover:underline font-medium">UAE healthcare market research desk</Link>, and{' '}
             <Link to="/insights/top-market-research-companies-uae-2026" className="text-primary hover:underline font-medium">top market research companies in the UAE (2026)</Link>.
           </p>

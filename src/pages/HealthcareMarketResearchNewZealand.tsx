@@ -352,7 +352,7 @@ export default function HealthcareMarketResearchNewZealand() {
                 { to: '/australia-healthcare-market-report', label: 'Australia healthcare market report' },
                 { to: '/healthcare-market-research-australia', label: 'Healthcare market research Australia' },
                 { to: '/healthcare-market-research-canada', label: 'Healthcare market research Canada' },
-                { to: '/healthcare-market-research-usa', label: 'Healthcare market research USA' },
+                { to: '/healthcare-market-research/united-states', label: 'Healthcare market research USA' },
                 { to: '/healthcare-market-research', label: 'Global healthcare market research' },
               ].map((link) => (
                 <Link

@@ -33,9 +33,11 @@ export const CTR_SEO_BY_PATH = {
       'Saudi market access research with payers, formulary committees and NUPCO buyers: SFDA pricing, CHI coverage and tender evidence. Proposal in 48 hours.',
   },
   '/': {
-    title: 'Account-level research for marketing teams | BioNixus',
+    // 2026-12-08: lead with the category ("healthcare market research") so Google and LLMs read the entity correctly;
+    // the account-level positioning stays in the second half, the H1 and the description.
+    title: 'Healthcare Market Research & Account-Level Data | BioNixus',
     description:
-      'Account-level brand vs competitor data for marketing teams in 48 countries. Keep IQVIA or Nielsen — add the breakdown they miss. 48-hour proposal.',
+      'Healthcare and pharma market research with account-level brand vs competitor data in 48 countries. Keep IQVIA or Nielsen; add the cut they miss. 48h proposal.',
   },
   // CTR iterate 2026-09-01: head query "pharmaceutical companies in uae" = 645 impr / 0.78% CTR @ pos 7.5;
   // Dubai variants = 661 impr and were title-absent. Keep Top 30 + 2026; add Dubai; drop "Ranked List" to stay ≤60.
@@ -89,9 +91,11 @@ export const CTR_SEO_BY_PATH = {
       'Healthcare market research company in Saudi Arabia: SFDA-aware HCP surveys, NUPCO tenders, Arabic fieldwork in Riyadh, Jeddah & Al Khobar. Request a proposal.',
   },
   '/healthcare-market-research/uae': {
-    title: 'Healthcare Market Research UAE: DHA, DOH & MOHAP | BioNixus',
+    // 2026-12-08: absorbed /uae-pharmaceutical-market-research (301), so the hub takes the company-intent
+    // title (Saudi hub pattern). GSC 29 Aug–29 Sep 2026: hub 617 impr @ pos 49, company page 122 @ pos 42.
+    title: 'Healthcare Market Research Company in the UAE | BioNixus',
     description:
-      'UAE healthcare market research hub: DHA, DOH, MOHAP and EDE context and therapy priorities. Dubai is BioNixus\'s field office for UAE. See our company page.',
+      'Healthcare market research company in the UAE: DHA-, DOH- and MOHAP-aligned physician, KOL, payer and patient research from Dubai. Proposal in 48 hours.',
   },
   // Germany hub recovery 30 Nov 2026. SEOHead and server.js both read this map
   // via getCtrSeo, which skips the 130-character description ellipsis.
@@ -106,11 +110,6 @@ export const CTR_SEO_BY_PATH = {
     title: 'Healthcare & Pharma Market Research in the UK | BioNixus',
     description:
       'Healthcare market research in the UK: NHS clinician, payer and KOL research for NICE and launch decisions. 127 studies in 2026. Proposal in 48 hours.',
-  },
-  '/uae-pharmaceutical-market-research': {
-    title: 'Healthcare Market Research Company in Dubai, UAE | BioNixus',
-    description:
-      'BioNixus is a healthcare market research company in Dubai, UAE: DHA-, DOH- and MOHAP-aligned physician, KOL, payer and patient research. Proposal in 48 hours.',
   },
   '/pharmaceutical-companies-iran': {
     title: 'Top 18 Pharmaceutical Companies in Iran (2026 Ranked List)',
@@ -229,9 +228,12 @@ export const CTR_SEO_BY_PATH = {
   },
   '/healthcare-market-research': {
     // GSC 17 Sep–14 Oct 2026: 3,489 impr, pos 14.96, 0.14% CTR — "healthcare market research company" + GCC.
-    title: 'Healthcare Market Research Company | Saudi, UAE & GCC',
+    // 2026-12-08: head queries are global ("healthcare market research companies/agency/firm") and 35% of site
+    // impressions are US at 0.12% CTR. Dropped the "Saudi, UAE & GCC" scope so the hub stops competing with
+    // /healthcare-market-research/saudi-arabia and /uae for country queries.
+    title: 'Healthcare Market Research Company for Pharma | BioNixus',
     description:
-      'Healthcare market research company for Saudi Arabia, the UAE and the GCC. Primary HCP fieldwork vs IQVIA syndicated. $10k–$60k. 48-hour proposal from BioNixus.',
+      'Healthcare market research company for pharma and medtech: HCP, payer and hospital fieldwork in 48 countries, from the USA and EU5 to the GCC. 48-hour proposal.',
   },
   '/healthcare-market-research-companies': {
     title: 'Healthcare Market Research Companies: 2026 Ranking & Guide',
@@ -1270,14 +1272,16 @@ export const CTR_SEO_BY_PATH = {
       'Singapore IVD market access: HSA pathways, SingHealth/NUHS/NHG lab algorithms, and assays that stay registered but unused. Primary research. 48h proposal.',
   },
   '/healthcare-market-research/united-states': {
-    title: 'Healthcare Market Research in United States | BioNixus',
+    // 2026-12-08: absorbed /healthcare-market-research-usa (301). GSC 29 Aug–29 Sep 2026: 587 impr at pos 71.9.
+    title: 'Healthcare Market Research Company in the USA | BioNixus',
     description:
-      'Healthcare market research in the United States: FDA, CMS, PBM and IRA-aware physician, payer and hospital evidence for launch teams. Proposal in 24 hours.',
+      'Healthcare market research company in the USA: FDA-, CMS- and PBM-aware physician, payer and hospital studies for launch and access teams. Proposal in 48 hours.',
   },
-  '/healthcare-market-research-usa': {
-    title: 'Healthcare Market Research Company in USA | BioNixus',
+  '/healthcare-market-research/egypt': {
+    // 2026-12-08: absorbed /egypt-healthcare-market-research (301); both were self-canonical and swapped rankings.
+    title: 'Healthcare Market Research Company in Egypt | BioNixus',
     description:
-      'USA healthcare market research: IRB-compliant HCP surveys, KOL mapping, PBM/CMS payer studies, and HEOR evidence for FDA-aligned US launch teams in 2026.',
+      'Healthcare market research company in Egypt: EDA-aware physician, pharmacy and UPA tender research, Arabic fieldwork in Cairo and the Delta. 48-hour proposal.',
   },
   '/pharmaceutical-market-research-usa': {
     title: 'Pharmaceutical Market Research Company in USA | BioNixus',

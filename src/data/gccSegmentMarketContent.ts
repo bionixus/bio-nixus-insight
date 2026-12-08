@@ -206,7 +206,7 @@ const genericInjectables: GccSegmentContent = {
     {
       audience: 'Hospital pharmacy & procurement committees',
       description:
-        'Chief pharmacists, formulary committee members, and procurement leads who score tenders on price, quality, and supply reliability. Proposal in 24 hours.',
+        'Chief pharmacists, formulary committee members, and procurement leads who score tenders on price, quality, and supply reliability. Proposal in 48 hours.',
     },
     {
       audience: 'Oncologists, haematologists & intensivists',
@@ -221,7 +221,7 @@ const genericInjectables: GccSegmentContent = {
     {
       audience: 'Distributors & local manufacturers',
       description:
-        'In-market partners and domestic producers whose footprint and registration status determine tender eligibility and win probability. Proposal in 24 hours.',
+        'In-market partners and domestic producers whose footprint and registration status determine tender eligibility and win probability. Proposal in 48 hours.',
     },
     {
       audience: 'Quality & regulatory affairs teams',
@@ -463,12 +463,12 @@ const pharmacy: GccSegmentContent = {
     {
       audience: 'Community & chain pharmacists',
       description:
-        'Front-line pharmacists whose recommendations drive OTC, switch, and chronic-care purchases across Gulf retail. Proposal in 24 hours.',
+        'Front-line pharmacists whose recommendations drive OTC, switch, and chronic-care purchases across Gulf retail. Proposal in 48 hours.',
     },
     {
       audience: 'Pharmacy shoppers & patients',
       description:
-        'Consumers and patients making self-care and prescription decisions across physical and digital pharmacy. Proposal in 24 hours.',
+        'Consumers and patients making self-care and prescription decisions across physical and digital pharmacy. Proposal in 48 hours.',
     },
     {
       audience: 'Chain category & trade buyers',

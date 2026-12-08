@@ -102,7 +102,7 @@ const SaudiArabiaHealthcareMarketReport = () => {
       <Navbar />
       <SEOHead
         title="Saudi Arabia Healthcare Market Report 2026 | BioNixus"
-        description="Saudi Arabia healthcare market ~USD 55–65B in 2026: SFDA, NUPCO, Vision 2030 & pharma intelligence. Proposal in 24 hours."
+        description="Saudi Arabia healthcare market ~USD 55–65B in 2026: SFDA, NUPCO, Vision 2030 & pharma intelligence. Proposal in 48 hours."
         canonical="https://www.bionixus.com/saudi-arabia-healthcare-market-report"
         jsonLd={jsonLd}
       />

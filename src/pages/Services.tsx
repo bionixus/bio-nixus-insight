@@ -159,7 +159,7 @@ const Services = () => {
         }
         description={
           copy?.seo.description ??
-          'Pharma & B2B research across 48 countries: physician surveys, KOL mapping, market access & CATI/CAWI. Proposal in 24 hours.'
+          'Pharma & B2B research across 48 countries: physician surveys, KOL mapping, market access & CATI/CAWI. Proposal in 48 hours.'
         }
         canonical={copy?.seo.canonical ?? 'https://www.bionixus.com/services'}
         jsonLd={jsonLd}

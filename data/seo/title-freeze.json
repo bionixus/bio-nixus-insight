@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-03",
+  "generatedAt": "2026-12-08",
   "source": "data/gsc/current-week/Pages.csv",
   "minImpressions": 100,
   "freezeWeeks": 8,
@@ -7,10 +7,10 @@
   "entries": {
     "/": {
       "impressions": 599,
-      "frozenAt": "2026-10-04",
+      "frozenAt": "2026-12-08",
       "override": {
-        "title": "Account-level research for marketing teams | BioNixus",
-        "description": "Account-level brand vs competitor data for marketing teams in 48 countries. Keep IQVIA or Nielsen — add the breakdown they miss. 48-hour proposal."
+        "title": "Healthcare Market Research & Account-Level Data | BioNixus",
+        "description": "Healthcare and pharma market research with account-level brand vs competitor data in 48 countries. Keep IQVIA or Nielsen; add the cut they miss. 48h proposal."
       }
     },
     "/about": {
@@ -445,10 +445,10 @@
     },
     "/healthcare-market-research": {
       "impressions": 4561,
-      "frozenAt": "2026-10-17",
+      "frozenAt": "2026-12-08",
       "override": {
-        "title": "Healthcare Market Research Company | Saudi, UAE & GCC",
-        "description": "Healthcare market research company for Saudi Arabia, the UAE and the GCC. Primary HCP fieldwork vs IQVIA syndicated. $10k–$60k. 48-hour proposal from BioNixus."
+        "title": "Healthcare Market Research Company for Pharma | BioNixus",
+        "description": "Healthcare market research company for pharma and medtech: HCP, payer and hospital fieldwork in 48 countries, from the USA and EU5 to the GCC. 48-hour proposal."
       }
     },
     "/healthcare-market-research-singapore": {
@@ -466,8 +466,11 @@
     },
     "/healthcare-market-research/egypt": {
       "impressions": 184,
-      "frozenAt": "2026-10-04",
-      "override": null
+      "frozenAt": "2026-12-08",
+      "override": {
+        "title": "Healthcare Market Research Company in Egypt | BioNixus",
+        "description": "Healthcare market research company in Egypt: EDA-aware physician, pharmacy and UPA tender research, Arabic fieldwork in Cairo and the Delta. 48-hour proposal."
+      }
     },
     "/healthcare-market-research/france": {
       "impressions": 102,
@@ -511,10 +514,10 @@
     },
     "/healthcare-market-research/uae": {
       "impressions": 617,
-      "frozenAt": "2026-10-27",
+      "frozenAt": "2026-12-08",
       "override": {
-        "title": "Healthcare Market Research UAE: DHA, DOH & MOHAP | BioNixus",
-        "description": "UAE healthcare market research hub: DHA, DOH, MOHAP and EDE context and therapy priorities. Dubai is BioNixus's field office for UAE. See our company page."
+        "title": "Healthcare Market Research Company in the UAE | BioNixus",
+        "description": "Healthcare market research company in the UAE: DHA-, DOH- and MOHAP-aligned physician, KOL, payer and patient research from Dubai. Proposal in 48 hours."
       }
     },
     "/healthcare-market-research/uk": {
@@ -527,10 +530,10 @@
     },
     "/healthcare-market-research/united-states": {
       "impressions": 587,
-      "frozenAt": "2026-11-01",
+      "frozenAt": "2026-12-08",
       "override": {
-        "title": "Healthcare Market Research in United States | BioNixus",
-        "description": "Healthcare market research in the United States: FDA, CMS, PBM and IRA-aware physician, payer and hospital evidence for launch teams. Proposal in 24 hours."
+        "title": "Healthcare Market Research Company in the USA | BioNixus",
+        "description": "Healthcare market research company in the USA: FDA-, CMS- and PBM-aware physician, payer and hospital studies for launch and access teams. Proposal in 48 hours."
       }
     },
     "/healthcare-market-statistics": {
@@ -1232,11 +1235,8 @@
     },
     "/uae-pharmaceutical-market-research": {
       "impressions": 122,
-      "frozenAt": "2026-11-05",
-      "override": {
-        "title": "Healthcare Market Research Company in Dubai, UAE | BioNixus",
-        "description": "BioNixus is a healthcare market research company in Dubai, UAE: DHA-, DOH- and MOHAP-aligned physician, KOL, payer and patient research. Proposal in 48 hours."
-      }
+      "frozenAt": "2026-12-08",
+      "override": null
     },
     "/uae-pricing-reimbursement-strategy": {
       "impressions": 210,

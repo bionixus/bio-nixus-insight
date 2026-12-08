@@ -12,7 +12,6 @@ describe('R1 R2 R3 recovery SSR', () => {
   beforeAll(async () => {
     HelmetProvider.canUseDOM = false;
     for (const path of [
-      '/uae-pharmaceutical-market-research',
       '/healthcare-market-research/uae',
       '/insights/top-market-research-companies-saudi-arabia-2026',
     ]) {
@@ -26,33 +25,34 @@ describe('R1 R2 R3 recovery SSR', () => {
     }
   }, 120_000);
 
-  it('ships the UAE company page answer, FAQ, and 3 November review', () => {
-    const { html, head } = pages['/uae-pharmaceutical-market-research'];
-    expect(head).toContain('Healthcare Market Research Company in Dubai, UAE | BioNixus');
-    expect(head).toContain(
-      'BioNixus is a healthcare market research company in Dubai, UAE: DHA-, DOH- and MOHAP-aligned physician, KOL, payer and patient research. Proposal in 48 hours.',
-    );
-    expect(html).toContain('BioNixus: Healthcare Market Research Company in Dubai, UAE');
-    expect(html).toContain('BioNixus is a healthcare market research company in Dubai, UAE, running primary');
-    expect(html).toContain('It runs that work from its field office for UAE at Thuraya Tower 1');
-    expect(html).toContain('Which healthcare market research company in Dubai works with pharma teams?');
-    expect(html).toContain('How large is BioNixus');
-    expect(html).toContain('with role verification before interview');
-    expect(html).toContain('Last reviewed 5 November 2026 · Dubai · Abu Dhabi · Northern Emirates');
-    expect(html).toContain('What is a healthcare market research company in the UAE?');
-    expect(head).toContain('What is a healthcare market research company in the UAE?');
-    expect(head).toContain('"dateModified":"2026-11-05"');
+  it('301s the old UAE company page into the hub and keeps its answers there (2026-12-08)', () => {
+    const redirects = JSON.parse(readFileSync(join(root, 'config/legacy-redirects.json'), 'utf8')) as Record<string, string>;
+    expect(redirects['/uae-pharmaceutical-market-research']).toBe('/healthcare-market-research/uae');
+    expect(redirects['/markets/uae/pharmaceutical-market-research']).toBe('/healthcare-market-research/uae');
+
+    const { html, head } = pages['/healthcare-market-research/uae'];
+    expect(head).toContain('Healthcare Market Research Company in the UAE | BioNixus');
+    expect(html).toContain('Healthcare Market Research Company in the UAE');
     expect(html.match(/<h1[\s>]/g)?.length).toBe(1);
+    for (const question of [
+      'What is a healthcare market research company in the UAE?',
+      'Which healthcare market research company in Dubai works with pharma teams?',
+      'How quickly can BioNixus start a UAE healthcare study?',
+    ]) {
+      expect(html, question).toContain(question);
+      expect(head, question).toContain(question);
+    }
+    expect(html).toContain('with role verification before interview');
     expect(html).toContain('href="/healthcare-market-research"');
   });
 
-  it('points the UAE hub at the company page and bumps the review date', () => {
+  it('drops the company-page pointer from the UAE hub and bumps the review date', () => {
     const { html, head } = pages['/healthcare-market-research/uae'];
-    expect(html).toContain('Last reviewed 3 November 2026');
+    expect(html).toContain('Last reviewed 8 December 2026');
     expect(html).toContain('Looking for a healthcare market research company in the UAE?');
-    expect(html).toContain('href="/uae-pharmaceutical-market-research"');
+    expect(html).not.toContain('href="/uae-pharmaceutical-market-research"');
     expect(html).not.toContain('This is BioNixus&#x27;s UAE healthcare market research hub');
-    expect(head).toContain('"dateModified":"2026-11-03"');
+    expect(head).toContain('"dateModified":"2026-12-08"');
   });
 
   it('ships the Saudi Arabia shortlist title, opener, and FAQ without a ranked claim', () => {

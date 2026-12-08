@@ -859,13 +859,9 @@ const healthcareTherapySlugs = [
  * `heor-rwe` is deliberately absent: TherapyPage links to it but it has no entry in
  * SERVICE_COPY, so it renders fallback boilerplate. Give it real copy before listing it.
  */
-const healthcareServiceSlugs = [
-  'market-access',
-  'physician-insights',
-  'kol-mapping',
-  'quantitative-research',
-  'qualitative-research',
-];
+// market-access, kol-mapping, quantitative-research and qualitative-research 301 to
+// /services/* (consolidated 2026-12-08), so only physician-insights is listed here.
+const healthcareServiceSlugs = ['physician-insights'];
 
 const globalWebsiteCountrySlugs = [
   'united-states',

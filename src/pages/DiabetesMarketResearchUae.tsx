@@ -60,7 +60,7 @@ const jsonLd = [
   buildBreadcrumbSchema([
     { name: 'Home', href: '/' },
     { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
-    { name: 'UAE Pharmaceutical Market Research', href: '/uae-pharmaceutical-market-research' },
+    { name: 'UAE Pharmaceutical Market Research', href: '/healthcare-market-research/uae' },
     { name: 'Diabetes Market Research UAE', href: canonicalPath },
   ]),
   buildFAQSchema(faqItems),
@@ -91,7 +91,7 @@ export default function DiabetesMarketResearchUae() {
         breadcrumbs={[
           { name: 'Home', href: '/' },
           { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
-          { name: 'UAE Pharmaceutical Market Research', href: '/uae-pharmaceutical-market-research' },
+          { name: 'UAE Pharmaceutical Market Research', href: '/healthcare-market-research/uae' },
           { name: 'Diabetes Market Research UAE', href: canonicalPath },
         ]}
         hero={{
@@ -124,7 +124,7 @@ export default function DiabetesMarketResearchUae() {
           ),
           metaLinks: (
             <div className="flex flex-wrap gap-2 text-sm">
-              <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline">
+              <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">
                 UAE pharmaceutical market research
               </Link>
               <span className="text-muted-foreground">·</span>
@@ -378,7 +378,7 @@ export default function DiabetesMarketResearchUae() {
         >
           <div className="grid sm:grid-cols-2 gap-4">
             <HealthcareNavCard
-              to="/uae-pharmaceutical-market-research"
+              to="/healthcare-market-research/uae"
               title="UAE pharmaceutical market research"
               description="Emirate-specific DHA, DOH, and MOHAP-aware programmes for launch and access teams."
             />
