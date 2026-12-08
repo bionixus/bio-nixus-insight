@@ -15,10 +15,14 @@ import {
   ReportReadingProgress,
 } from '@/components/report-conversion';
 import { ReportPremiumHero } from '@/components/report-premium';
+import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
 import { finalizeStandaloneHealthcareFaqs } from '@/data/standaloneCountryReportContent';
+
+const PAGE_MODIFIED = '2026-12-06';
 
 const breadcrumbItems = [
   { name: 'Home', href: '/' },
+  { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
   { name: 'Turkey Healthcare Market Report', href: '/turkey-healthcare-market-report' },
 ];
 
@@ -47,6 +51,14 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus serve Turkey-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Turkish pharmaceutical and medical device companies in expanding into GCC and MENA markets. Turkey\'s pharma industry (including major exporters such as Abdi İbrahim, Eczacıbaşı, Zentiva Turkey) has natural market connections to MENA. BioNixus provides SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender intelligence; physician panel surveys; and comparative Turkey vs. GCC market intelligence. Turkey\'s medical device and pharmaceutical manufacturers — particularly generic and biosimilar producers — have significant commercial opportunities in GCC markets where BioNixus provides the access intelligence needed.',
   },
+  {
+    question: 'How does Türkiye reference pricing affect pharmaceutical net prices in 2026?',
+    answer: 'Turkey sets maximum factory and pharmacy prices using a reference basket of five EU countries — typically the lowest observed price among Germany, France, Italy, Spain, and Portugal — then adjusts for EUR/TRY exchange movements on a defined schedule. That linkage means sudden lira depreciation can compress net prices even when unit demand is stable, while EU reference cuts pass through automatically. Manufacturers therefore treat Turkey as both a volume market and a price-transmission market: launch sequencing, FX hedging assumptions, and MENA export economics should be modelled together rather than as isolated country P&Ls.',
+  },
+  {
+    question: 'What role do City Hospitals (Şehir Hastaneleri) play in Turkey access?',
+    answer: 'The City Hospitals Alliance operates a large networked public hospital platform with joint procurement that can move share quickly once SUT reimbursement and MOH pricing are in place. Winning a formulary position in this network is often as important as national SUT listing for acute and hospital-administered therapies. BioNixus tracks committee dynamics, tender calendars, and private-hospital divergence where medical tourists and supplemental insurance create faster adoption corridors parallel to SGK channels.',
+  },
 ], 'turkey');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/turkey-healthcare-market-report');
@@ -62,7 +74,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: PAGE_MODIFIED,
     mainEntityOfPage: 'https://www.bionixus.com/turkey-healthcare-market-report',
   },
   {
@@ -77,7 +89,7 @@ const jsonLd = [
     countryName: "Turkey",
     marketSlug: "turkey",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: PAGE_MODIFIED,
   })
 ];
 
@@ -106,6 +118,21 @@ const TurkeyHealthcareMarketReport = () => (
           ]}
         />
       <ReportContentWithAside config={REPORT_CONVERSION}>
+        <section className="section-padding bg-cream-dark" id="geo-answer-section">
+          <div className="container-wide max-w-4xl mx-auto">
+            <GeoLLMAnswerBlock
+              question="What is the Turkey healthcare market size in 2026?"
+              answer="Turkey's healthcare market is approximately USD 45–58 billion in 2026, with a USD 7–9 billion pharmaceutical sector under TİTCK regulation and near-universal SGK coverage. EMA-aligned registration, reference pricing, and medical tourism make Turkey a Europe–MENA bridge market."
+              points={[
+                { title: 'Market size', description: '~USD 50B healthcare (2026); ~USD 8B pharma; ~USD 3.5B medical devices — İEİS and ÜTİBD industry benchmarks.' },
+                { title: 'Regulatory access', description: 'TİTCK CTD/EMA abridged routes; SGK SUT reimbursement with rapor koşulları prescribing criteria.' },
+                { title: 'Commercial dynamics', description: 'EUR/TRY reference pricing, City Hospitals joint procurement, and private medical tourism acceleration.' },
+                { title: 'BioNixus intelligence', description: 'GCC/MENA expansion research for Turkish exporters plus Turkey context for global portfolio teams.' },
+              ]}
+              summary="Use this Turkey healthcare market report for TİTCK/SGK access context; brief BioNixus for Turkish-language HCP and payer fieldwork tied to launch or MENA expansion."
+            />
+          </div>
+        </section>
         <section className="section-padding bg-cream-dark" id="executive-summary">
         <div className="container-wide max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Executive Summary</h2>
