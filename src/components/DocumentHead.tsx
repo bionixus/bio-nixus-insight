@@ -156,7 +156,7 @@ function buildRouteTitle(pathname: string, language: Language, fallback: string)
   }
 
   if (path === '/contact' || path === '/de/contact' || path === '/fr/contact' || path === '/ar/contact') {
-    return makeTitle('Contact BioNixus | Research Proposal in 24 Hours');
+    return makeTitle('Contact BioNixus | Research Proposal in 48 Hours');
   }
 
   if (path === '/faq') {
@@ -330,7 +330,7 @@ function buildRouteDescription(pathname: string, language: Language, fallback: s
   if (path.startsWith('/healthcare-market-research/therapy/')) {
     const therapy = titleCase(noPrefixParts[2] || 'therapy');
     return clampDescription(
-      `${therapy} market research for pharma: physician & payer evidence, demand signals, and opportunity priorities for launch and access. Proposal in 24 hours.`
+      `${therapy} market research for pharma: physician & payer evidence, demand signals, and opportunity priorities for launch and access. Proposal in 48 hours.`
     );
   }
 
@@ -398,7 +398,7 @@ function buildRouteDescription(pathname: string, language: Language, fallback: s
 
   if (path === '/contact') {
     return clampDescription(
-      'Request a healthcare or pharma market research proposal in 24 hours. Physician surveys, KOL mapping, access evidence — Americas, Europe, MENA & APAC.',
+      'Request a healthcare or pharma market research proposal in 48 hours. Physician surveys, KOL mapping, access evidence — Americas, Europe, MENA & APAC.',
     );
   }
   if (path === '/de/contact') {
@@ -443,7 +443,7 @@ function buildRouteDescription(pathname: string, language: Language, fallback: s
   const topic = titleCase(noPrefixParts.join(' ') || slugToWords(path.replace(/\//g, ' ')));
   const langSuffix = language === 'en' ? '' : ` (${language.toUpperCase()})`;
   return clampDescription(
-    `${topic}${langSuffix}: pharmaceutical & healthcare market research insights from BioNixus — launch, access, and growth evidence. Proposal in 24 hours.`
+    `${topic}${langSuffix}: pharmaceutical & healthcare market research insights from BioNixus — launch, access, and growth evidence. Proposal in 48 hours.`
   ) || fallback;
 }
 

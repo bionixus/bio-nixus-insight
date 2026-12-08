@@ -42,7 +42,7 @@ const copyByLanguage: Record<Language, LocalizedCopy> = {
     seoTitle:
       'Healthcare Market Research Services | Pharma | BioNixus',
     seoDescription:
-      'Pharma market research: physician, payer & hospital evidence for launch & access across Europe & MENA. Proposal in 24 hours.',
+      'Pharma market research: physician, payer & hospital evidence for launch & access across Europe & MENA. Proposal in 48 hours.',
     breadcrumbHome: 'Home',
     breadcrumbCurrent: 'Healthcare Market Research Services',
     heroBadge: 'Healthcare Market Research Services',

@@ -275,7 +275,7 @@ export function PremiumQuantitativeResearch({ svc }: PremiumQuantitativeResearch
             {svc.ctaText}
           </h2>
           <p className="mb-9 text-base font-light leading-relaxed text-white/45">
-            Tell us about your project and receive a tailored proposal within 24 hours.
+            Tell us about your project and receive a tailored proposal within 48 hours.
           </p>
           <div className="flex flex-col items-center justify-center gap-3 sm:flex-row">
             <Link to="/contact" className="premium-gold-btn">
