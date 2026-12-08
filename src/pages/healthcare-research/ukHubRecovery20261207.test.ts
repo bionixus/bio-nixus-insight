@@ -34,7 +34,7 @@ const PACKED_LINKS = [
   '/pharma-insights-uk"',
   '/real-world-evidence-uk"',
   '/blog/nice-hta-evidence-requirements-guide"',
-  '/healthcare-market-research/services/kol-mapping"',
+  '/services/kol-stakeholder-mapping"',
   '/services/market-access"',
   '/services/quantitative-research"',
   '/services/qualitative-research"',
@@ -199,7 +199,7 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
       description: UK_HUB_DESCRIPTION,
     });
     expect(freeze.entries['/healthcare-market-research/germany'].frozenAt).toBe('2026-11-30');
-    expect(freeze.entries['/healthcare-market-research/united-states'].frozenAt).toBe('2026-11-01');
+    expect(freeze.entries['/healthcare-market-research/united-states'].frozenAt).toBe('2026-12-08');
     expect(freeze.entries['/iqvia-alternative'].frozenAt).toBe('2026-11-03');
     expect(freeze.entries['/iqvia-alternative'].override?.title).toBe(
       'IQVIA Alternative Middle East: Primary Research 2026 | BioNixus',

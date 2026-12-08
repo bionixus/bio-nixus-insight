@@ -35,9 +35,9 @@ export const seoByLanguage: Record<Language, {
 }> = {
   en: {
     // CTR-engineered homepage title/description (exact; server skips length clamps).
-    title: 'Account-level research for marketing teams | BioNixus',
+    title: 'Healthcare Market Research & Account-Level Data | BioNixus',
     description:
-      'Account-level brand vs competitor data for marketing teams in 48 countries. Keep IQVIA or Nielsen — add the breakdown they miss. 48-hour proposal.',
+      'Healthcare and pharma market research with account-level brand vs competitor data in 48 countries. Keep IQVIA or Nielsen; add the cut they miss. 48h proposal.',
     keywords:
       'market research firm, primary market research, account-level market research, SKU-level data, brand vs competitor research, IQVIA alternative, Nielsen alternative, market research companies, healthcare market research, FMCG market research, country market research',
     canonicalPath: '/',

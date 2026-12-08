@@ -434,7 +434,7 @@ export const COUNTRY_CONFIGS: Record<string, CountryConfig> = {
       'Healthcare and pharmaceutical market research in Egypt: EDA regulatory strategy, physician surveys, KOL mapping, competitive intelligence, and market.',
     ogDescription:
       'BioNixus delivers pharmaceutical and consumer market research in Egypt with EDA-aware execution, bilingual Arabic-English fieldwork, and access to government and private hospital networks.',
-    h1: 'Healthcare Market Research in Egypt',
+    h1: 'Healthcare Market Research Company in Egypt',
     relatedCountries: ['saudi-arabia', 'uae', 'kuwait'],
     relatedTherapies: ['diabetes', 'oncology', 'respiratory', 'cardiology'],
     keyStats: [
@@ -910,10 +910,10 @@ export const COUNTRY_CONFIGS: Record<string, CountryConfig> = {
     metaSuffix: 'USA healthcare and pharmaceutical market research for FDA, CMS, PBM, and IRA decisions.',
     metaTitle: 'Healthcare Market Research in United States | BioNixus',
     metaDescription:
-      'Healthcare market research in the United States: FDA, CMS, PBM and IRA-aware physician, payer and hospital evidence. CMS NHE ~$6.0T in 2026. Proposal in 24 hours.',
+      'Healthcare market research in the United States: FDA, CMS, PBM and IRA-aware physician, payer and hospital evidence. CMS NHE ~$6.0T in 2026. Proposal in 48 hours.',
     ogDescription:
       'BioNixus delivers pharmaceutical market research in the United States with FDA, CMS, PBM and IRA context — physician, payer and hospital evidence for launch and access.',
-    h1: 'Healthcare Market Research in the United States',
+    h1: 'Healthcare Market Research Company in the USA',
     relatedCountries: ['uk', 'germany'],
     relatedTherapies: ['oncology', 'diabetes', 'immunology', 'rare-diseases'],
     keyStats: [

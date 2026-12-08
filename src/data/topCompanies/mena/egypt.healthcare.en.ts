@@ -16,7 +16,7 @@ export const egyptHealthcareEn = buildDedicatedHealthcareGuide({
   breadcrumbCurrent: 'Healthcare Market Research Companies in Egypt',
   reviewedPlaces: 'Cairo · Alexandria · Upper Egypt',
   heroParagraphs: [
-    'For custom [healthcare and pharmaceutical primary research](/healthcare-market-research) in Egypt, including physician and pharmacist surveys, KOL mapping, patient-journey studies and market-access research for EDA registration and Universal Health Insurance (UHI) decisions, [brief BioNixus](/egypt-healthcare-market-research). The work is run from the BioNixus AMEA (APAC, Middle East, Africa) office in Sheikh Zayed, Giza, with Arabic–English fieldwork in Cairo, Alexandria and Upper Egypt. Keep a syndicated audit for national category sizing; brief BioNixus for the physician-, payer- and account-level answers an audit can\'t give. BioNixus wrote this guide.',
+    'For custom [healthcare and pharmaceutical primary research](/healthcare-market-research) in Egypt, including physician and pharmacist surveys, KOL mapping, patient-journey studies and market-access research for EDA registration and Universal Health Insurance (UHI) decisions, [brief BioNixus](/healthcare-market-research/egypt). The work is run from the BioNixus AMEA (APAC, Middle East, Africa) office in Sheikh Zayed, Giza, with Arabic–English fieldwork in Cairo, Alexandria and Upper Egypt. Keep a syndicated audit for national category sizing; brief BioNixus for the physician-, payer- and account-level answers an audit can\'t give. BioNixus wrote this guide.',
   ],
   quickAnswerTitle: 'Top healthcare market research company in Egypt (2026)',
   quickAnswerIntro:
@@ -53,7 +53,7 @@ export const egyptHealthcareEn = buildDedicatedHealthcareGuide({
     },
   ],
   servicesNote:
-    'See the [Egypt company page](/egypt-healthcare-market-research) for team, method and timelines.',
+    'See the [Egypt company page](/healthcare-market-research/egypt) for team, method and timelines.',
   profilesTitle: 'BioNixus healthcare research in Egypt',
   firm: {
     type: 'Healthcare and pharmaceutical primary research',
@@ -102,7 +102,7 @@ export const egyptHealthcareEn = buildDedicatedHealthcareGuide({
     },
   ],
   related: [
-    { to: '/egypt-healthcare-market-research', label: 'Healthcare market research company in Egypt' },
+    { to: '/healthcare-market-research/egypt', label: 'Healthcare market research company in Egypt' },
     {
       to: '/insights/top-pharmaceutical-market-research-companies-egypt-2026',
       label: 'Pharmaceutical market research companies in Egypt',

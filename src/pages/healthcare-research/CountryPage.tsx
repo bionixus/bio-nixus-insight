@@ -13,6 +13,7 @@ import { getHealthcareMarketResearchCountryConfig } from '@/data/reportConversio
 import { ReportMidPageCta } from '@/components/report-conversion';
 import { ReportPremiumSection } from '@/components/report-premium';
 import { buildCountryPageSchemas } from '@/lib/seo/schemas';
+import { withConsolidatedHubFaqs } from '@/data/consolidatedHubFaqs';
 import {
   isPharmaInsightsRweCountry,
   pharmaInsightsPath,
@@ -236,7 +237,7 @@ export default function CountryPage() {
       : config.faqQuestions.length > 0
         ? config.faqQuestions
         : buildCountryFaqFallback(config);
-  const faqItems = isGermany
+  const hubFaqItems = isGermany
     ? config.faqQuestions.map((item) =>
         item.question === 'Do you sell Germany market size reports?'
           ? { ...item, answerLinks: GERMANY_MARKET_REPORT_FAQ_LINKS }
@@ -254,6 +255,8 @@ export default function CountryPage() {
           ...baseFaqItems.filter((item) => item.question !== hubCompaniesCopy.faqQuestion),
         ]
       : baseFaqItems;
+  // Adds FAQs from company pages 301'd into this hub (uae, united-states, egypt).
+  const faqItems = withConsolidatedHubFaqs(config.slug, hubFaqItems);
   const evidenceSafeStats = buildEvidenceSafeStats(config);
   const heroHeading = isGermany || isUk
     ? config.h1
@@ -303,10 +306,10 @@ export default function CountryPage() {
         description={
           ctrSeo?.description ??
           config.metaDescription ??
-          `Healthcare & pharmaceutical market research in ${config.name}: physician, payer & hospital evidence for launch and access. Proposal in 24 hours.`
+          `Healthcare & pharmaceutical market research in ${config.name}: physician, payer & hospital evidence for launch and access. Proposal in 48 hours.`
         }
         canonical={`/healthcare-market-research/${config.slug}`}
-        jsonLd={buildCountryPageSchemas(config)}
+        jsonLd={buildCountryPageSchemas(config, faqItems)}
         exactMeta={Boolean(ctrSeo)}
         ogImageAlt={isGermany || isUk ? 'BioNixus healthcare and pharmaceutical market research' : undefined}
       />
@@ -378,12 +381,9 @@ export default function CountryPage() {
                 </>
               ) : config.slug === 'uae' && hubCompaniesCopy ? (
                 <>
-                  <span className="block text-sm text-muted-foreground mb-3">Last reviewed 3 November 2026</span>
-                  Looking for a healthcare market research company in the UAE? Start on the{' '}
-                  <Link to="/uae-pharmaceutical-market-research" className="text-primary font-medium hover:underline">
-                    company page
-                  </Link>
-                  {' '}for Dubai fieldwork and a 48-hour proposal. This hub then covers DHA, DOH, MOHAP and EDE context, therapy priorities and related UAE reports. For the regional index, see the{' '}
+                  <span className="block text-sm text-muted-foreground mb-3">Last reviewed 8 December 2026</span>
+                  Looking for a healthcare market research company in the UAE? BioNixus runs Dubai and Abu Dhabi
+                  fieldwork and returns a written proposal within 48 hours of a brief. This page also covers DHA, DOH, MOHAP and EDE context, therapy priorities and related UAE reports. For the regional index, see the{' '}
                   <Link to="/healthcare-market-research" className="text-primary font-medium hover:underline">
                     healthcare market research hub
                   </Link>
@@ -879,11 +879,11 @@ export default function CountryPage() {
           marketSlug={config.slug}
         >
             <p className="text-base leading-relaxed text-muted-foreground mb-4">
-              For BOFU company-intent searches, use our{' '}
-              <Link to="/uae-pharmaceutical-market-research" className="text-primary underline font-medium">
-                healthcare market research company in UAE
-              </Link>{' '}
-              page; for mid-funnel planning see{' '}
+              This is the BioNixus healthcare market research company page for the UAE. For Dubai-only fieldwork see{' '}
+              <Link to="/pharmaceutical-market-research-dubai" className="text-primary underline font-medium">
+                healthcare market research in Dubai
+              </Link>
+              ; for mid-funnel planning see{' '}
               <Link to="/market-research-uae" className="text-primary underline font-medium">
                 market research in the UAE
               </Link>
@@ -982,11 +982,11 @@ export default function CountryPage() {
           marketSlug={config.slug}
         >
           <p className="text-base leading-relaxed text-muted-foreground mb-4">
-            For BOFU company-intent searches, use our{' '}
-            <Link to="/healthcare-market-research-usa" className="text-primary underline font-medium">
-              healthcare market research company in the USA
+            This is the BioNixus healthcare market research company page for the USA. For pharma-only programmes see{' '}
+            <Link to="/pharmaceutical-market-research-usa" className="text-primary underline font-medium">
+              pharmaceutical market research in the USA
             </Link>{' '}
-            page and the{' '}
+            and the{' '}
             <Link to="/usa-healthcare-market-report" className="text-primary underline font-medium">
               USA healthcare market report
             </Link>
@@ -1089,9 +1089,9 @@ export default function CountryPage() {
               {config.slug === 'uae' && (
                 <>
                   <HealthcareNavCard
-                    to="/uae-pharmaceutical-market-research"
-                    title="Healthcare market research company in UAE"
-                    description="BOFU page for DHA, DOH, MOHAP, and emirate-aware launch evidence."
+                    to="/pharmaceutical-market-research-dubai"
+                    title="Healthcare market research in Dubai"
+                    description="Dubai fieldwork with DHA-licensed physicians, pharmacies and hospital buyers."
                   />
                   <HealthcareNavCard
                     to="/blog/market-access-strategy-uae"
@@ -1120,7 +1120,7 @@ export default function CountryPage() {
                   <HealthcareNavCard
                     to="/insights/top-market-research-companies-egypt-2026"
                     title="Top market research companies in Egypt (2026)"
-                    description="Independent guide to leading firms for healthcare, pharma, and consumer research. Proposal in 24 hours."
+                    description="Independent guide to leading firms for healthcare, pharma, and consumer research. Proposal in 48 hours."
                   />
                   <HealthcareNavCard
                     to="/egypt-obesity-market"

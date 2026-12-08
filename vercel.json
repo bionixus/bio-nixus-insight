@@ -173,6 +173,76 @@
       "statusCode": 301
     },
     {
+      "source": "/healthcare-market-research/services/kol-mapping",
+      "destination": "/services/kol-stakeholder-mapping",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research/services/kol-mapping/",
+      "destination": "/services/kol-stakeholder-mapping",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research/services/quantitative-research",
+      "destination": "/services/quantitative-research",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research/services/quantitative-research/",
+      "destination": "/services/quantitative-research",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research/services/qualitative-research",
+      "destination": "/services/qualitative-research",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research/services/qualitative-research/",
+      "destination": "/services/qualitative-research",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research/services/competitive-intelligence",
+      "destination": "/services/competitive-intelligence",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research/services/competitive-intelligence/",
+      "destination": "/services/competitive-intelligence",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research-usa",
+      "destination": "/healthcare-market-research/united-states",
+      "statusCode": 301
+    },
+    {
+      "source": "/healthcare-market-research-usa/",
+      "destination": "/healthcare-market-research/united-states",
+      "statusCode": 301
+    },
+    {
+      "source": "/uae-pharmaceutical-market-research",
+      "destination": "/healthcare-market-research/uae",
+      "statusCode": 301
+    },
+    {
+      "source": "/uae-pharmaceutical-market-research/",
+      "destination": "/healthcare-market-research/uae",
+      "statusCode": 301
+    },
+    {
+      "source": "/egypt-healthcare-market-research",
+      "destination": "/healthcare-market-research/egypt",
+      "statusCode": 301
+    },
+    {
+      "source": "/egypt-healthcare-market-research/",
+      "destination": "/healthcare-market-research/egypt",
+      "statusCode": 301
+    },
+    {
       "source": "/blog/competitive-intelligence-pharma-gcc",
       "destination": "/services/competitive-intelligence",
       "statusCode": 301
@@ -209,12 +279,12 @@
     },
     {
       "source": "/markets/uae/pharmaceutical-market-research",
-      "destination": "/uae-pharmaceutical-market-research",
+      "destination": "/healthcare-market-research/uae",
       "statusCode": 301
     },
     {
       "source": "/markets/uae/pharmaceutical-market-research/",
-      "destination": "/uae-pharmaceutical-market-research",
+      "destination": "/healthcare-market-research/uae",
       "statusCode": 301
     },
     {

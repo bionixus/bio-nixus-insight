@@ -471,7 +471,7 @@ export default function JapanPharmaceuticalMarketResearch() {
                 { to: '/insights/top-healthcare-market-research-companies-japan-2026', label: 'Top healthcare market research companies Japan' },
                 { to: '/insights/top-market-research-companies-japan-2026', label: 'Top market research companies Japan' },
                 { to: '/pharmaceutical-market-research-usa', label: 'Pharmaceutical market research USA' },
-                { to: '/uae-pharmaceutical-market-research', label: 'Pharmaceutical market research UAE' },
+                { to: '/healthcare-market-research/uae', label: 'Pharmaceutical market research UAE' },
               ].map((link) => (
                 <Link
                   key={link.to}

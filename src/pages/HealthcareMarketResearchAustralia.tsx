@@ -335,7 +335,7 @@ export default function HealthcareMarketResearchAustralia() {
                 { to: '/insights/top-healthcare-market-research-companies-australia-2026', label: 'Top healthcare MR companies Australia 2026' },
                 { to: '/insights/top-market-research-companies-australia-2026', label: 'Top market research companies Australia 2026' },
                 { to: '/healthcare-market-research-canada', label: 'Healthcare market research Canada' },
-                { to: '/healthcare-market-research-usa', label: 'Healthcare market research USA' },
+                { to: '/healthcare-market-research/united-states', label: 'Healthcare market research USA' },
               ].map((link) => (
                 <Link
                   key={link.to}

@@ -362,7 +362,7 @@ const BionixusMarketResearchMiddleEast = () => {
                   pharma market research company in Saudi Arabia
                 </Link>
                 {' '}and{' '}
-                <Link to="/uae-pharmaceutical-market-research" className="text-primary underline">
+                <Link to="/healthcare-market-research/uae" className="text-primary underline">
                   pharma market research company in UAE
                 </Link>
                 , and{' '}

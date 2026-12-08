@@ -748,7 +748,7 @@ export const SERVICE_DEEP_CONTENT: Record<string, ServiceDeepContent> = {
       links: [
         { to: '/healthcare-market-research', label: 'Healthcare market research hub: markets, methods and who to brief' },
         { to: '/services/qualitative-research', label: 'Qualitative pharma research: KOL interviews and advisory boards' },
-        { to: '/healthcare-market-research/services/kol-mapping', label: 'KOL mapping as part of a country research programme' },
+        { to: '/services/kol-stakeholder-mapping', label: 'KOL mapping as part of a country research programme' },
         { to: '/hospital-groups-uae', label: 'Hospital groups in the UAE: 2026 directory' },
         { to: '/pricing', label: 'Published pricing bands for primary research' },
       ],

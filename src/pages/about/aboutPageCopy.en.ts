@@ -131,7 +131,7 @@ export const aboutPageCopyEn: AboutPageCopy = {
       title: 'United Arab Emirates — Field office for UAE (Dubai)',
       lines: ['Thuraya Tower 1, 5th Floor', 'Al Sufouh 2, Dubai', '+44 7727 666682'],
       linkLabel: 'UAE market research',
-      linkPath: '/uae-pharmaceutical-market-research',
+      linkPath: '/healthcare-market-research/uae',
     },
     {
       title: 'Kuwait — Field office for Kuwait (Salmiya)',

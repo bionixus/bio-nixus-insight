@@ -99,7 +99,7 @@ export const MATRIX_COUNTRIES: Record<MatrixCountrySlug, MatrixCountryConfig> = 
     regulatorShort: 'MOHAP',
     midFunnelPath: '/market-research-uae',
     healthcareHubPath: '/healthcare-market-research/uae',
-    pharmaBofuPath: '/uae-pharmaceutical-market-research',
+    pharmaBofuPath: '/pharmaceutical-market-research-dubai',
     healthcareReportPath: '/uae-healthcare-market-report',
     medDevicesReportPath: '/uae-medical-devices-market-report',
   },
@@ -321,8 +321,13 @@ export function buildMatrixSeoCopy(
   const full = industry.displayName;
   const h1 = `${full} Market Research Company in ${country.label}`;
   // "2026" on the Saudi consumer-health title is clamped to a stray "2" by the 60-character SSR title budget.
+  // The "healthcare" industry here is the providers & hospitals segment. Its old title
+  // ("Healthcare Market Research in {country} 2026") collided with the country money pages
+  // (/healthcare-market-research/{country}); 2026-12-08 retitled to the segment it serves.
   const title =
-    country.slug === 'saudi-arabia' && industry.slug === 'consumer-health'
+    industry.slug === 'healthcare'
+      ? `Hospital Market Research in ${country.label} | BioNixus`
+      : country.slug === 'saudi-arabia' && industry.slug === 'consumer-health'
       ? 'Consumer Health Market Research in Saudi Arabia | BioNixus'
       : country.slug === 'saudi-arabia' && industry.slug === 'financial-services'
         ? 'Saudi Arabia Financial Services Market Research | BioNixus'
@@ -332,8 +337,8 @@ export function buildMatrixSeoCopy(
             ? 'Financial Services Market Research in Bahrain | BioNixus'
             : `${name} Market Research in ${country.label} 2026 | BioNixus`;
   const metaDescription = industry.isHealthcareAdjacent
-    ? `${full} market research in ${country.label}: ${country.regulatorShort}-aware fieldwork, bilingual studies & decision-ready evidence. Proposal in 24 hours.`
-    : `${name} market research in ${country.label} 2026 — surveys, qualitative depth & buyer intelligence with local field teams. Proposal in 24 hours.`;
+    ? `${full} market research in ${country.label}: ${country.regulatorShort}-aware fieldwork, bilingual studies & decision-ready evidence. Proposal in 48 hours.`
+    : `${name} market research in ${country.label} 2026 — surveys, qualitative depth & buyer intelligence with local field teams. Proposal in 48 hours.`;
   const listicleMetaDescription = industry.isHealthcareAdjacent
     ? `Best ${name.toLowerCase()} market research firms in ${country.label} 2026 — compared by fieldwork, methods & ${country.regulatorShort} context. Read the guide.`
     : `Best ${name.toLowerCase()} market research firms in ${country.label} 2026 — fieldwork, sample design & buyer benchmarks compared. Read the guide.`;

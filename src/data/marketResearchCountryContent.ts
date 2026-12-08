@@ -109,7 +109,7 @@ const en: Record<string, MarketResearchCountryContent> = {
       { to: '/blog/uae-healthcare-market-trends-2026', label: 'UAE healthcare market trends 2026' },
       { to: '/blog/uae-healthcare-market-trends-2025', label: 'UAE healthcare market trends 2025' },
       { to: '/pharmaceutical-companies-uae', label: 'Top pharmaceutical companies in UAE' },
-      { to: '/uae-pharmaceutical-market-research', label: 'UAE pharmaceutical market research pillar' },
+      { to: '/pharmaceutical-market-research-dubai', label: 'Healthcare market research in Dubai' },
       { to: '/market-research-ksa', label: 'Market research KSA' },
       { to: '/market-research-kuwait', label: 'Market research Kuwait' },
     ],
@@ -146,7 +146,7 @@ const en: Record<string, MarketResearchCountryContent> = {
         {
           title: 'Payer and access qualitative depth',
           description:
-            'Formulary committee logic, objection handling, and evidence gaps for DHA/DOH/MOHAP-aligned narratives. Proposal in 24 hours.',
+            'Formulary committee logic, objection handling, and evidence gaps for DHA/DOH/MOHAP-aligned narratives. Proposal in 48 hours.',
         },
         {
           title: 'Hospital and procurement mapping',
@@ -171,7 +171,7 @@ const en: Record<string, MarketResearchCountryContent> = {
         {
           title: 'Competitive tracking and share-of-voice studies',
           description:
-            'Ongoing physician and pharmacist tracking to detect early share shifts before they appear in claims or sales data. Proposal in 24 hours.',
+            'Ongoing physician and pharmacist tracking to detect early share shifts before they appear in claims or sales data. Proposal in 48 hours.',
         },
         {
           title: 'Distributor and channel health assessment',
@@ -385,7 +385,7 @@ const en: Record<string, MarketResearchCountryContent> = {
         },
         {
           title: 'Pricing and reimbursement evidence packaging',
-          description: 'Structuring physician, payer, and procurement findings for internal pricing committees and SFDA-facing submissions. Proposal in 24 hours.',
+          description: 'Structuring physician, payer, and procurement findings for internal pricing committees and SFDA-facing submissions. Proposal in 48 hours.',
         },
         {
           title: 'Regional and Tier 2/3 city coverage design',
@@ -555,7 +555,7 @@ const en: Record<string, MarketResearchCountryContent> = {
         },
         {
           title: 'Medical and access narrative testing',
-          description: 'Message and evidence resonance with physicians and institutional reviewers. Proposal in 24 hours.',
+          description: 'Message and evidence resonance with physicians and institutional reviewers. Proposal in 48 hours.',
         },
         {
           title: 'Competitive intelligence',
@@ -567,15 +567,15 @@ const en: Record<string, MarketResearchCountryContent> = {
         },
         {
           title: 'Local manufacturing and partnership perception research',
-          description: 'Testing how physicians, pharmacists, and procurement view local-partner or licensed manufacturing versus imported product. Proposal in 24 hours.',
+          description: 'Testing how physicians, pharmacists, and procurement view local-partner or licensed manufacturing versus imported product. Proposal in 48 hours.',
         },
         {
           title: 'Retail and e-commerce channel research',
-          description: 'Understanding how growing online pharmacy and delivery channels change reach, adherence, and brand switching. Proposal in 24 hours.',
+          description: 'Understanding how growing online pharmacy and delivery channels change reach, adherence, and brand switching. Proposal in 48 hours.',
         },
         {
           title: 'Message and claims pre-testing',
-          description: 'Qualitative screening of competitive claims for regulatory and physician credibility before full quantitative testing. Proposal in 24 hours.',
+          description: 'Qualitative screening of competitive claims for regulatory and physician credibility before full quantitative testing. Proposal in 48 hours.',
         },
         {
           title: 'Regional launch sequencing analysis',
@@ -1642,7 +1642,7 @@ const ar: Record<string, MarketResearchCountryContent> = {
       { to: '/blog/uae-healthcare-market-trends-2026', label: 'اتجاهات سوق الرعاية الصحية في الإمارات 2026' },
       { to: '/blog/uae-healthcare-market-trends-2025', label: 'اتجاهات سوق الرعاية الصحية في الإمارات 2025' },
       { to: '/pharmaceutical-companies-uae', label: 'أبرز الشركات الدوائية في الإمارات' },
-      { to: '/uae-pharmaceutical-market-research', label: 'الصفحة المحورية لأبحاث السوق الدوائية في الإمارات' },
+      { to: '/pharmaceutical-market-research-dubai', label: 'أبحاث السوق الصحية في دبي' },
       { to: '/ar/market-research-ksa', label: 'أبحاث السوق في السعودية' },
       { to: '/ar/market-research-kuwait', label: 'أبحاث السوق في الكويت' },
     ],

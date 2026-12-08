@@ -29,7 +29,7 @@ const PACKED_LINKS = [
   '/market-reports/germany-diabetes-market-report"',
   '/pharma-insights-germany"',
   '/real-world-evidence-germany"',
-  '/healthcare-market-research/services/kol-mapping"',
+  '/services/kol-stakeholder-mapping"',
   '/services/market-access"',
   '/heor-consulting"',
   '/methodology"',

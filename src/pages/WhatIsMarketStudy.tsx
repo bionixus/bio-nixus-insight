@@ -650,7 +650,7 @@ export default function WhatIsMarketStudy() {
                 <div className="space-y-2">
                   {[
                     { to: '/market-research-saudi-arabia-pharmaceutical', label: 'Pharmaceutical market research — Saudi Arabia' },
-                    { to: '/uae-pharmaceutical-market-research', label: 'Pharmaceutical market research — UAE' },
+                    { to: '/healthcare-market-research/uae', label: 'Pharmaceutical market research — UAE' },
                     { to: '/healthcare-market-research-agency-gcc', label: 'Healthcare market research agency in GCC' },
                     { to: '/cost-effectiveness-analysis-gcc', label: 'Cost-effectiveness analysis GCC' },
                     { to: '/real-world-data-healthcare-middle-east', label: 'Real-world data — Middle East' },

@@ -186,7 +186,7 @@ export default function PharmaceuticalMarketResearch() {
           links: [
             { to: '/gcc-pharmaceutical-market-research', label: 'GCC' },
             { to: '/market-research-saudi-arabia-pharmaceutical', label: 'Saudi Arabia' },
-            { to: '/uae-pharmaceutical-market-research', label: 'UAE' },
+            { to: '/healthcare-market-research/uae', label: 'UAE' },
             { to: '/pharmaceutical-market-research-dubai', label: 'Dubai' },
             { to: '/pharmaceutical-market-research-kuwait', label: 'Kuwait' },
             { to: '/pharmaceutical-market-research-qatar', label: 'Qatar' },

@@ -218,7 +218,7 @@ const UaePharmaCompanies = () => {
           <p className="text-muted-foreground mb-10 max-w-3xl">
             BioNixus is a leading healthcare market research company with deep expertise in the UAE and GCC pharmaceutical markets.
             For company-level UAE programmes, see our{' '}
-            <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline font-medium">
+            <Link to="/healthcare-market-research/uae" className="text-primary hover:underline font-medium">
               market research company for UAE pharma
             </Link>
             . We help pharma, biotech, and medtech companies with:

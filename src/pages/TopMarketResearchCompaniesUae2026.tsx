@@ -563,7 +563,7 @@ export default function TopMarketResearchCompaniesUae2026() {
             />
             <p className="text-muted-foreground leading-relaxed">
               Hiring for <strong className="text-foreground">healthcare or pharma</strong>? See our{' '}
-              <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline">
+              <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">
                 healthcare market research company in UAE
               </Link>{' '}
               page, or start from the{' '}
@@ -927,7 +927,7 @@ export default function TopMarketResearchCompaniesUae2026() {
             <h2 className="text-xl font-display font-semibold text-foreground mb-4">Healthcare &amp; pharma in the UAE</h2>
             <ul className="space-y-2 text-muted-foreground mb-10">
               <li>
-                <Link to="/uae-pharmaceutical-market-research" className="text-primary hover:underline">Healthcare market research company in UAE</Link>
+                <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">Healthcare market research company in UAE</Link>
                 : DHA, DOH and MOHAP-aligned HCP, KOL, payer and patient research
               </li>
               <li>

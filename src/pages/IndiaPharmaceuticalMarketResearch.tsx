@@ -520,7 +520,7 @@ export default function IndiaPharmaceuticalMarketResearch() {
                 { to: '/insights/top-healthcare-market-research-companies-india-2026', label: 'Top healthcare market research companies India 2026' },
                 { to: '/pharmaceutical-market-research-usa', label: 'Pharmaceutical market research USA' },
                 { to: '/pharmaceutical-market-research-canada', label: 'Pharmaceutical market research Canada' },
-                { to: '/uae-pharmaceutical-market-research', label: 'Pharmaceutical market research UAE' },
+                { to: '/healthcare-market-research/uae', label: 'Pharmaceutical market research UAE' },
               ].map((link) => (
                 <Link
                   key={link.to}

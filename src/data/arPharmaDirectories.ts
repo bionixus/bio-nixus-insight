@@ -157,7 +157,7 @@ const UAE: ArPharmaDirectoryConfig = {
   related: [
     { to: '/ar/insights/top-sharaket-abhath-alsuq-alimarat-2026', label: 'أفضل شركات أبحاث السوق في الإمارات (2026)' },
     { to: '/pharmaceutical-companies-uae', label: 'الدليل الإنجليزي لشركات الأدوية في الإمارات' },
-    { to: '/uae-pharmaceutical-market-research', label: 'أبحاث سوق دوائية في الإمارات' },
+    { to: '/healthcare-market-research/uae', label: 'أبحاث سوق دوائية في الإمارات' },
     { to: '/ar/pharmaceutical-companies-saudi-arabia', label: 'شركات الأدوية في السعودية' },
     { to: '/ar/pharmaceutical-companies-egypt', label: 'شركات الأدوية في مصر' },
     { to: '/iqvia-alternative', label: 'بديل IQVIA' },

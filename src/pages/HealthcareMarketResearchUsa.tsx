@@ -10,7 +10,7 @@ import { getHealthcareMarketResearchLandingConfig } from '@/data/reportConversio
 import { getEditorialAuthor, personAuthorJsonLd } from '@/data/editorialAuthors';
 import { buildBreadcrumbSchema, buildFAQSchema } from '@/lib/seo/schemas';
 
-const canonicalPath = '/healthcare-market-research-usa';
+const canonicalPath = '/healthcare-market-research/united-states';
 const PAGE_AUTHOR = getEditorialAuthor({
   path: canonicalPath,
   countrySlug: 'united-states',

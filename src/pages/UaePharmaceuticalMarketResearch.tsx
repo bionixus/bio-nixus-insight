@@ -8,7 +8,7 @@ import { buildBreadcrumbSchema, buildFAQSchema } from '@/lib/seo/schemas';
 import { ExecutiveDecisionBlock } from '@/components/page/PremiumPageSections';
 import { UAE_REGULATORY_STEPS, UAE_STAKEHOLDER_ROWS } from '@/data/uaeMarketResearchProof';
 
-const PAGE_URL = 'https://www.bionixus.com/uae-pharmaceutical-market-research';
+const PAGE_URL = 'https://www.bionixus.com/healthcare-market-research/uae';
 const ORG_ID = 'https://www.bionixus.com/#organization';
 const AE_ID = 'https://www.bionixus.com/#ae-localbusiness';
 
@@ -163,7 +163,7 @@ const jsonLd = [
   buildBreadcrumbSchema([
     { name: 'Home', href: '/' },
     { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
-    { name: 'Healthcare Market Research Company UAE', href: '/uae-pharmaceutical-market-research' },
+    { name: 'Healthcare Market Research Company UAE', href: '/healthcare-market-research/uae' },
   ]),
   buildFAQSchema(faqItems, { pageUrl: PAGE_URL, sectionId: 'faq' }),
 ];
@@ -174,7 +174,7 @@ export default function UaePharmaceuticalMarketResearch() {
       <SEOHead
         title="Healthcare Market Research Company in Dubai, UAE | BioNixus"
         description="BioNixus is a healthcare market research company in Dubai, UAE: DHA-, DOH- and MOHAP-aligned physician, KOL, payer and patient research. Proposal in 48 hours."
-        canonical="/uae-pharmaceutical-market-research"
+        canonical="/healthcare-market-research/uae"
         jsonLd={jsonLd}
         exactMeta
       />
@@ -184,7 +184,7 @@ export default function UaePharmaceuticalMarketResearch() {
           items={[
             { name: 'Home', href: '/' },
             { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
-            { name: 'Healthcare Market Research Company UAE', href: '/uae-pharmaceutical-market-research' },
+            { name: 'Healthcare Market Research Company UAE', href: '/healthcare-market-research/uae' },
           ]}
         />
 

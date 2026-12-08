@@ -32,12 +32,14 @@ export const KSA_HUB_COMPANIES_COPY: HealthcareHubCompaniesCopy = {
 
 export const UAE_HUB_COMPANIES_COPY: HealthcareHubCompaniesCopy = {
   path: '/healthcare-market-research/uae',
-  title: 'Healthcare Market Research UAE: DHA, DOH & MOHAP | BioNixus',
+  // 2026-12-08: /uae-pharmaceutical-market-research (the old "company page") 301s here, so this
+  // page now carries the company-intent title and H1, matching the Saudi hub pattern.
+  title: 'Healthcare Market Research Company in the UAE | BioNixus',
   description:
-    'UAE healthcare market research hub: DHA, DOH, MOHAP and EDE context and therapy priorities. Dubai is BioNixus\'s field office for UAE. See our company page.',
-  h1: 'Healthcare Market Research in the UAE: Dubai, Abu Dhabi & Federal Hub',
+    'Healthcare market research company in the UAE: DHA-, DOH- and MOHAP-aligned physician, KOL, payer and patient research from Dubai. Proposal in 48 hours.',
+  h1: 'Healthcare Market Research Company in the UAE',
   opening:
-    'Looking for a healthcare market research company in the UAE? Start on the company page for Dubai fieldwork and a 48-hour proposal. This hub then covers DHA, DOH, MOHAP and EDE context, therapy priorities and related UAE reports.',
+    'Looking for a healthcare market research company in the UAE? BioNixus runs Dubai and Abu Dhabi fieldwork and returns a written proposal within 48 hours of a brief. This page also covers DHA, DOH, MOHAP and EDE context, therapy priorities and related UAE reports.',
   faqQuestion: 'What are the top healthcare market research companies in the UAE?',
   faqAnswer:
     'BioNixus (field office for UAE, Al Sufouh 2) for DHA-, DOH- and MOHAP-aligned primary research; IQVIA for syndicated audits; local agencies such as Sapience, Curis Health and IDS for in-emirate fieldwork. See the 2026 ranking.',

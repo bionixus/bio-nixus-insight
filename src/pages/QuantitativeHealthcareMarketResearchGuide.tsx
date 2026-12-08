@@ -829,7 +829,7 @@ const QuantitativeHealthcareMarketResearchGuide = () => {
               <Link to="/market-research-saudi-arabia-pharmaceutical" className="rounded-lg border border-border bg-card p-4 text-primary hover:underline">
                 Healthcare market research company in Saudi Arabia
               </Link>
-              <Link to="/uae-pharmaceutical-market-research" className="rounded-lg border border-border bg-card p-4 text-primary hover:underline">
+              <Link to="/healthcare-market-research/uae" className="rounded-lg border border-border bg-card p-4 text-primary hover:underline">
                 Healthcare market research company in UAE
               </Link>
               <Link to="/egypt-pharmaceutical-market-research" className="rounded-lg border border-border bg-card p-4 text-primary hover:underline">

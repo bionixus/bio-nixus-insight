@@ -257,7 +257,14 @@ export function buildUkHubJsonLd(
   };
 }
 
-export function buildCountryPageSchemas(config: CountryConfig) {
+/**
+ * @param visibleFaqs The FAQ items the page actually renders. FAQPage JSON-LD must match the
+ * visible FAQ; before 2026-12-08 hubs with copy overrides emitted config.faqQuestions instead.
+ */
+export function buildCountryPageSchemas(
+  config: CountryConfig,
+  visibleFaqs?: ReadonlyArray<{ question: string; answer: string }>,
+) {
   if (config.slug === 'germany') {
     return [buildGermanyHubJsonLd(config.faqQuestions)];
   }
@@ -299,8 +306,8 @@ export function buildCountryPageSchemas(config: CountryConfig) {
         ? {
             ...buildProfessionalServiceSchema(),
             '@id': `${pageUrl}#service`,
-            name: hubCompaniesCopy?.h1 ?? 'Healthcare Market Research in the UAE: Dubai, Abu Dhabi & Federal Hub',
-            dateModified: '2026-11-03',
+            name: hubCompaniesCopy?.h1 ?? 'Healthcare Market Research Company in the UAE',
+            dateModified: '2026-12-08',
             serviceType: 'Healthcare Market Research',
             description:
               'Primary healthcare market research companies in the UAE — DHA- and DOH-aligned HCP, hospital, and payer studies in Dubai and Abu Dhabi, with MOHAP-aware evidence. IQVIA covers syndicated audits; BioNixus is the account-level complement.',
@@ -322,7 +329,10 @@ export function buildCountryPageSchemas(config: CountryConfig) {
 
   return [
     serviceSchema,
-    buildFAQSchema(config.faqQuestions, { pageUrl, sectionId: `healthcare-mr-country-${config.slug}-faq` }),
+    buildFAQSchema(visibleFaqs?.length ? [...visibleFaqs] : config.faqQuestions, {
+      pageUrl,
+      sectionId: `healthcare-mr-country-${config.slug}-faq`,
+    }),
     buildBreadcrumbSchema([
       { name: 'Home', href: '/' },
       { name: 'Healthcare Market Research', href: '/healthcare-market-research' },

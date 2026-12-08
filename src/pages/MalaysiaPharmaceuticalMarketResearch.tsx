@@ -469,7 +469,7 @@ export default function MalaysiaPharmaceuticalMarketResearch() {
                 { to: '/insights/top-healthcare-market-research-companies-malaysia-2026', label: 'Top healthcare market research companies Malaysia' },
                 { to: '/healthcare-market-research', label: 'Healthcare market research hub' },
                 { to: '/pharmaceutical-market-research-usa', label: 'Pharmaceutical market research USA' },
-                { to: '/uae-pharmaceutical-market-research', label: 'Pharmaceutical market research UAE' },
+                { to: '/healthcare-market-research/uae', label: 'Pharmaceutical market research UAE' },
               ].map((link) => (
                 <Link
                   key={link.to}

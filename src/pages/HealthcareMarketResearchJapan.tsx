@@ -340,7 +340,7 @@ export default function HealthcareMarketResearchJapan() {
                 { to: '/insights/top-healthcare-market-research-companies-japan-2026', label: 'Top healthcare MR companies Japan 2026' },
                 { to: '/insights/top-market-research-companies-japan-2026', label: 'Top market research companies Japan 2026' },
                 { to: '/healthcare-market-research-south-korea', label: 'Healthcare market research South Korea' },
-                { to: '/healthcare-market-research-usa', label: 'Healthcare market research USA' },
+                { to: '/healthcare-market-research/united-states', label: 'Healthcare market research USA' },
               ].map((link) => (
                 <Link
                   key={link.to}
