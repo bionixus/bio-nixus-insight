@@ -15,6 +15,7 @@ import {
   ReportReadingProgress,
 } from '@/components/report-conversion';
 import { ReportPremiumHero } from '@/components/report-premium';
+import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
 import { finalizeStandaloneMedDeviceFaqs } from '@/data/standaloneCountryReportContent';
 
 const breadcrumbItems = [
@@ -73,7 +74,7 @@ const jsonLd = [
       logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' },
     },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-08',
     mainEntityOfPage: 'https://www.bionixus.com/egypt-medical-devices-market-report',
   },
   {
@@ -92,7 +93,7 @@ const jsonLd = [
     countryName: "Egypt",
     marketSlug: "egypt",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-08",
   })
 ];
 
@@ -126,6 +127,36 @@ const EgyptMedicalDevicesMarketReport = () => {
         />
 
         <ReportContentWithAside config={REPORT_CONVERSION}>
+        <section className="section-padding bg-cream-dark" id="geo-answer-section">
+          <div className="container-wide max-w-4xl mx-auto">
+            <GeoLLMAnswerBlock
+              question="What is the Egypt medical devices market size in 2026?"
+              answer="The Egypt medical devices market is approximately USD 1.2–1.5 billion in 2026 (~8–10% CAGR), the largest in Africa by population served. Universal Health Insurance (UHI) rollout, EDA device registration, and Cairo–Alexandria private hospital expansion drive imaging, IVD, and cardiovascular demand."
+              points={[
+                {
+                  title: 'Market size',
+                  description: '~USD 1.3B midpoint in 2026 toward USD 2B+ by 2030 as UHI governorates scale.',
+                },
+                {
+                  title: 'Regulatory pathway',
+                  description:
+                    'EDA registration with CE/FDA supporting documentation; timelines vary by class and dossier quality.',
+                },
+                {
+                  title: 'UHI demand driver',
+                  description:
+                    'Hospital accreditation upgrades and screening expansion increase equipment procurement per enrolled governorate.',
+                },
+                {
+                  title: 'BioNixus intelligence',
+                  description:
+                    'Cairo-based hospital procurement research, biomedical engineer surveys, and GCC comparative programmes.',
+                },
+              ]}
+              summary="This Egypt medical devices report summarises UHI and EDA context; commission BioNixus when account-level tender or adoption data is required for launch or distributor decisions."
+            />
+          </div>
+        </section>
         <section className="section-padding bg-cream-dark" id="executive-summary">
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Executive Summary</h2>
@@ -170,6 +201,40 @@ const EgyptMedicalDevicesMarketReport = () => {
 
 
         <MarketIntelligenceSections marketSlug="egypt" countryName="Egypt" variant="medical-devices" />
+        <section className="section-padding bg-muted/30" id="uhi-procurement">
+          <div className="container-wide max-w-4xl mx-auto space-y-4 text-muted-foreground leading-relaxed">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-2">
+              UHI rollout and hospital procurement rhythms
+            </h2>
+            <p>
+              UHI phases equipment upgrades through governorates that complete enrollment and accreditation milestones—so
+              device demand clusters in waves rather than smoothing evenly across years. Government tenders favour
+              competitively priced imaging and IVD platforms (including Chinese OEMs), while private hospital groups in
+              Greater Cairo maintain international brand standards and faster adoption of minimally invasive and cardiac
+              technologies.
+            </p>
+            <p>
+              BioNixus separates MOH tender intelligence from private value-analysis committee behaviour so manufacturers
+              do not apply one pricing or clinical narrative to both channels. Link UHI timing to{' '}
+              <Link to="/egypt-healthcare-market-report" className="text-primary hover:underline font-medium">
+                Egypt healthcare market research
+              </Link>{' '}
+              and{' '}
+              <Link to="/healthcare-market-research/egypt" className="text-primary hover:underline font-medium">
+                Egypt country hub programmes
+              </Link>{' '}
+              when pharmaceutical and device portfolios share distributor or hospital access teams.
+            </p>
+            <p>
+              Request a scoped Cairo fieldwork proposal via{' '}
+              <a href="mailto:admin@bionixus.com" className="text-primary hover:underline font-medium">
+                admin@bionixus.com
+              </a>{' '}
+              when tender calendars or private hospital value committees require account-level validation beyond this
+              report.
+            </p>
+          </div>
+        </section>
         <section className="section-padding" id="segments">
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Egypt Medical Device Market Segments</h2>
