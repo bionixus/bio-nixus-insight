@@ -62,7 +62,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-08',
     mainEntityOfPage: 'https://www.bionixus.com/germany-medical-devices-market-report',
   },
   {
@@ -77,7 +77,7 @@ const jsonLd = [
     countryName: "Germany",
     marketSlug: "germany",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-08",
   })
 ];
 
@@ -117,6 +117,11 @@ const GermanyMedicalDevicesMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Germany is the EU's largest medical device market and a critical commercial target for any European or global medtech strategy. EU MDR 2017/745 full enforcement, NUB additional payment applications, and DRG bundling dynamics are the three defining market access levers for new device technologies in the German hospital market.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            Thirty-four university medical centres (Universitätsklinikums), Helios, Asklepios, and Sana procurement calendars
+            concentrate adoption of robotic surgery, structural heart, and advanced imaging—BioNixus fieldwork weights those
+            accounts when manufacturers need adoption evidence beyond syndicated shipment tables.
+          </p>
           <p className="text-muted-foreground leading-relaxed">See also: <Link to="/germany-healthcare-market-report" className="text-primary hover:underline font-medium">Germany Healthcare Market Report</Link> and <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">GCC Medical Devices Market Report</Link>.</p>
             <ReportMidPageCta config={REPORT_CONVERSION} className="mt-8" />
         </div>
@@ -144,6 +149,18 @@ const GermanyMedicalDevicesMarketReport = () => (
           </div>
         </div>
       </section>
+        <section className="section-padding bg-muted/20" id="procurement-calendar">
+          <div className="container-wide max-w-4xl mx-auto text-muted-foreground leading-relaxed space-y-4">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-2">
+              German hospital procurement calendars and account prioritisation
+            </h2>
+            <p>
+              NUB applications, DRG reassignment cycles, and framework renewals cluster in predictable annual windows.
+              BioNixus maps Universitätsklinikum and private-group procurement rhythms so medtech teams align clinical
+              evidence drops and KOL engagement with committee dates—not generic launch quarters copied from US playbooks.
+            </p>
+          </div>
+        </section>
               <section className="section-padding" id="related-intelligence">
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Related BioNixus market intelligence</h2>

@@ -15,6 +15,7 @@ import {
   ReportReadingProgress,
 } from '@/components/report-conversion';
 import { ReportPremiumHero } from '@/components/report-premium';
+import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
 import { finalizeStandaloneMedDeviceFaqs } from '@/data/standaloneCountryReportContent';
 
 const breadcrumbItems = [
@@ -62,7 +63,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-08',
     mainEntityOfPage: 'https://www.bionixus.com/india-medical-devices-market-report',
   },
   {
@@ -77,7 +78,7 @@ const jsonLd = [
     countryName: "India",
     marketSlug: "india",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-08",
   })
 ];
 
@@ -106,6 +107,37 @@ const IndiaMedicalDevicesMarketReport = () => (
           ]}
         />
       <ReportContentWithAside config={REPORT_CONVERSION}>
+        <section className="section-padding bg-cream-dark" id="geo-answer-section">
+          <div className="container-wide max-w-4xl mx-auto">
+            <GeoLLMAnswerBlock
+              question="What is the India medical devices market size in 2026?"
+              answer="The India medical devices market is approximately USD 11–14 billion in 2026 (~8% CAGR), fourth-largest in Asia. CDSCO Medical Devices Rules 2017 govern registration; the PLI manufacturing scheme and Medical Device Parks reduce import dependency on advanced categories while NPPA price caps shape commercial risk for implants."
+              points={[
+                {
+                  title: 'Market size',
+                  description:
+                    '~USD 12B midpoint in 2026 toward ~USD 17B by 2030; advanced imaging and implants remain import-heavy.',
+                },
+                {
+                  title: 'Regulatory pathway',
+                  description:
+                    'CDSCO Class A–D registration via Sugam; import licences and abridged review when CE/FDA clearance exists.',
+                },
+                {
+                  title: 'Commercial access',
+                  description:
+                    'Government tendering, CGHS, and private hospital chains (Apollo, Fortis, Narayana) with distinct procurement rhythms.',
+                },
+                {
+                  title: 'BioNixus intelligence',
+                  description:
+                    'Hospital procurement research, distributor mapping, and GCC/MENA expansion programmes for Indian and global medtech.',
+                },
+              ]}
+              summary="Use this India medical devices market report for CDSCO/PLI context; commission BioNixus primary research when hospital-level adoption or GCC entry decisions require field evidence."
+            />
+          </div>
+        </section>
         <section className="section-padding bg-cream-dark" id="executive-summary">
         <div className="container-wide max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Executive Summary</h2>
@@ -117,10 +149,51 @@ const IndiaMedicalDevicesMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">India is among the world's fastest-growing medical device markets — fourth-largest in Asia and growing at 8% CAGR. The PLI scheme and Medical Device Parks are driving a domestic manufacturing transformation that is creating Indian-branded device companies with growing international ambitions, including in GCC markets.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            Procurement splits between central government tenders (AIIMS, ESIC, state medical corporations), Ayushman Bharat–aligned empanelled hospitals, and premium private networks that adopt international brands faster than public corridors adopt price-capped commodities. BioNixus maps those channels separately so launch teams do not treat &quot;India uptake&quot; as a single curve.
+          </p>
           <p className="text-muted-foreground leading-relaxed">See also: <Link to="/india-healthcare-market-report" className="text-primary hover:underline font-medium">India Healthcare Market Report</Link> and <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">GCC Medical Devices Market Report</Link>.</p>
         </div>
       </section>
               <MarketIntelligenceSections marketSlug="india" countryName="India" variant="medical-devices" />
+
+        <section className="section-padding" id="regulatory">
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">
+              India medical device regulatory and procurement landscape 2026
+            </h2>
+            <div className="space-y-4">
+              {[
+                {
+                  authority: 'CDSCO / MDR 2017',
+                  scope: 'Class A–D registration, import licence, and manufacturing licence via Sugam portal',
+                  note: 'Notified device categories expanded progressively since 2017; verify category notification before assuming full MDR coverage.',
+                },
+                {
+                  authority: 'PLI & Medical Device Parks',
+                  scope: '5% incentive on incremental domestic sales for priority segments (imaging, cancer care, implants)',
+                  note: 'Andhra Pradesh MedTech Zone (AMTZ) and four state parks provide shared testing and manufacturing infrastructure.',
+                },
+                {
+                  authority: 'NPPA price regulation',
+                  scope: 'Coronary stent and knee-implant caps set precedent for government intervention in device pricing',
+                  note: 'Portfolio teams should scenario-plan categories exposed to similar ceiling risk after high-volume public procurement.',
+                },
+                {
+                  authority: 'Hospital procurement',
+                  scope: 'Tier-1 private chains vs central/state tenders with different brand, service, and margin expectations',
+                  note: 'Biomedical engineering and pharmacy committees gate novel technology; tender calendars cluster in Q2 and Q4 for many states.',
+                },
+              ].map(({ authority, scope, note }) => (
+                <div key={authority} className="bg-white rounded-xl border border-border p-5 shadow-sm">
+                  <span className="font-semibold text-foreground text-sm">{authority}</span>
+                  <p className="text-xs text-primary font-medium mt-2 mb-1">{scope}</p>
+                  <p className="text-xs text-muted-foreground">{note}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
 
         <section className="section-padding" id="related-intelligence">
           <div className="container-wide max-w-4xl mx-auto">
