@@ -200,9 +200,9 @@ describe('UK healthcare hub recovery 7 Dec 2026', () => {
     });
     expect(freeze.entries['/healthcare-market-research/germany'].frozenAt).toBe('2026-11-30');
     expect(freeze.entries['/healthcare-market-research/united-states'].frozenAt).toBe('2026-11-01');
-    expect(freeze.entries['/iqvia-alternative'].frozenAt).toBe('2026-11-03');
+    expect(freeze.entries['/iqvia-alternative'].frozenAt).toBe('2026-12-09');
     expect(freeze.entries['/iqvia-alternative'].override?.title).toBe(
-      'IQVIA Alternative Middle East: Primary Research 2026 | BioNixus',
+      'Companies Like IQVIA: Healthcare MR Alternatives | BioNixus',
     );
   });
 });
