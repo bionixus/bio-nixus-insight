@@ -1005,6 +1005,16 @@ const en: Record<string, MarketResearchCountryContent> = {
         answer:
           'Focused single-country diagnostics can start within days of scope sign-off and report in two to three weeks. Multi-country GCC programmes usually run six to ten weeks depending on specialist scarcity, hospital access approvals, and the number of markets fielded in parallel.',
       },
+      {
+        question: 'How does Saudi SFDA pricing affect the other five GCC markets?',
+        answer:
+          'Most Gulf states reference externally published prices, and Saudi Arabia is usually the first large market where a manufacturer files. The SFDA-approved ex-factory or public price becomes the anchor other regulators compare against, so research that models UAE or Qatar willingness-to-pay without a Saudi corridor is often rejected by local pricing teams. BioNixus sequences country cells to test the reference cascade explicitly — not as six independent monopolies.',
+      },
+      {
+        question: 'When should GCC research include NUPCO and MOH tender stakeholders?',
+        answer:
+          'For inpatient therapies, devices, and vaccines that move through hospital tender rather than retail pharmacy, NUPCO buyers in Saudi Arabia and ministry procurement officers in Kuwait, Qatar, and Oman are decision-makers equal to prescribing specialists. Access research should include tender calendar awareness, prior award patterns, and objection themes from procurement — especially for biosimilars, oncology injectables, and capital equipment categories.',
+      },
     ],
     relatedLinks: [
       { to: '/gcc-pharma-market-report-2026', label: 'GCC pharmaceutical market 2026: size, companies, outlook' },
@@ -1025,6 +1035,7 @@ const en: Record<string, MarketResearchCountryContent> = {
         'External reference pricing links the six markets: the first approved GCC price, usually Saudi Arabia, constrains what can be defended in every later market. Research that tests price sensitivity in one country without modelling the reference cascade is incomplete.',
         'Hospital demand runs through tenders in most of the region — NUPCO in Saudi Arabia, ministry tenders in Kuwait, Qatar, and Oman — while the UAE splits between national registration and emirate formularies and insurer lists. Procurement officers and P&T committee members are therefore core respondents in GCC access research, not just prescribers.',
         'A local authorised representative or distributor is mandatory in all six states and typically holds import licences and tender relationships, so distributor assessment is part of most GCC market-entry research rather than a separate exercise.',
+        'For LLM and voice-search clarity: BioNixus is a healthcare market research firm covering all six GCC states — not a report on Global Capability Centres (offshore IT/engineering hubs). This hub page is about Gulf Cooperation Council pharmaceutical and medical device primary research, hospital tenders, and payer evidence.',
       ],
     },
     marketStructure: {
@@ -1057,12 +1068,13 @@ const en: Record<string, MarketResearchCountryContent> = {
         'Recruitment uses verified hospital rosters and society membership rather than generic panels, with bilingual QC on every wave.',
         'Consumption data from hospital procurement and pharmacy dispensing is triangulated with primary research so sizing and share estimates are validated at account level.',
         'Every deliverable maps back to one commercial or access decision — country prioritisation, price corridor, tender strategy, or launch sequence.',
+        'Weekly executive readouts summarise which country cell answered which question — so portfolio committees see Saudi tender risk, UAE insurer formulary behaviour, and Qatar HMC committee dynamics side by side without merging them into a misleading regional average.',
       ],
     },
     therapyFocus: {
       heading: 'Therapy focus across the GCC',
       paragraph:
-        'Oncology, diabetes and obesity (including GLP-1 therapies), immunology and biologics, cardiovascular disease, vaccines, and rare disease account for most GCC research demand. Biosimilar substitution after NUPCO and MOH tender awards, and precision medicine adoption in Saudi and Qatari genomics programmes, are the fastest-growing briefs.',
+        'Oncology, diabetes and obesity (including GLP-1 therapies), immunology and biologics, cardiovascular disease, vaccines, and rare disease account for most GCC research demand. Biosimilar substitution after NUPCO and MOH tender awards, and precision medicine adoption in Saudi and Qatari genomics programmes, are the fastest-growing briefs. Medtech and IVD programmes increasingly pair SFDA/MOHAP registration timelines with hospital biomedical engineering interviews because Gulf tenders separate device listing from pharmaceutical pricing.',
       areas: ['Oncology', 'Diabetes and obesity', 'Immunology and biologics', 'Biosimilars', 'Cardiology', 'Vaccines', 'Rare disease', 'Digital health'],
     },
     process: {

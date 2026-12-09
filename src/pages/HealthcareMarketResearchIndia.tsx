@@ -48,6 +48,16 @@ const faqItems = [
     answer:
       "Yes. Indian research modules can run alongside comparable cells in the USA, UK, EU5, GCC markets (Saudi Arabia, UAE), and other Asia-Pacific markets — using consistent instruments so global portfolio committees can benchmark India against other priority markets from a single research partner.",
   },
+  {
+    question: 'How should teams prioritise Indian states and city tiers in sample design?',
+    answer:
+      'Maharashtra, Delhi NCR, Karnataka, Tamil Nadu, and Telangana often anchor Tier-1 prescribing and private hospital volume, while Uttar Pradesh, Bihar, Rajasthan, and Madhya Pradesh carry large PM-JAY beneficiary populations with different access paths. BioNixus segments state and tier explicitly so national roll-out plans are not extrapolated from Mumbai or Bangalore panels alone.',
+  },
+  {
+    question: 'What evidence do Indian hospital formulary committees expect at launch?',
+    answer:
+      'Private hospital chains and large government teaching hospitals typically expect India-specific clinical utility narratives, price versus standard-of-care comparisons, and pharmacoeconomic framing aligned with NPPA pricing sensitivities where applicable. Research programmes map objection themes from procurement, medical affairs, and specialty heads before positioning and access decks are finalised.',
+  },
 ];
 
 const jsonLd = [
@@ -100,8 +110,12 @@ export default function HealthcareMarketResearchIndia() {
             <p className="text-lg text-muted-foreground leading-relaxed mb-4">
               BioNixus is a healthcare and pharmaceutical market research company serving India, designing and
               executing primary studies for pharma, biotech, diagnostics, and medical device teams launching or
-              scaling in the Indian market. Our research covers HCP insights, KOL mapping, patient and consumer
-              research, and health outcomes evidence — purpose-built for India's dual public-private healthcare
+              scaling in the Indian market. Our work sits inside the broader{' '}
+              <Link to="/healthcare-market-research" className="text-primary underline font-medium">
+                healthcare market research hub
+              </Link>{' '}
+              for regulated categories worldwide. Research covers HCP insights, KOL mapping, patient and consumer
+              studies, and health outcomes evidence — purpose-built for India&apos;s dual public-private healthcare
               system, its CDSCO-regulated environment, and its vast linguistic and regional diversity.
             </p>
             <p className="text-muted-foreground leading-relaxed">
@@ -237,6 +251,43 @@ export default function HealthcareMarketResearchIndia() {
           </div>
         </section>
 
+        {/* Decision blueprint */}
+        <section className="section-padding py-10 bg-cream-dark">
+          <div className="container-wide max-w-5xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">
+              India research planning: why the market resists a single national average
+            </h2>
+            <div className="grid md:grid-cols-3 gap-4">
+              <article className="rounded-xl border border-border bg-card p-5">
+                <h3 className="text-base font-semibold text-foreground mb-2">Why it matters</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  India combines the world&apos;s largest government-funded insurance layer (Ayushman Bharat / PM-JAY) with fast-growing private hospital chains and state-level schemes. A launch decision that works in Delhi private oncology may fail in Uttar Pradesh PM-JAY empanelled centres — sample and messaging must reflect that split.
+                </p>
+              </article>
+              <article className="rounded-xl border border-border bg-card p-5">
+                <h3 className="text-base font-semibold text-foreground mb-2">What the evidence says</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Quantitative HCP cells triangulated with payer-scheme administrators and patient journey qual show where affordability, referral friction, or diagnostic access — not clinical preference — drives non-adoption. Tier-2 and Tier-3 city panels often surface different treatment algorithms than Mumbai-only trackers imply.
+                </p>
+              </article>
+              <article className="rounded-xl border border-border bg-card p-5">
+                <h3 className="text-base font-semibold text-foreground mb-2">What to do next</h3>
+                <p className="text-sm text-muted-foreground leading-relaxed">
+                  Lock the single commercial decision (launch sequence, price corridor, or KOL tier), name the states and city tiers in scope, and align IEC/DPDP protocols before fieldwork. Link findings to{' '}
+                  <Link to="/india-healthcare-market-report" className="text-primary hover:underline font-medium">
+                    India healthcare market report
+                  </Link>{' '}
+                  sizing and{' '}
+                  <Link to="/pharmaceutical-market-research-india" className="text-primary hover:underline font-medium">
+                    pharmaceutical market research India
+                  </Link>{' '}
+                  modules.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
         {/* Methodology */}
         <section className="section-padding py-10">
           <div className="container-wide max-w-5xl mx-auto">
@@ -248,7 +299,7 @@ export default function HealthcareMarketResearchIndia() {
                 Every BioNixus Indian healthcare study begins with a single commercial or access decision —
                 physician targeting strategy, patient support programme design, KOL prioritization, or launch
                 sequencing across states and city tiers. Instruments, sample frames, and analysis plans are
-                designed backward from that decision.
+                designed backward from that decision, with field feasibility validated before quotas are committed.
               </p>
               <p>
                 We combine quantitative rigor (structured HCP and patient surveys, market segmentation, treatment
