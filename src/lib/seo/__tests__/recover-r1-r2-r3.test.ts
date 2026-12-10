@@ -38,10 +38,11 @@ describe('R1 R2 R3 recovery SSR', () => {
     expect(html).toContain('Which healthcare market research company in Dubai works with pharma teams?');
     expect(html).toContain('How large is BioNixus');
     expect(html).toContain('with role verification before interview');
-    expect(html).toContain('Last reviewed 5 November 2026 · Dubai · Abu Dhabi · Northern Emirates');
+    expect(html).toContain('Last reviewed 10 December 2026 · Dubai · Abu Dhabi · Northern Emirates');
+    expect(html).toContain('href="/insights/top-healthcare-market-research-companies-uae-2026"');
     expect(html).toContain('What is a healthcare market research company in the UAE?');
     expect(head).toContain('What is a healthcare market research company in the UAE?');
-    expect(head).toContain('"dateModified":"2026-11-05"');
+    expect(head).toContain('"dateModified":"2026-12-10"');
     expect(html.match(/<h1[\s>]/g)?.length).toBe(1);
     expect(html).toContain('href="/healthcare-market-research"');
   });
@@ -59,11 +60,12 @@ describe('R1 R2 R3 recovery SSR', () => {
     const { html, head } = pages['/insights/top-market-research-companies-saudi-arabia-2026'];
     expect(head).toContain('Top Market Research Companies in Saudi Arabia 2026 | BioNixus');
     expect(html).toContain('Top Market Research Companies in Saudi Arabia 2026: Shortlist by Research Need');
-    expect(html).toContain('Last reviewed 5 November 2026 · Saudi Arabia · Riyadh · Jeddah · Eastern Province');
+    expect(html).toContain('Last reviewed 10 December 2026 · Saudi Arabia · Riyadh · Jeddah · Eastern Province');
     expect(html).toContain('Top market research companies in Saudi Arabia split by job');
+    expect(html).toContain('best market research company in KSA');
     expect(html).toContain('There is no single best firm for every brief.');
     expect(head).toContain('"datePublished":"2026-06-07"');
-    expect(head).toContain('"dateModified":"2026-11-05"');
+    expect(head).toContain('"dateModified":"2026-12-10"');
     expect((html.match(/BioNixus wrote this list/g) || []).length).toBe(2);
     expect(html).not.toMatch(/Ranked #1|ranks #1/);
     const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? '';

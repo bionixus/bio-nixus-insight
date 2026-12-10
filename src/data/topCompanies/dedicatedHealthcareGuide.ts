@@ -56,6 +56,10 @@ export interface DedicatedHealthcareGuideInput {
   /** Original publication date. Not the merge-day constant. */
   datePublished: string;
   title: string;
+  /** When set, this title ships unchanged instead of the branded fit. */
+  exactTitle?: string;
+  /** Defaults to the shared healthcare-list merge date. */
+  dateModified?: string;
   metaDescription: string;
   h1: string;
   breadcrumbCurrent: string;
@@ -76,7 +80,7 @@ export interface DedicatedHealthcareGuideInput {
 }
 
 export function buildDedicatedHealthcareGuide(input: DedicatedHealthcareGuideInput): CountryListicleConfig {
-  const title = fitBrandedSeoTitle(input.title, 60, 'BioNixus', 'strict');
+  const title = input.exactTitle ?? fitBrandedSeoTitle(input.title, 60, 'BioNixus', 'strict');
   const canonical = `https://www.bionixus.com${input.slug}`;
   const plainIntro = input.heroParagraphs
     .map((paragraph) => paragraph.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1'))
@@ -98,7 +102,7 @@ export function buildDedicatedHealthcareGuide(input: DedicatedHealthcareGuideInp
     ogLocale: input.ogLocale,
     inLanguage: 'en',
     datePublished: input.datePublished,
-    dateModified: HEALTHCARE_LIST_MERGE_DATE,
+    dateModified: input.dateModified ?? HEALTHCARE_LIST_MERGE_DATE,
     badge: '2026 Healthcare Guide',
     h1: input.h1,
     heroIntro: plainIntro,

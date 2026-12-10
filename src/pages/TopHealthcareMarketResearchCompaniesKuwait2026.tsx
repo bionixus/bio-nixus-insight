@@ -120,6 +120,10 @@ const firms: FirmProfile[] = [
 
 const faqItems = [
   {
+    q: 'Who are the top healthcare market research companies in Kuwait?',
+    a: 'Top healthcare market research companies in Kuwait include BioNixus for custom healthcare fieldwork. BioNixus runs MOH- and GPADC-aware physician, KOL, and payer studies in Arabic and English. IQVIA supplies syndicated prescription audits, Kantar covers consumer-health tracking, and Ipsos runs broader healthcare surveys.',
+  },
+  {
     q: 'What are the top healthcare market research companies in Kuwait?',
     a: 'The leading healthcare market research companies in Kuwait for 2026 are: BioNixus (global insights firm with MOH Kuwait-aware pharma, FMCG, and consumer research capabilities), IQVIA Gulf (prescription data and RWE analytics), Kantar MENAP (consumer and brand health tracking), NielsenIQ (FMCG and OTC retail data), and Euromonitor International (syndicated market intelligence). For custom primary research requiring MOH Kuwait awareness, HCP recruitment across government hospitals, KOL mapping, or HEOR evidence, BioNixus offers full-service delivery with in-country Kuwait execution.',
   },
@@ -222,7 +226,7 @@ export default function TopHealthcareMarketResearchCompaniesKuwait2026() {
       'Expert guide to the leading healthcare and pharmaceutical market research companies in Kuwait for 2026. Covers MOH Kuwait-aware firms, Kuwait Drug Committee (KDC), KOL mapping, government formulary research, and how to evaluate a research partner for Kuwait.',
     url: CANONICAL,
     datePublished: '2026-06-09',
-    dateModified: '2026-09-28',
+    dateModified: '2026-12-10',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } },
     inLanguage: 'en',
@@ -294,14 +298,24 @@ export default function TopHealthcareMarketResearchCompaniesKuwait2026() {
               Healthcare & Pharma Research — 2026 Expert Guide
             </div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-display font-semibold text-foreground mb-6 max-w-4xl">
-              5 Best Healthcare Market Research Firms in Kuwait (2026)
+              Top Healthcare Market Research Companies in Kuwait (2026 Guide)
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-4">
-              An expert guide to the leading healthcare and pharmaceutical market research companies operating in Kuwait
-              for 2026. This guide profiles 5 firms with demonstrated capability in MOH Kuwait-compliant pharmaceutical
-              research, HCP surveys across government hospitals, KOL mapping, Kuwait Drug Committee (KDC) formulary
-              research, HEOR evidence generation, and FMCG and consumer health market intelligence — to help you select
-              the right research partner for Kuwait's government-dominated healthcare market.
+              Top healthcare market research companies in Kuwait include BioNixus for custom healthcare fieldwork.
+              BioNixus runs MOH- and GPADC-aware physician, KOL, and payer studies in Arabic and English. IQVIA supplies
+              syndicated prescription audits, Kantar covers consumer-health tracking, and Ipsos runs broader healthcare
+              surveys. See the{' '}
+              <Link to="/healthcare-market-research" className="text-primary hover:underline">
+                healthcare market research
+              </Link>{' '}
+              hub and{' '}
+              <Link
+                to="/insights/top-market-research-companies-kuwait-2026"
+                className="text-primary hover:underline"
+              >
+                top market research companies in Kuwait
+              </Link>
+              .
             </p>
             <p className="text-muted-foreground leading-relaxed max-w-3xl mb-4">
               For the global vendor shortlist see{' '}
@@ -682,10 +696,10 @@ export default function TopHealthcareMarketResearchCompaniesKuwait2026() {
             </h2>
             <div className="space-y-6">
               {faqItems.map((faq) => (
-                <div key={faq.q} className="bg-card border border-border rounded-xl p-6">
-                  <h3 className="text-lg font-display font-semibold text-foreground mb-3">{faq.q}</h3>
+                <details key={faq.q} className="bg-card border border-border rounded-xl p-6">
+                  <summary className="cursor-pointer text-lg font-display font-semibold text-foreground mb-3">{faq.q}</summary>
                   <p className="text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
-                </div>
+                </details>
               ))}
             </div>
           </div>
@@ -698,7 +712,8 @@ export default function TopHealthcareMarketResearchCompaniesKuwait2026() {
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { to: '/insights/top-healthcare-market-research-companies-mena-2026', label: 'Top Healthcare MRC in MENA', desc: 'MENA healthcare market research companies — GCC and regional buyer shortlist.' },
-                { to: '/healthcare-market-research', label: 'Top Healthcare Market Research Companies', desc: 'How BioNixus compares with global healthcare market research companies and agencies.' },
+                { to: '/healthcare-market-research', label: 'Healthcare market research hub', desc: 'How BioNixus compares with global healthcare market research companies and agencies.' },
+                { to: '/insights/top-market-research-companies-kuwait-2026', label: 'Top market research companies in Kuwait', desc: 'General market research companies in Kuwait, compared by the research job.' },
                 { to: '/kuwait-market-access-research', label: 'Kuwait Market Access Research', desc: 'Payer, formulary, and market access research for the Kuwait market.' },
                 { to: '/gcc-pharmaceutical-market-research', label: 'GCC Pharmaceutical Market Research', desc: 'Comprehensive guide to pharmaceutical research across the GCC.' },
                 { to: '/gcc-market-access-guide', label: 'GCC Market Access Guide', desc: 'Strategic guide to pharmaceutical market access across GCC countries.' },
@@ -707,7 +722,6 @@ export default function TopHealthcareMarketResearchCompaniesKuwait2026() {
                 { to: '/pharmaceutical-companies-kuwait', label: 'Pharmaceutical companies in Kuwait', desc: 'The companies we study — the matching country directory.' },
                 { to: '/iqvia-alternative', label: 'IQVIA Alternative', desc: 'When you need custom primary research instead of audits.' },
                 { to: '/nielsen-alternative', label: 'Nielsen Alternative', desc: 'Account-level and traditional-trade data syndicated panels miss.' },
-                { to: '/iqvia-alternative', label: 'IQVIA Alternative', desc: 'When you need custom primary research instead of audits.' },
               ].map((r) => (
                 <Link
                   key={r.to}

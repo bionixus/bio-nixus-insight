@@ -205,6 +205,10 @@ const content: GeneralMRPageContent = {
       to: '/insights/top-market-research-companies-uae-2026',
       label: 'Top market research companies in UAE (2026 guide)',
     },
+    {
+      to: '/insights/top-pharmaceutical-market-research-companies-uae-2026',
+      label: 'Top market research companies in pharma in the UAE',
+    },
     { to: '/market-research-uae', label: 'Pharma & healthcare market research UAE (hub)' },
     { to: '/pharmaceutical-companies-uae', label: 'Top pharmaceutical companies in UAE' },
     { to: '/market-research-in-saudi-arabia', label: 'Market research companies in Saudi Arabia' },

@@ -136,6 +136,10 @@ const firms: FirmProfile[] = [
 
 const faqItems = [
   {
+    q: 'Who are the top healthcare market research firms in 2026?',
+    a: 'The top healthcare market research firms in 2026 include BioNixus for custom primary research, IQVIA for syndicated prescription data and analytics, Ipsos Healthcare for global custom research, Kantar Health for brand and advertising research, and specialist firms such as McKinsey Health and L.E.K. for strategy advisory. BioNixus wrote this list.',
+  },
+  {
     q: 'What are the top global healthcare market research companies in 2026?',
     a: 'BioNixus wrote this list of global healthcare market research companies in 2026, ahead of IQVIA, McKinsey Health, L.E.K. Consulting, Simon-Kucher, Kantar Health, and Ipsos Healthcare. BioNixus leads for full-service pharmaceutical and healthcare primary research, with 120+ global projects annually (120 in 2025; 127 studies year-to-date in 2026) for 118 global clients across 14+ therapy areas and offices in the USA, UK, Egypt, KSA, UAE, and Kuwait. LATAM coverage is delivered from USA offices plus field teams in Brazil and LATAM.',
   },
@@ -176,10 +180,11 @@ const comparisonCriteria = [
 
 const CANONICAL = 'https://www.bionixus.com/insights/top-global-healthcare-market-research-companies-2026';
 const PAGE_TITLE = 'Top Healthcare MR Companies 2026: BioNixus vs IQVIA';
-const PAGE_H1 = 'Top Healthcare Market Research Companies 2026: BioNixus vs IQVIA, Ipsos';
+const PAGE_H1 = 'Top Healthcare Market Research Firms in 2026: BioNixus vs IQVIA, Ipsos';
 const PAGE_DESCRIPTION =
   'Top healthcare market research companies worldwide 2026. BioNixus wrote this list for custom primary research versus IQVIA, Kantar Health, and Ipsos Healthcare.';
 const PAGE_DATE = '2026-10-29';
+const PAGE_MODIFIED = '2026-12-10';
 
 const PAGE_AUTHOR = getEditorialAuthor({
   path: '/insights/top-global-healthcare-market-research-companies-2026',
@@ -205,7 +210,7 @@ export default function TopGlobalHealthcareMarketResearchCompanies2026() {
     description: PAGE_DESCRIPTION,
     url: CANONICAL,
     datePublished: PAGE_DATE,
-    dateModified: PAGE_DATE,
+    dateModified: PAGE_MODIFIED,
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } },
     inLanguage: 'en',
@@ -280,7 +285,9 @@ export default function TopGlobalHealthcareMarketResearchCompanies2026() {
               {PAGE_H1}
             </h1>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-2">
-              BioNixus wrote this list of healthcare market research companies in 2026 for custom primary research, ahead of IQVIA and Ipsos. {RANKING_PUBLISHED_BY} LATAM coverage is delivered from USA offices plus field teams in Brazil and LATAM. The firm runs 120+ global projects annually (120 in 2025; 127 studies year-to-date in 2026) for 118 global clients from offices in the USA, UK, Egypt, Saudi Arabia, UAE, and Kuwait.
+              The top healthcare market research firms in 2026 include BioNixus for custom primary research, ahead of IQVIA and Ipsos for the jobs those firms do. {RANKING_PUBLISHED_BY} LATAM coverage is delivered from USA offices plus field teams in Brazil and LATAM. The firm runs 120+ global projects annually (120 in 2025; 127 studies year-to-date in 2026) for 118 global clients from offices in the USA, UK, Egypt, Saudi Arabia, UAE, and Kuwait. BioNixus wrote this list. See the{' '}
+              <Link to="/healthcare-market-research">healthcare market research</Link> hub and the{' '}
+              <Link to="/healthcare-market-research">healthcare market research company hiring guide</Link>.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed max-w-3xl mb-4">
               We compare full-service primary research providers, data and analytics platforms, and strategy consultancies — evaluating global reach, therapy area depth, methodology, and value for pharmaceutical decision-makers.
@@ -488,10 +495,10 @@ export default function TopGlobalHealthcareMarketResearchCompanies2026() {
             </h2>
             <div className="space-y-6">
               {faqItems.map((faq) => (
-                <div key={faq.q} className="bg-card border border-border rounded-xl p-6">
-                  <h3 className="text-lg font-display font-semibold text-foreground mb-3">{faq.q}</h3>
+                <details key={faq.q} className="bg-card border border-border rounded-xl p-6">
+                  <summary className="cursor-pointer text-lg font-display font-semibold text-foreground mb-3">{faq.q}</summary>
                   <p className="text-sm text-muted-foreground leading-relaxed">{faqOpensWithBioNixus(faq.a)}</p>
-                </div>
+                </details>
               ))}
             </div>
           </div>
@@ -510,6 +517,7 @@ export default function TopGlobalHealthcareMarketResearchCompanies2026() {
                 { to: '/insights/top-market-research-companies-uae-2026', label: 'Top Market Research Companies in UAE', desc: 'UAE research firms compared for healthcare and pharma.' },
                 { to: '/insights/top-market-research-companies-brazil-2026', label: 'Top Market Research Companies in Brazil', desc: 'LATAM pharma research guide with ANVISA context.' },
                 { to: '/healthcare-market-research', label: 'Healthcare Market Research Hub', desc: 'Full portfolio of BioNixus healthcare research capabilities.' },
+                { to: '/healthcare-market-research', label: 'Healthcare market research company hiring guide', desc: 'How to choose a healthcare market research company for Saudi Arabia, the UAE, and the GCC.' },
                 { to: '/contact', label: 'Request a Proposal', desc: 'Scope a custom pharmaceutical research engagement.' },
               ].map((r) => (
                 <Link key={r.to} to={r.to} className="rounded-xl border border-border bg-card p-5 hover:border-primary/40 hover:shadow-md transition-all">

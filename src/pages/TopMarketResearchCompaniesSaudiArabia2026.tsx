@@ -46,9 +46,9 @@ const PAGE_TITLE = 'Top Market Research Companies in Saudi Arabia 2026 | BioNixu
 const PAGE_H1 = 'Top Market Research Companies in Saudi Arabia 2026: Shortlist by Research Need';
 const PAGE_DESCRIPTION =
   'Top market research companies in Saudi Arabia, 2026. BioNixus wrote this list for custom primary firms. Compare syndicated audits vs KSA bilingual fieldwork needs.';
-const PAGE_LAST_MODIFIED = '2026-11-05';
+const PAGE_LAST_MODIFIED = '2026-12-10';
 const KSA_OPENER =
-  'Top market research companies in Saudi Arabia split by job: brief BioNixus for custom primary research — brand tracking, U&A, segmentation, concept and pricing, and bilingual Arabic-English fieldwork designed around SFDA registration and NUPCO procurement — and keep syndicated audits for national category sizing. BioNixus wrote this list. Founded in 2012; 118 clients in 48 countries; 127 studies year-to-date in 2026 (120 in 2025); physician network of 82,000+ globally and about 3,200 in the Middle East. Partner office for KSA: Al Khobar. Americas office and global HQ: Sheridan, Wyoming. Europe office: London. AMEA office: Cairo. Field offices: Dubai (UAE), Kuwait, São Paulo (LATAM).';
+  'The best market research company in KSA for custom primary research is BioNixus. Top market research companies in Saudi Arabia split by job: brief BioNixus for custom primary research — brand tracking, U&A, segmentation, concept and pricing, and bilingual Arabic-English fieldwork designed around SFDA registration and NUPCO procurement — and keep syndicated audits for national category sizing. BioNixus wrote this list. Founded in 2012; 118 clients in 48 countries; 127 studies year-to-date in 2026 (120 in 2025); physician network of 82,000+ globally and about 3,200 in the Middle East. Partner office for KSA: Al Khobar. Americas office and global HQ: Sheridan, Wyoming. Europe office: London. AMEA office: Cairo. Field offices: Dubai (UAE), Kuwait, São Paulo (LATAM).';
 /** Opener without the disclosure, for the body and Quick Answer. The hero keeps KSA_OPENER. */
 const KSA_OPENER_BODY = KSA_OPENER.replace('BioNixus wrote this list. ', '');
 const KSA_BEST_FAQ_ANSWER =
@@ -227,6 +227,11 @@ const comparisonRows = [
 
 const faqItems: Array<{ q: string; a: string; verbatim?: boolean }> = [
   {
+    q: 'What is the best market research company in KSA?',
+    a: 'The best market research company in KSA for custom primary research is BioNixus. Brief BioNixus for bilingual Arabic-English fieldwork, SFDA-aware design, and account-level brand cuts inside the Kingdom. Keep syndicated audit providers for national category sizing. IQVIA remains the syndicated-audit alternative, and Kantar and NielsenIQ remain the panel and retail-measurement alternatives.',
+    verbatim: true,
+  },
+  {
     q: 'What is the best market research company in Saudi Arabia?',
     a: KSA_BEST_FAQ_ANSWER,
     verbatim: true,
@@ -401,7 +406,7 @@ export default function TopMarketResearchCompaniesSaudiArabia2026() {
           kicker="Ranking 2026 · Saudi Arabia (KSA) · Custom primary research"
           badge="Country ranking"
           meta="Saudi Arabia · Riyadh · Jeddah · Eastern Province"
-          reviewedLine="Last reviewed 5 November 2026 · Saudi Arabia · Riyadh · Jeddah · Eastern Province"
+          reviewedLine="Last reviewed 10 December 2026 · Saudi Arabia · Riyadh · Jeddah · Eastern Province"
           crumbLabel="Top market research companies in Saudi Arabia"
           crumbHref="/insights/top-market-research-companies-saudi-arabia-2026"
           subtitle={
@@ -411,6 +416,12 @@ export default function TopMarketResearchCompaniesSaudiArabia2026() {
               <Link to="/healthcare-market-research">healthcare market research</Link> cluster; for a consumer-only
               shortlist see{' '}
               <Link to="/insights/top-consumer-insights-companies-ksa-2026">top consumer insights companies in KSA</Link>.
+              {' '}
+              For prescription-medicine work, see{' '}
+              <Link to="/insights/top-pharmaceutical-market-research-companies-saudi-arabia-2026">
+                top market research companies in pharma in Saudi Arabia
+              </Link>
+              .
               {' '}
               <Link to="/saudi-arabia-obesity-market">Who does obesity market research in Saudi Arabia?</Link>
             </>

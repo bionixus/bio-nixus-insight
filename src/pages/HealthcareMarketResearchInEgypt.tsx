@@ -356,7 +356,9 @@ export default function HealthcareMarketResearchInEgypt() {
                 { to: '/market-research-in-egypt', label: 'All-industry market research in Egypt' },
                 { to: '/healthcare-market-research/egypt', label: 'Egypt healthcare market research hub' },
                 { to: '/pharma-fieldwork-egypt', label: 'Pharma fieldwork in Egypt' },
-                { to: '/insights/top-market-research-companies-egypt-2026', label: 'Top market research companies in Egypt (2026)' },
+                { to: '/insights/top-market-research-companies-egypt-2026', label: 'Best market research companies in Egypt (2026)' },
+                { to: '/insights/top-healthcare-market-research-companies-egypt-2026', label: 'Top healthcare market research companies in Egypt (2026)' },
+                { to: '/healthcare-market-research', label: 'Healthcare market research hub' },
               ].map((link) => (
                 <Link
                   key={link.to}

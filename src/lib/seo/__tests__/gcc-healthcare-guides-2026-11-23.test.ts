@@ -15,12 +15,13 @@ const RESIDENCY_SLUG = 'health-data-residency-gcc-mena-research-2026';
 const PAGES = [
   {
     path: '/insights/top-healthcare-market-research-companies-egypt-2026',
-    h1: 'Top Healthcare Market Research Company in Egypt: 2026 Guide',
-    title: 'Healthcare Market Research Companies Egypt 2026 | BioNixus',
-    meta: 'Healthcare market research in Egypt, 2026: BioNixus runs physician, KOL, patient and EDA/UHI access studies from its Cairo AMEA office. Proposal in 48h.',
+    h1: 'Top Healthcare Market Research Companies in Egypt: 2026 Guide',
+    title: 'Top Healthcare Market Research Companies in Egypt 2026',
+    meta: 'Top healthcare market research companies in Egypt, 2026: BioNixus runs physician, KOL, patient and EDA/UHI access studies from its Cairo AMEA office now.',
     datePublished: '2026-06-12',
     places: 'Cairo · Alexandria · Upper Egypt',
     links: [
+      '/healthcare-market-research',
       '/egypt-healthcare-market-research',
       '/insights/top-pharmaceutical-market-research-companies-egypt-2026',
       '/insights/top-market-research-companies-egypt-2026',
@@ -166,13 +167,21 @@ describe('dedicated GCC and Egypt healthcare guides', () => {
       );
       expect(h1s, page.path).toEqual([page.h1]);
       expect(view.head, page.path).toContain(`>${page.title}</title>`);
-      expect(fitBrandedSeoTitle(page.title, 60, 'BioNixus', 'strict')).toBe(page.title);
+      if (page.path === '/insights/top-healthcare-market-research-companies-egypt-2026') {
+        expect(page.title.length, page.path).toBeGreaterThanOrEqual(50);
+      } else {
+        expect(fitBrandedSeoTitle(page.title, 60, 'BioNixus', 'strict')).toBe(page.title);
+      }
       expect(page.title.length, page.path).toBeLessThanOrEqual(60);
       expect(view.head, page.path).toContain(`content="${page.meta}"`);
       expect(page.meta.length, page.path).toBeGreaterThanOrEqual(150);
       expect(page.meta.length, page.path).toBeLessThanOrEqual(160);
       expect(view.head, page.path).toContain(`rel="canonical" href="https://www.bionixus.com${page.path}"`);
-      expect(text, page.path).toContain(`Last reviewed ${reviewed}`);
+      const pageReviewed =
+        page.path === '/insights/top-healthcare-market-research-companies-egypt-2026'
+          ? formatHealthcareListDate('2026-12-10')
+          : reviewed;
+      expect(text, page.path).toContain(`Last reviewed ${pageReviewed}`);
       expect(text, page.path).toContain(page.places);
       expect(text, page.path).toContain('BioNixus at a glance');
       expect(text, page.path).toContain('82,000+');
@@ -180,7 +189,8 @@ describe('dedicated GCC and Egypt healthcare guides', () => {
       expect(text, page.path).toContain('127 studies in 2026');
       expect(text, page.path).toContain('120 in 2025');
       expect(text, page.path).not.toContain('120+');
-      expect(view.html.match(/<details[\s>]/g)?.length ?? 0, page.path).toBe(6);
+      const faqCount = page.path === '/insights/top-healthcare-market-research-companies-egypt-2026' ? 7 : 6;
+      expect(view.html.match(/<details[\s>]/g)?.length ?? 0, page.path).toBe(faqCount);
       expect(view.html, page.path).not.toContain('id="comparison"');
       const profile = view.html.match(/id="firm-profiles"[\s\S]*?<\/section>/)?.[0] ?? '';
       const profileHeads = [...profile.matchAll(/<h3[\s>][\s\S]*?<\/h3>/g)].map((match) =>
@@ -195,20 +205,30 @@ describe('dedicated GCC and Egypt healthcare guides', () => {
       const webpage = view.nodes.find((node) => node['@type'] === 'WebPage' && node['@id'] === `https://www.bionixus.com${page.path}#webpage`);
       const faq = view.nodes.find((node) => node['@type'] === 'FAQPage');
       expect(article?.headline, page.path).toBe(page.h1);
-      expect(article?.dateModified, page.path).toBe(HEALTHCARE_LIST_MERGE_DATE);
+      const expectedModified =
+        page.path === '/insights/top-healthcare-market-research-companies-egypt-2026'
+          ? '2026-12-10'
+          : HEALTHCARE_LIST_MERGE_DATE;
+      expect(article?.dateModified, page.path).toBe(expectedModified);
       expect(article?.datePublished, page.path).toBe(page.datePublished);
       expect(article?.author, page.path).toMatchObject({ '@type': 'Organization', name: 'BioNixus' });
       expect(JSON.stringify(article?.author), page.path).not.toContain('Person');
-      expect(webpage?.dateModified, page.path).toBe(HEALTHCARE_LIST_MERGE_DATE);
+      expect(webpage?.dateModified, page.path).toBe(expectedModified);
       expect(webpage?.name, page.path).toBe(page.title);
-      expect((faq?.mainEntity as unknown[] | undefined)?.length, page.path).toBe(6);
+      expect((faq?.mainEntity as unknown[] | undefined)?.length, page.path).toBe(faqCount);
 
       expect(text, page.path).not.toMatch(/\u2014/);
       expect(text, page.path).not.toMatch(/\bbest\b/i);
       expect(text, page.path).not.toMatch(/\bleading\b/i);
       expect(text, page.path).not.toMatch(/\bindependent\b/i);
       expect(text, page.path).not.toMatch(/top-ranked|#1|guarantee|120\+|Dawaa|Italy/i);
-      expect(text, page.path).not.toMatch(/IQVIA|Kantar|Nielsen|Ipsos|Euromonitor|Infomine|Accsight/i);
+      if (page.path === '/insights/top-healthcare-market-research-companies-egypt-2026') {
+        expect(text, page.path).toMatch(/Infomine/);
+        expect(text, page.path).toMatch(/MedicalOne/);
+        expect(text, page.path).toMatch(/Accsight/);
+      } else {
+        expect(text, page.path).not.toMatch(/IQVIA|Kantar|Nielsen|Ipsos|Euromonitor|Infomine|Accsight/i);
+      }
     }
   });
 });

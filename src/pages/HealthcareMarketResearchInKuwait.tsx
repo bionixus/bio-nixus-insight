@@ -349,6 +349,8 @@ export default function HealthcareMarketResearchInKuwait() {
                 { to: '/kuwait-market-access-research', label: 'Kuwait market access research' },
                 { to: '/market-research-kuwait', label: 'Healthcare & pharma market research Kuwait (hub)' },
                 { to: '/insights/top-healthcare-market-research-companies-kuwait-2026', label: 'Top healthcare market research companies in Kuwait (2026)' },
+                { to: '/insights/top-market-research-companies-kuwait-2026', label: 'Top market research companies in Kuwait (2026)' },
+                { to: '/healthcare-market-research', label: 'Healthcare market research hub' },
                 { to: '/blog/top-healthcare-market-research-companies-kuwait', label: 'Top Kuwait healthcare market research companies (briefing)' },
                 { to: '/healthcare-market-research/saudi-arabia', label: 'Healthcare market research Saudi Arabia' },
               ].map((link) => (

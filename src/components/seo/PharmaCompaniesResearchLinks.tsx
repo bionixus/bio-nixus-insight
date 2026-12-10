@@ -8,15 +8,53 @@ type CountryResearchTargets = {
   devicesReport?: string;
   /** GCC markets also link the regional device report. */
   gcc?: boolean;
+  /** Owning page for "market research companies in {country}". */
+  companiesGuide?: { to: string; label: string };
 };
 
 /** Every path here must be a live route, not a redirect source (checked by verify:links). */
 const COUNTRY_RESEARCH_TARGETS: Record<string, CountryResearchTargets> = {
   kuwait: { label: 'Kuwait', pharmaResearch: '/pharmaceutical-market-research-kuwait', healthcareResearch: '/healthcare-market-research-kuwait' },
-  'saudi-arabia': { label: 'Saudi Arabia', pharmaResearch: '/market-research-saudi-arabia-pharmaceutical', healthcareResearch: '/healthcare-market-research/saudi-arabia', devicesReport: '/saudi-arabia-medical-devices-market-report', gcc: true },
-  uae: { label: 'the UAE', pharmaResearch: '/uae-pharmaceutical-market-research', healthcareResearch: '/healthcare-market-research/uae', devicesReport: '/uae-medical-devices-market-report', gcc: true },
-  dubai: { label: 'Dubai', pharmaResearch: '/pharmaceutical-market-research-dubai', healthcareResearch: '/healthcare-market-research/uae' },
-  egypt: { label: 'Egypt', pharmaResearch: '/egypt-pharmaceutical-market-research', healthcareResearch: '/egypt-healthcare-market-research' },
+  'saudi-arabia': {
+    label: 'Saudi Arabia',
+    pharmaResearch: '/market-research-saudi-arabia-pharmaceutical',
+    healthcareResearch: '/healthcare-market-research/saudi-arabia',
+    devicesReport: '/saudi-arabia-medical-devices-market-report',
+    gcc: true,
+    companiesGuide: {
+      to: '/insights/top-market-research-companies-saudi-arabia-2026',
+      label: 'Market research companies in Saudi Arabia',
+    },
+  },
+  uae: {
+    label: 'the UAE',
+    pharmaResearch: '/uae-pharmaceutical-market-research',
+    healthcareResearch: '/healthcare-market-research/uae',
+    devicesReport: '/uae-medical-devices-market-report',
+    gcc: true,
+    companiesGuide: {
+      to: '/insights/top-market-research-companies-uae-2026',
+      label: 'Market research companies in the UAE',
+    },
+  },
+  dubai: {
+    label: 'Dubai',
+    pharmaResearch: '/pharmaceutical-market-research-dubai',
+    healthcareResearch: '/healthcare-market-research/uae',
+    companiesGuide: {
+      to: '/insights/top-market-research-companies-uae-2026',
+      label: 'Market research companies in the UAE',
+    },
+  },
+  egypt: {
+    label: 'Egypt',
+    pharmaResearch: '/egypt-pharmaceutical-market-research',
+    healthcareResearch: '/egypt-healthcare-market-research',
+    companiesGuide: {
+      to: '/insights/top-market-research-companies-egypt-2026',
+      label: 'Market research companies in Egypt',
+    },
+  },
   qatar: { label: 'Qatar', pharmaResearch: '/pharmaceutical-market-research-qatar', healthcareResearch: '/healthcare-market-research-qatar' },
   oman: { label: 'Oman', pharmaResearch: '/pharmaceutical-market-research-oman', healthcareResearch: '/healthcare-market-research-oman' },
   bahrain: { label: 'Bahrain', pharmaResearch: '/pharmaceutical-market-research-bahrain', healthcareResearch: '/healthcare-market-research-bahrain' },
@@ -72,6 +110,7 @@ export function PharmaCompaniesResearchLinks({ country, industry = 'pharmaceutic
           { to: '/iqvia-alternative', label: 'Custom research alongside IQVIA data' },
         ]
       : [
+          ...(target.companiesGuide ? [target.companiesGuide] : []),
           ...(target.pharmaResearch
             ? [{ to: target.pharmaResearch, label: `Pharmaceutical market research in ${target.label}` }]
             : []),

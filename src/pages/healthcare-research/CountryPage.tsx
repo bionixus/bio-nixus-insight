@@ -1066,8 +1066,13 @@ export default function CountryPage() {
                 <>
                   <HealthcareNavCard
                     to="/insights/top-market-research-companies-saudi-arabia-2026"
-                    title="Market research firms KSA (2026)"
+                    title="Market research companies in Saudi Arabia"
                     description="Kingdom-wide agency rankings for consumer, FMCG, retail, and multi-industry buyers."
+                  />
+                  <HealthcareNavCard
+                    to="/insights/top-healthcare-market-research-companies-saudi-arabia-2026"
+                    title="Healthcare market research companies in Saudi Arabia"
+                    description="Healthcare and pharmaceutical firms compared for Kingdom HCP, payer, and hospital studies."
                   />
                   <HealthcareNavCard
                     to="/blog/pharma-market-entry-saudi-arabia-playbook"

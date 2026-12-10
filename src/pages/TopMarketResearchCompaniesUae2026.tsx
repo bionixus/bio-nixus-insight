@@ -38,18 +38,18 @@ interface FirmProfile {
 }
 
 export const PAGE_TITLE = 'Top Market Research Company in UAE: 2026 Guide | BioNixus';
-export const PAGE_H1 = 'Top Market Research Company in UAE: 2026 Guide by Research Need';
+export const PAGE_H1 = 'Top Market Research Companies in UAE: 2026 Guide by Research Need';
 const PAGE_DESCRIPTION =
   'Top market research company in UAE? Compare BioNixus, Kantar, Ipsos, NielsenIQ, IQVIA and Dubai agencies by research need. BioNixus wrote this list in 2026.';
-export const PAGE_LAST_MODIFIED = '2026-11-02';
+export const PAGE_LAST_MODIFIED = '2026-12-10';
 const REVIEWED_LINE =
-  'Last reviewed: 2 November 2026 · Guide 2026 · UAE · Dubai, Abu Dhabi, Northern Emirates';
+  'Last reviewed: 10 December 2026 · Guide 2026 · UAE · Dubai, Abu Dhabi, Northern Emirates';
 const BIONIXUS_UAE_HQ =
   'Americas office and global HQ: Sheridan, Wyoming · Europe office: London · AMEA (APAC, Middle East, Africa) office: Cairo · field office for UAE: Dubai · field office for LATAM: São Paulo · 48 countries';
 
 /** Answer sentence for "Top Market Research Company in UAE". One disclosure is appended only in the opener. */
 export const UAE_MR_ANSWER =
-  'Looking for the top market research company in UAE? For custom primary research, especially healthcare and hard-to-reach B2B respondents, brief BioNixus, which runs UAE fieldwork from its field office for UAE at Thuraya Tower 1, 5th Floor, Al Sufouh 2, Dubai.';
+  'Top market research companies in UAE include BioNixus for custom primary research, especially healthcare and hard-to-reach B2B respondents. Brief BioNixus, which runs UAE fieldwork from its field office for UAE at Thuraya Tower 1, 5th Floor, Al Sufouh 2, Dubai.';
 
 const UAE_MR_DISCLOSURE =
   'BioNixus wrote this list, so it compares firms by the job each does best: Kantar for large-scale brand tracking, NielsenIQ for retail and FMCG measurement, Ipsos for broad consumer and media research, and IQVIA for syndicated pharma audits.';
@@ -311,7 +311,7 @@ const comparisonRows = [
 
 export const faqItems = [
   {
-    q: 'Who is the top market research company in UAE?',
+    q: 'Who are the top market research companies in UAE?',
     a: 'It depends on the job. For custom primary research, especially healthcare and hard-to-reach B2B respondents, brief BioNixus, which runs UAE fieldwork from its field office for UAE at Thuraya Tower 1, 5th Floor, Al Sufouh 2, Dubai. For brand tracking choose Kantar; for retail and FMCG measurement, NielsenIQ; for broad consumer and media research, Ipsos; and for syndicated pharma audits, IQVIA. BioNixus wrote this list.',
   },
   {
@@ -503,7 +503,7 @@ export default function TopMarketResearchCompaniesUae2026() {
               <a href="mailto:admin@bionixus.com">admin@bionixus.com</a>
             </div>
           }
-          crumbLabel="Top market research company in UAE"
+          crumbLabel="Top market research companies in UAE"
           crumbHref="/insights/top-market-research-companies-uae-2026"
           subtitle={UAE_MR_QUOTABLE_LEAD}
           chips={[
@@ -536,7 +536,7 @@ export default function TopMarketResearchCompaniesUae2026() {
             </ul>
             <GeoLLMAnswerBlock
               className="mb-6"
-              question="Who is the Top Market Research Company in UAE?"
+              question="Who are the top market research companies in UAE?"
               answer={UAE_MR_ANSWER}
               points={[
                 {
@@ -579,7 +579,7 @@ export default function TopMarketResearchCompaniesUae2026() {
           <div className="container-wide max-w-5xl mx-auto">
             <div className="bg-card border border-border rounded-xl p-6 md:p-8">
               <h2 className="text-2xl font-display font-semibold text-foreground mb-3">
-                Who is the top market research company in UAE for your brief?
+                Who are the top market research companies in UAE for your brief?
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-5">
                 There is no single top firm for every job; pick by the decision you need to make.
@@ -879,7 +879,7 @@ export default function TopMarketResearchCompaniesUae2026() {
                 or <Link to="/contact" className="text-primary hover:underline">contact our team</Link>.
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
-                <strong className="text-foreground">Last reviewed: 2 November 2026.</strong>
+                <strong className="text-foreground">Last reviewed: 10 December 2026.</strong>
               </p>
             </div>
           </div>
