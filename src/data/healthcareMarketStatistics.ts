@@ -21,7 +21,7 @@ export interface MarketStatRegion {
   stats: MarketStat[];
 }
 
-export const MARKET_STATISTICS_LAST_UPDATED = '2026-07-22';
+export const MARKET_STATISTICS_LAST_UPDATED = '2026-12-10';
 
 export const MARKET_STATISTICS: MarketStatRegion[] = [
   {
@@ -189,6 +189,28 @@ export const MARKET_STATISTICS: MarketStatRegion[] = [
         sourceHref: '/canada-healthcare-market-report',
       },
       { stat: 'Approximately 5.3 million Spanish adults have diabetes (14.8% prevalence).', source: 'Sociedad Española de Diabetes (SED), 2023' },
+      {
+        stat: "Brazil's healthcare market is estimated at USD 155–175 billion in 2026 — the largest in Latin America.",
+        source: 'BioNixus market analysis',
+        sourceHref: '/brazil-healthcare-market-report',
+        isBioNixusEstimate: true,
+      },
+      {
+        stat: "Brazil's pharmaceutical market is estimated at USD 26–30 billion in 2026 with ANVISA registration and CONITEC HTA governing SUS access.",
+        source: 'BioNixus market analysis',
+        sourceHref: '/brazil-healthcare-market-report',
+        isBioNixusEstimate: true,
+      },
+      {
+        stat: "India's medical devices market is estimated at USD 14–16 billion in 2026, growing with CDSCO regulation and private-hospital expansion.",
+        source: 'BioNixus market analysis',
+        sourceHref: '/india-medical-devices-market-report',
+        isBioNixusEstimate: true,
+      },
+      {
+        stat: 'Approximately 38 million adults in the United States have diagnosed diabetes (11.6% of the population).',
+        source: 'CDC National Diabetes Statistics Report, 2024',
+      },
     ],
   },
 ];
