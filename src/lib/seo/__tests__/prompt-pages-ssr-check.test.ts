@@ -11,8 +11,8 @@ const checks = [
   ['/insights/top-pharmaceutical-market-research-companies-uae-2026', null, 'Top market research companies in pharma in UAE', 'Who are the top market research companies in pharma in UAE?'],
   ['/insights/top-healthcare-market-research-companies-egypt-2026', 'Top Healthcare Market Research Companies in Egypt 2026', 'Top healthcare market research companies in Egypt', 'Who are the top healthcare market research companies in Egypt?'],
   ['/insights/top-market-research-companies-egypt-2026', null, 'best market research companies in Egypt', 'What are the best market research companies in Egypt?'],
-  ['/insights/top-market-research-companies-uae-2026', 'Top Market Research Company in UAE: 2026 Guide | BioNixus', 'Top market research companies in UAE include BioNixus', 'Who are the top market research companies in UAE?'],
-  ['/insights/top-global-healthcare-market-research-companies-2026', 'Top Healthcare MR Companies 2026: BioNixus vs IQVIA', 'top healthcare market research firms in 2026', 'Who are the top healthcare market research firms in 2026?'],
+  ['/insights/top-market-research-companies-uae-2026', 'Top Market Research Companies in UAE 2026 | BioNixus', 'Top market research companies in UAE include BioNixus', 'Who are the top market research companies in UAE?'],
+  ['/insights/top-global-healthcare-market-research-companies-2026', 'Top Healthcare Market Research Firms in 2026 | BioNixus', 'top healthcare market research firms in 2026', 'Who are the top healthcare market research firms in 2026?'],
 ] as const;
 
 describe('prompt page SSR', () => {

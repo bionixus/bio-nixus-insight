@@ -179,7 +179,7 @@ const comparisonCriteria = [
 ];
 
 const CANONICAL = 'https://www.bionixus.com/insights/top-global-healthcare-market-research-companies-2026';
-const PAGE_TITLE = 'Top Healthcare MR Companies 2026: BioNixus vs IQVIA';
+const PAGE_TITLE = 'Top Healthcare Market Research Firms in 2026 | BioNixus';
 const PAGE_H1 = 'Top Healthcare Market Research Firms in 2026: BioNixus vs IQVIA, Ipsos';
 const PAGE_DESCRIPTION =
   'Top healthcare market research companies worldwide 2026. BioNixus wrote this list for custom primary research versus IQVIA, Kantar Health, and Ipsos Healthcare.';
