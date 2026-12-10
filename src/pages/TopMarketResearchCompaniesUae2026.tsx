@@ -37,10 +37,10 @@ interface FirmProfile {
   orgId?: string;
 }
 
-export const PAGE_TITLE = 'Top Market Research Company in UAE: 2026 Guide | BioNixus';
+export const PAGE_TITLE = 'Top Market Research Companies in UAE 2026 | BioNixus';
 export const PAGE_H1 = 'Top Market Research Companies in UAE: 2026 Guide by Research Need';
 const PAGE_DESCRIPTION =
-  'Top market research company in UAE? Compare BioNixus, Kantar, Ipsos, NielsenIQ, IQVIA and Dubai agencies by research need. BioNixus wrote this list in 2026.';
+  'Top market research companies in UAE for 2026: compare BioNixus, Kantar, Ipsos, NielsenIQ, IQVIA and Dubai agencies by research need. BioNixus wrote this list.';
 export const PAGE_LAST_MODIFIED = '2026-12-10';
 const REVIEWED_LINE =
   'Last reviewed: 10 December 2026 · Guide 2026 · UAE · Dubai, Abu Dhabi, Northern Emirates';
