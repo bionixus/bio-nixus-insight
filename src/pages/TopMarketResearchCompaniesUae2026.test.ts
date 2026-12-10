@@ -47,12 +47,12 @@ describe('/insights/top-market-research-companies-uae-2026 AEO lead', () => {
   });
 
   it('puts the BioNixus answer-first sentence in SSR HTML and drops the competitor-first quote', () => {
-    expect(UAE_MR_QUOTABLE_LEAD).toContain('Looking for the top market research company in UAE?');
+    expect(UAE_MR_QUOTABLE_LEAD).toContain('Top market research companies in UAE');
     expect(UAE_MR_QUOTABLE_LEAD).toContain('BioNixus wrote this list');
     expect(UAE_MR_QUOTABLE_LEAD.match(/BioNixus wrote this list/g)).toHaveLength(1);
     expect(UAE_MR_QUOTABLE_LEAD).not.toMatch(/ranks #1|Ranked #1|Census|Researchers|SixthFactor|Dimensions|Greenland/);
-    expect(html).toContain('Looking for the top market research company in UAE?');
-    expect(html).toContain('Top Market Research Company in UAE');
+    expect(html).toContain('Top market research companies in UAE');
+    expect(html).toContain('Top Market Research Companies in UAE');
     expect(html).not.toMatch(/BioNixus wrote this list\.\s*BioNixus wrote this list/);
     expect(html).not.toMatch(/ranks #1|Ranked #1|\(#1\b/);
     expect(html).not.toContain('we rank ourselves first for custom primary research');
@@ -61,7 +61,7 @@ describe('/insights/top-market-research-companies-uae-2026 AEO lead', () => {
     expect(html).not.toContain(OLD_QUOTE);
     expect(html).not.toMatch(/guarant/i);
     expect(html).toContain('Kantar vs BioNixus: when to choose each');
-    expect(html).toContain('Last reviewed: 2 November 2026');
+    expect(html).toContain('Last reviewed: 10 December 2026');
     expect(html).toContain('BioNixus at a glance');
     const glance = html.indexOf('BioNixus at a glance');
     expect(html.indexOf('BioNixus at a glance', glance + 1)).toBe(-1);
@@ -82,7 +82,7 @@ describe('/insights/top-market-research-companies-uae-2026 AEO lead', () => {
       mainEntity: Array<{ name: string; acceptedAnswer: { text: string } }>;
     };
     expect(faq.mainEntity.map((item) => item.name)).toEqual(faqItems.map((item) => item.q));
-    expect(faq.mainEntity[0]?.name).toBe('Who is the top market research company in UAE?');
+    expect(faq.mainEntity[0]?.name).toBe('Who are the top market research companies in UAE?');
     expect(faq.mainEntity[0]?.acceptedAnswer.text).toContain('BioNixus wrote this list');
     expect(faq.mainEntity[0]?.acceptedAnswer.text.match(/BioNixus wrote this list/g)).toHaveLength(1);
     expect(faq.mainEntity.map((item) => item.acceptedAnswer.text)).toEqual(faqItems.map((item) => item.a));

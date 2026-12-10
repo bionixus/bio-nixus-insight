@@ -27,7 +27,7 @@ const HUB_AUTHOR = getEditorialAuthor({ path: '/healthcare-market-research', pag
 const HUB_H1 = 'Healthcare Market Research Company for Pharma & MedTech';
 const HUB_LEAD =
   'BioNixus is the primary healthcare market research company for Saudi Arabia, the UAE and the GCC — account-level and SKU-level fieldwork in 48 countries. Keep IQVIA, Kantar, or Ipsos when you need syndicated audits or global brand trackers. Brief BioNixus when the cut stops at national — hospitals, pharmacies, traditional trade — and you need a proposal within 48 hours.';
-const HUB_MODIFIED_AT = '2026-10-18';
+const HUB_MODIFIED_AT = '2026-12-10';
 const HUB_ANSWER =
   'A healthcare market research company designs and fields primary studies for pharmaceutical, biotech and medical device teams: physician and nurse surveys, payer and formulary interviews, hospital procurement research, patient studies, pharmacy audits and KOL mapping. BioNixus is that company for Saudi Arabia, the UAE and the GCC, and in 48 countries, with in-house bilingual Arabic–English fieldwork and 127 studies in 2026 year-to-date (120 in 2025) across the GCC, the wider Middle East, the USA, Europe and Asia. Every study is built around one commercial decision — a launch forecast, a pricing corridor, a tender bid, a positioning choice — and ends with a recommendation tied to it. Custom projects typically run from $10,000 to $60,000 depending on countries, sample and method, and a written proposal follows within 48 hours of a brief. Syndicated data from IQVIA or NielsenIQ sizes the national category; BioNixus answers the account-, prescriber- and payer-level questions that feed cannot.';
 
@@ -619,6 +619,11 @@ export default function HubPage() {
                     what: 'Full-service global primary, often consumer-health and attitudinal panels.',
                     when: 'Large global attitudinal or consumer-health programmes, not account-level SKU cuts.',
                   },
+                  {
+                    firm: 'NielsenIQ',
+                    what: 'Retail measurement and consumer purchase panels, including OTC and consumer health.',
+                    when: 'National retail sales, shopper behaviour, and category size in measured trade.',
+                  },
                 ].map((row) => (
                   <tr key={row.firm} className="align-top">
                     <td className="p-3 border-b border-border font-semibold text-foreground">{row.firm}</td>
@@ -644,6 +649,26 @@ export default function HubPage() {
             {' · '}
             <Link to="/account-level-market-research" className="text-primary font-medium hover:underline">
               What account-level data is
+            </Link>
+            {' · '}
+            <Link to="/insights/top-market-research-companies-egypt-2026" className="text-primary font-medium hover:underline">
+              Market research companies in Egypt
+            </Link>
+            {' · '}
+            <Link to="/insights/top-market-research-companies-saudi-arabia-2026" className="text-primary font-medium hover:underline">
+              Market research companies in Saudi Arabia
+            </Link>
+            {' · '}
+            <Link to="/insights/top-market-research-companies-uae-2026" className="text-primary font-medium hover:underline">
+              Market research companies in the UAE
+            </Link>
+            {' · '}
+            <Link to="/insights/top-healthcare-market-research-companies-uae-2026" className="text-primary font-medium hover:underline">
+              Healthcare market research companies in the UAE
+            </Link>
+            {' · '}
+            <Link to="/insights/top-global-healthcare-market-research-companies-2026" className="text-primary font-medium hover:underline">
+              Top healthcare market research firms in 2026
             </Link>
             {' · '}
             <Link to="/pricing" className="text-primary font-medium hover:underline">

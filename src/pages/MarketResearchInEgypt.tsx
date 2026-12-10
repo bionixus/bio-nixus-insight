@@ -203,7 +203,11 @@ const content: GeneralMRPageContent = {
     { to: '/healthcare-market-research/egypt', label: 'Healthcare market research in Egypt' },
     {
       to: '/insights/top-market-research-companies-egypt-2026',
-      label: 'Top market research companies in Egypt (2026 guide)',
+      label: 'Best market research companies in Egypt (2026 guide)',
+    },
+    {
+      to: '/insights/top-healthcare-market-research-companies-egypt-2026',
+      label: 'Top healthcare market research companies in Egypt',
     },
     { to: '/egypt-pharmaceutical-market-research', label: 'Pharmaceutical market research company in Egypt' },
     { to: '/pharmaceutical-companies-egypt', label: 'Top pharmaceutical companies in Egypt' },

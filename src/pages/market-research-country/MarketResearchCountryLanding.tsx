@@ -135,6 +135,18 @@ export default function MarketResearchCountryLanding({
                 لعام 2026، راجع دليل التصنيف ثم عد إلى هذه الصفحة لتحديد نطاق برنامج BioNixus.
               </p>
             )}
+            {contentKey === 'egypt' && (
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                For the 2026 comparison of{' '}
+                <Link
+                  to="/insights/top-market-research-companies-egypt-2026"
+                  className="text-primary underline font-medium"
+                >
+                  market research companies in Egypt
+                </Link>
+                , see the country guide, then return here to scope a BioNixus programme.
+              </p>
+            )}
             {contentKey === 'uae' && (
               <p className="text-muted-foreground leading-relaxed mb-4">
                 For our 2026 comparison of{' '}

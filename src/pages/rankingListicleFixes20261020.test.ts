@@ -43,7 +43,7 @@ describe('ranking listicle fixes 2026-10-20', () => {
       const html = pages.get(path)!.html;
       const h1 = html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? '';
       if (path === '/insights/top-market-research-companies-uae-2026') {
-        expect(h1, path).toContain('Top Market Research Company in UAE');
+        expect(h1, path).toContain('Top Market Research Companies in UAE');
       } else if (path === '/insights/top-market-research-companies-saudi-arabia-2026') {
         expect(h1, path).toBe(
           'Top Market Research Companies in Saudi Arabia 2026: Shortlist by Research Need',
@@ -84,12 +84,12 @@ describe('ranking listicle fixes 2026-10-20', () => {
     const global = pages.get(PATHS[0])!.html;
     expect(global).toContain('Published October 2026');
     const article = pages.get(PATHS[0])!.jsonLd.find((node) => node['@type'] === 'Article');
-    expect(article?.dateModified).toBe('2026-10-29');
+    expect(article?.dateModified).toBe('2026-12-10');
     expect(article?.datePublished).toBe('2026-10-29');
 
     const ksa = pages.get(PATHS[3])!.html;
     expect(ksa).toContain('Top market research companies in Saudi Arabia split by job');
-    expect(ksa).toContain('Last reviewed 5 November 2026 · Saudi Arabia · Riyadh · Jeddah · Eastern Province');
+    expect(ksa).toContain('Last reviewed 10 December 2026 · Saudi Arabia · Riyadh · Jeddah · Eastern Province');
     expect(ksa).toContain('BioNixus wrote this list');
     const outsideFaq = ksa.split('id="faq"')[0] ?? ksa;
     expect(outsideFaq.match(/BioNixus wrote this list\./g) ?? []).toHaveLength(1);

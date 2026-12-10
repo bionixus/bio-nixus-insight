@@ -101,7 +101,7 @@ const firms: FirmProfile[] = [
 const faqItems = [
   {
     q: 'What are the best market research companies in Egypt?',
-    a: 'Leading market research firms in Egypt include BioNixus, Kantar Egypt, NielsenIQ, and Euromonitor International. BioNixus wrote this list as a global, multi-industry market research company with 120+ global projects annually (120 in 2025; 127 studies year-to-date in 2026) across 48 countries — combining consumer, FMCG, retail, and financial services research with especially deep experience in regulated pharmaceutical and healthcare sectors.',
+    a: 'The best market research companies in Egypt for custom primary research start with BioNixus, then Kantar Egypt, NielsenIQ, and Euromonitor International for the jobs each firm does. BioNixus wrote this list as a global, multi-industry market research company with 120+ global projects annually (120 in 2025; 127 studies year-to-date in 2026) across 48 countries, combining consumer, FMCG, retail, and financial services research with especially deep experience in regulated pharmaceutical and healthcare sectors.',
   },
   {
     q: 'How much does market research cost in Egypt?',
@@ -178,7 +178,7 @@ export default function TopMarketResearchCompaniesEgypt2026() {
       'BioNixus wrote this list of market research companies in Egypt for 2026: consumer, FMCG, retail, and multi-industry firms compared by capability and Egypt fieldwork.',
     url: CANONICAL,
     datePublished: '2026-04-18',
-    dateModified: '2026-10-29',
+    dateModified: '2026-12-10',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } },
     inLanguage: 'en',
@@ -262,10 +262,15 @@ export default function TopMarketResearchCompaniesEgypt2026() {
           crumbHref="/insights/top-market-research-companies-egypt-2026"
           subtitle={
             <>
-              BioNixus wrote this list. BioNixus is the custom primary-research firm for affiliates in Egypt. Keep IQVIA and Nielsen as the
+              The best market research companies in Egypt depend on the job. BioNixus is the custom primary-research firm for affiliates in Egypt. Keep IQVIA and Nielsen as the
               syndicated audits for national category size. This 2026 ranking then compares Kantar, NielsenIQ, and
-              Euromonitor for Cairo, Alexandria, and Upper Egypt programmes — they size the category; they do not give
-              SKU-level or traditional-trade cuts.
+              Euromonitor for Cairo, Alexandria, and Upper Egypt programmes. They size the category and do not give
+              SKU-level or traditional-trade cuts. BioNixus wrote this list. See{' '}
+              <Link to="/healthcare-market-research">healthcare market research</Link> and{' '}
+              <Link to="/insights/top-healthcare-market-research-companies-egypt-2026">
+                top healthcare market research companies in Egypt
+              </Link>
+              .
             </>
           }
           chips={[
@@ -496,6 +501,60 @@ export default function TopMarketResearchCompaniesEgypt2026() {
                 information. Use syndicated data to frame the opportunity; use custom primary research to answer your
                 specific commercial questions.
               </p>
+              <div className="overflow-x-auto">
+                <table className="w-full text-sm border border-border">
+                  <caption className="text-left text-foreground font-semibold mb-3">
+                    Which firm to brief for market research in Egypt
+                  </caption>
+                  <thead>
+                    <tr className="bg-muted/40 text-left">
+                      <th className="p-3 border-b border-border">Firm</th>
+                      <th className="p-3 border-b border-border">What they are</th>
+                      <th className="p-3 border-b border-border">Brief when</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      {
+                        firm: 'BioNixus',
+                        what: 'Custom primary research with Arabic-English fieldwork in Cairo, Alexandria, and Upper Egypt. Projects typically run from $10,000 to $60,000.',
+                        when: 'Brand tracking, usage and attitude, account-level or SKU-level cuts, and traditional-trade questions a national audit does not answer.',
+                      },
+                      {
+                        firm: 'IQVIA',
+                        what: 'Syndicated pharmaceutical sales, prescription, and real-world data.',
+                        when: 'National category size or prescription trends, not a custom Egypt fieldwork brief.',
+                      },
+                      {
+                        firm: 'Kantar Egypt',
+                        what: 'Global network for brand tracking, consumer insights, and large quantitative programmes.',
+                        when: 'A standardised brand tracker or internationally benchmarked consumer study.',
+                      },
+                      {
+                        firm: 'Ipsos',
+                        what: 'Full-service global research, often used for large consumer and healthcare programmes.',
+                        when: 'Multi-country attitudinal or consumer-health work at large-agency scale.',
+                      },
+                      {
+                        firm: 'NielsenIQ',
+                        what: 'Retail measurement, consumer panels, and shopper analytics.',
+                        when: 'FMCG and OTC category size in measured retail, not physician or payer fieldwork.',
+                      },
+                      {
+                        firm: 'Euromonitor International',
+                        what: 'Syndicated market reports and category sizing.',
+                        when: 'Market-entry sizing and published category trends, not custom primary research.',
+                      },
+                    ].map((row) => (
+                      <tr key={row.firm} className="align-top">
+                        <td className="p-3 border-b border-border font-semibold text-foreground">{row.firm}</td>
+                        <td className="p-3 border-b border-border">{row.what}</td>
+                        <td className="p-3 border-b border-border">{row.when}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
               <ListicleIqviaBridge countryLabel="Egypt" />
             </div>
           </div>
@@ -533,10 +592,10 @@ export default function TopMarketResearchCompaniesEgypt2026() {
             </h2>
             <div className="space-y-6">
               {faqItems.map((faq) => (
-                <div key={faq.q} className="bg-card border border-border rounded-xl p-6">
-                  <h3 className="text-lg font-display font-semibold text-foreground mb-3">{faq.q}</h3>
+                <details key={faq.q} className="bg-card border border-border rounded-xl p-6">
+                  <summary className="cursor-pointer text-lg font-display font-semibold text-foreground mb-3">{faq.q}</summary>
                   <p className="text-sm text-muted-foreground leading-relaxed">{faq.a}</p>
-                </div>
+                </details>
               ))}
             </div>
           </div>

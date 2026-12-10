@@ -212,6 +212,10 @@ const content: GeneralMRPageContent = {
       label: 'Top market research companies in Saudi Arabia (2026 guide)',
     },
     {
+      to: '/insights/top-pharmaceutical-market-research-companies-saudi-arabia-2026',
+      label: 'Top market research companies in pharma in Saudi Arabia',
+    },
+    {
       to: '/insights/top-consumer-insights-companies-ksa-2026',
       label: 'Consumer insights companies KSA (2026 guide)',
     },

@@ -156,7 +156,7 @@ const jsonLd = [
     '@id': `${PAGE_URL}#webpage`,
     name: 'BioNixus: Healthcare Market Research Company in Dubai, UAE',
     url: PAGE_URL,
-    dateModified: '2026-11-05',
+    dateModified: '2026-12-10',
     about: { '@id': AE_ID },
     publisher: { '@id': ORG_ID },
   },
@@ -194,7 +194,7 @@ export default function UaePharmaceuticalMarketResearch() {
               BioNixus: Healthcare Market Research Company in Dubai, UAE
             </h1>
             <p className="text-sm text-primary-foreground/80 mb-4">
-              Last reviewed 5 November 2026 · Dubai · Abu Dhabi · Northern Emirates
+              Last reviewed 10 December 2026 · Dubai · Abu Dhabi · Northern Emirates
             </p>
             <p className="text-lg leading-relaxed text-primary-foreground/90 mb-4">
               BioNixus is a healthcare market research company in Dubai, UAE, running primary physician, KOL, payer, pharmacist and patient research for pharma, biotech and medtech teams when a syndicated audit cannot show brand share inside named Dubai, Abu Dhabi or Northern Emirates accounts. It runs that work from its field office for UAE at Thuraya Tower 1, 5th Floor, Al Sufouh 2, Dubai, with programmes aligned to DHA, DOH and MOHAP. Keep the syndicated audit for national sizing; brief BioNixus for the emirate-level and account-level cut. Founded in 2012. 118 clients in 48 countries. 127 studies year-to-date in 2026 (120 in 2025). Physician network: 82,000+ globally and about 3,200 in the Middle East. A scoped proposal is ready within 48 hours of a brief. The USA (Sheridan, Wyoming) is the Americas office and global HQ. The UK (London) is the Europe office. Cairo is the AMEA (APAC, Middle East, Africa) office. Al Khobar is the partner office for KSA. Kuwait is the Kuwait field office. São Paulo is the LATAM field office.
@@ -236,7 +236,11 @@ export default function UaePharmaceuticalMarketResearch() {
             <p className="mt-6 text-muted-foreground leading-relaxed">
               Looking for a ranked list of all firms? See the{' '}
               <Link to="/insights/top-market-research-companies-uae-2026" className="text-primary hover:underline">
-                top market research company in UAE (2026 ranking)
+                market research companies in the UAE
+              </Link>
+              . For healthcare-only shortlists, see{' '}
+              <Link to="/insights/top-healthcare-market-research-companies-uae-2026" className="text-primary hover:underline">
+                healthcare market research companies in the UAE
               </Link>
               .
             </p>
@@ -455,7 +459,8 @@ export default function UaePharmaceuticalMarketResearch() {
           <div className="container-wide max-w-5xl mx-auto">
             <h2 className="text-xl font-display font-semibold text-foreground mb-4">Related UAE research</h2>
             <ul className="space-y-2 text-muted-foreground">
-              <li><Link to="/insights/top-market-research-companies-uae-2026" className="text-primary hover:underline">Top market research company in UAE (2026 ranking)</Link></li>
+              <li><Link to="/insights/top-market-research-companies-uae-2026" className="text-primary hover:underline">Top market research companies in UAE (2026 ranking)</Link></li>
+              <li><Link to="/insights/top-pharmaceutical-market-research-companies-uae-2026" className="text-primary hover:underline">Top market research companies in pharma in the UAE</Link></li>
               <li><Link to="/pharmaceutical-market-research-dubai" className="text-primary hover:underline">Pharmaceutical market research in Dubai</Link></li>
               <li><Link to="/iqvia-alternative" className="text-primary hover:underline">BioNixus vs IQVIA: IQVIA alternative</Link></li>
               <li><Link to="/blog/market-access-research-uae-2026" className="text-primary hover:underline">UAE market access research 2026: EDE, DoH, DHA</Link></li>

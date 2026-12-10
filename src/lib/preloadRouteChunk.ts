@@ -230,6 +230,15 @@ function resolveLazyComponent(pathname: string): unknown {
   }
 
   if (
+    /^\/(?:ar\/)?insights\/top-(?:healthcare-|pharmaceutical-|market-research-companies-|consumer-insights-).+-2026$/.test(
+      pathname,
+    ) &&
+    !DEDICATED_INDUSTRY_LISTICLE_PATHS.has(pathname)
+  ) {
+    return seoLazyPages.TopCompaniesCountryPage;
+  }
+
+  if (
     /^\/insights\/top-[a-z0-9-]+-market-research-companies-[a-z0-9-]+-2026$/.test(pathname) &&
     !DEDICATED_INDUSTRY_LISTICLE_PATHS.has(pathname)
   ) {
