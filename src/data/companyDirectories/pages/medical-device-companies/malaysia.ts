@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesMalaysia: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'malaysia',
-  title: 'Malaysia Medtech: MDA, Gloves and Hospital Buying (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in Malaysia (2026)',
   metaDescription:
     'Malaysia medical device companies: MDA, Top Glove, Kossan, Supermax, IHH Pantai, Pharmaniaga, Siemens MY and local hospital distributors.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesMalaysia: DirectoryPageInput = {
     'UMMC and peer university-centre specification interviews so a district MOH lot is not treated as the academic spec.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

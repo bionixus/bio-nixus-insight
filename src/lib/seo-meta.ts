@@ -22,9 +22,6 @@ export class SeoTitleOverflowError extends Error {
     this.max = max
   }
 }
-/** Ahrefs / SERP target band for meta descriptions. */
-const DESC_MIN = 120
-const DESC_MAX = 130
 
 /** Tokens to uppercase when building a readable heading from a URL slug (SSR loading states, etc.). */
 const SLUG_HEADING_ACRONYMS = new Set([
@@ -305,32 +302,134 @@ export function seoTitleWithBrandOnce(primary: string | undefined, brand = 'BioN
   return fitBrandedSeoTitle(clean, 60, brand, 'fallback')
 }
 
-const DEFAULT_DESC_PAD =
-  ' BioNixus healthcare market research for pharmaceutical, medtech, and payer teams in GCC, MENA, and Europe.'
+/** Dev-audit floor (Ahrefs "too short") and the SERP ceiling from AGENTS.md (150–160). */
+const DESC_MIN = 120
+const DESC_MAX = 160
+/** Shortest acceptable result when copy has to be cut at a sentence or at a clause. */
+const DESC_SENTENCE_FLOOR = 110
+const DESC_CLAUSE_FLOOR = 100
 
-/** Normalize copy to the 120–130 character SERP band (trim, pad, or ellipsize). */
-export function formatMetaDescriptionInRange(
-  seed: string,
-  pad: string = DEFAULT_DESC_PAD,
-): string {
+/** Longest first. The pad that still fits under DESC_MAX is appended whole, so it is never cut mid-phrase. */
+const DESC_PADS = [
+  ' BioNixus healthcare market research for pharmaceutical, medtech, and payer teams in GCC, MENA, and Europe.',
+  ' BioNixus healthcare market research across GCC, MENA and Europe.',
+  ' Healthcare market research by BioNixus.',
+]
+const DEFAULT_DESC_PAD = DESC_PADS[0]
+
+const DESC_DANGLING_TAIL =
+  /^(?:a|an|and|as|at|by|for|from|in|into|of|on|or|the|to|with|vs|versus|via|per|plus|than|that|which|who|whose|our|your|their|its|is|are|was|were|be|but|so|if|when|where|while|how|what|why|will|can|including|includes|include|such|across|between|through|over|under|about|after|before|no|not|de|du|des|la|le|les|el|los|las|der|die|das|und|et|y|e|o|für|pour|avec|mit|con|par|و|في|من|على|إلى|&)$/i
+const DESC_ABBREVIATION = /^(?:vs|e\.g|i\.e|dr|mr|mrs|ms|st|no|inc|ltd|co|corp|approx|est|fig|[a-z]|(?:[a-z]\.)+[a-z])$/i
+const DESC_SENTENCE_END = '.!?。؟'
+const DESC_TAIL_PUNCTUATION = /[\s|,;:\-–—&/([“"'‘]+$/
+const DESC_CLAUSE_BREAK = /,\s|;\s|:\s|\s[—–-]\s/g
+/** A bare quantity ("in 48", "from $20") reads as a cut. Four-digit years stay. */
+const DESC_BARE_NUMBER = /^[$€£]?\d[\d,.]*[%kKmMbB+]?$/
+const DESC_YEAR = /^(?:19|20)\d{2}$/
+
+function descriptionSentenceEnd(text: string, max: number): number {
+  const limit = Math.min(text.length, max)
+  for (let end = limit; end >= DESC_SENTENCE_FLOOR; end -= 1) {
+    const ch = text[end - 1]
+    if (!DESC_SENTENCE_END.includes(ch)) continue
+    if (end < text.length && text[end] !== ' ') continue
+    if (ch === '.') {
+      const before = text.slice(0, end - 1)
+      const token = before.slice(before.lastIndexOf(' ') + 1).replace(/^[("“'‘[]+/, '')
+      if (DESC_ABBREVIATION.test(token)) continue
+    }
+    return end
+  }
+  return -1
+}
+
+function descriptionTailIsDangling(word: string): boolean {
+  const token = String(word || '').replace(/[.,;:!?)\]”"'’]+$/g, '')
+  if (!token) return true
+  if (DESC_DANGLING_TAIL.test(token)) return true
+  return DESC_BARE_NUMBER.test(token) && !DESC_YEAR.test(token)
+}
+
+/** Remove whatever would read as a broken ending: loose punctuation, connectors, an open bracket, a dash stub. */
+function descriptionTidyTail(text: string, keepOpenParenthesis = false): string {
+  let out = text
+  for (let pass = 0; pass < 40; pass += 1) {
+    const before = out
+    out = out.replace(DESC_TAIL_PUNCTUATION, '')
+    if (!keepOpenParenthesis) out = stripUnclosedParenthetical(out).replace(DESC_TAIL_PUNCTUATION, '')
+    // "…Al Hammadi and Care — networks" → drop a one- or two-word stub left after a dash, colon or semicolon.
+    const stub = out.match(/^(.*\S)(?:\s+[—–-]\s+|[;:]\s+)(\S+(?:\s+\S+)?)$/)
+    if (stub && stub[1].length >= DESC_CLAUSE_FLOOR) out = stub[1]
+    const lastSpace = out.lastIndexOf(' ')
+    if (lastSpace > 0 && descriptionTailIsDangling(out.slice(lastSpace + 1))) out = out.slice(0, lastSpace)
+    if (out === before) break
+  }
+  return out
+}
+
+function descriptionWholeWords(text: string, budget: number): string {
+  const out = text.slice(0, budget)
+  if (text.length <= budget || text[budget] === ' ') return out
+  const lastSpace = out.lastIndexOf(' ')
+  return lastSpace > 0 ? out.slice(0, lastSpace) : out
+}
+
+function descriptionWithStop(text: string): string {
+  return /[.!?。؟]$/.test(text) ? text : `${text}.`
+}
+
+/**
+ * Fit a meta description under `max` without ever shipping "..." or a half phrase.
+ * Copy that already fits is returned unchanged. Longer copy ends, in order of preference,
+ * at its last complete sentence, at its last complete clause, or at a whole word with
+ * dangling connectors removed.
+ */
+export function fitMetaDescription(text: string | undefined, max: number = DESC_MAX): string {
+  const clean = stripTags(text || '')
+    .replace(/\s*(?:\.{3,}|…)\s*$/, '')
+    .trim()
+  if (!clean) return ''
+  if (clean.length <= max) return clean
+
+  const sentenceEnd = descriptionSentenceEnd(clean, max)
+  if (sentenceEnd > 0) return clean.slice(0, sentenceEnd).trim()
+
+  const budget = max - 1
+  const breaks = Array.from(clean.slice(0, budget + 1).matchAll(DESC_CLAUSE_BREAK), (m) => m.index ?? 0).reverse()
+  for (const index of breaks) {
+    if (index < DESC_CLAUSE_FLOOR) break
+    const clause = descriptionTidyTail(clean.slice(0, index))
+    if (clause.length >= DESC_CLAUSE_FLOOR) return descriptionWithStop(clause)
+  }
+
+  const words = descriptionTidyTail(descriptionWholeWords(clean, budget))
+  if (words.length >= DESC_CLAUSE_FLOOR) return descriptionWithStop(words)
+
+  // The copy opens a long bracket early: keep the words and close the bracket instead of losing half the snippet.
+  const open = descriptionTidyTail(descriptionWholeWords(clean, budget - 1), true)
+  const opened = (open.match(/\(/g) || []).length
+  const closed = (open.match(/\)/g) || []).length
+  return descriptionWithStop(opened > closed ? `${open})` : open)
+}
+
+/** Normalize copy for the SERP: pad thin copy to 120+, fit long copy to 160 at a sentence, clause or word boundary. */
+export function formatMetaDescriptionInRange(seed: string, pad: string = DEFAULT_DESC_PAD): string {
   let out = stripTags(seed).replace(/\s+/g, ' ').trim()
   if (!out) {
     out = 'BioNixus healthcare market research insights and services.'
   }
 
-  const suffix = stripTags(pad)
-  if (out.length < DESC_MIN && suffix) {
-    out = stripTags(`${out}${suffix}`)
-  }
   if (out.length < DESC_MIN) {
-    out = stripTags(
-      `${out} Trusted pharmaceutical and healthcare market research across GCC, MENA, and Europe.`,
-    )
+    const base = /[.!?。؟:]$/.test(out) ? out : `${out}.`
+    const custom = stripTags(pad)
+    if (custom && custom !== stripTags(DEFAULT_DESC_PAD)) {
+      out = `${base} ${custom}`
+    } else {
+      const fitting = DESC_PADS.find((candidate) => base.length + candidate.length <= DESC_MAX)
+      out = `${base}${fitting ?? DESC_PADS[DESC_PADS.length - 1]}`
+    }
   }
-  if (out.length > DESC_MAX) {
-    out = withEllipsis(out, DESC_MAX)
-  }
-  return out
+  return fitMetaDescription(out, DESC_MAX)
 }
 
 export function buildSeoDescription(params: {

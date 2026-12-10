@@ -111,10 +111,10 @@ describe('GSC 17 Sep–14 Oct 2026 buyer CTR rewrites', () => {
       'Cairo Hospitals Ranked 2026 | Kasr Al-Ainy & Cleopatra',
     );
     expect(getCtrSeo('/iqvia-alternative')?.title).toBe(
-      'IQVIA Alternative Middle East: Primary Research 2026 | BioNixus',
+      'IQVIA Alternatives & Competitors: Primary Research 2026',
     );
     expect(getCtrSeo('/nielsen-alternative')?.title).toBe(
-      'NielsenIQ vs Competitors: Audit or Fieldwork (2026)',
+      'Nielsen Alternatives & Competitors: Audit or Fieldwork',
     );
     expect(getCtrSeo('/healthcare-market-research/saudi-arabia')?.title).toBe(
       'Healthcare Market Research Company in Saudi Arabia',
@@ -176,8 +176,8 @@ describe('GSC 17 Sep–14 Oct 2026 buyer CTR rewrites', () => {
     expect(iqviaFaq.mainEntity).toHaveLength(13);
     expect(iqviaSummaries).toHaveLength(13);
     expect(iqviaFaq.mainEntity.map((item) => item.name)).toEqual(iqviaSummaries);
-    expect(iqviaHtml).toContain('<title>IQVIA Alternative Middle East: Primary Research 2026 | BioNixus</title>');
-    expect(nielsenHtml).toContain('<title>NielsenIQ vs Competitors: Audit or Fieldwork (2026)</title>');
+    expect(iqviaHtml).toContain('<title>IQVIA Alternatives & Competitors: Primary Research 2026</title>');
+    expect(nielsenHtml).toContain('<title>Nielsen Alternatives & Competitors: Audit or Fieldwork</title>');
     expect(nielsenHtml).toContain('"@type":"FAQPage"');
     expect(nielsenHtml.match(/<details/g)?.length).toBe(8);
   });

@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesMexico: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'mexico',
-  title: 'Mexico Medtech: COFEPRIS, IMSS and Private Groups (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in Mexico (2026)',
   metaDescription:
     'Mexico medical device companies: COFEPRIS, IMSS, ISSSTE, PiSA, Siemens, GE, Médica Sur, ABC Hospital and local device distributors.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesMexico: DirectoryPageInput = {
     'Interior service-van scores against Mexico City subsidiary claims on imaging and infusion lots.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

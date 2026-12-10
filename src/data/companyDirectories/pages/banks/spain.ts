@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const banksSpain: DirectoryPageInput = {
   entity: 'banks',
   countrySlug: 'spain',
-  title: 'Spanish Banks: Santander, Cajas Legacy and Banco de España (2026)',
+  // 65 characters shipped as "…and Banco de España…" (GSC 11 Nov–8 Dec 2026: "spanish banks" pos 9.7, 149 impr, 0 clicks).
+  title: 'Spanish Banks: Santander, Cajas and Banco de España (2026)',
   metaDescription:
     'Spanish banks directory: Santander, BBVA, CaixaBank, Sabadell, Bankinter, Unicaja, Openbank, Banco de España, FROB and FGD — cajas and resolution.',
   introLead:
@@ -232,5 +233,5 @@ export const banksSpain: DirectoryPageInput = {
     'Deposit-trust conversations that ask households to name FGD before any digital-brand stimulus is shown.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

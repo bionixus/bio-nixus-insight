@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesChina: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'china',
-  title: 'China Medtech: Mindray, NMPA and Volume Buying (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in China (2026)',
   metaDescription:
     'China medical device companies: Mindray, United Imaging, MicroPort, Weigao, Yuwell, Neusoft, Shinva, GE, Siemens, Philips, Sinopharm and NMPA.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesChina: DirectoryPageInput = {
     'Sinopharm warehouse versus provincial-dealer service-van mapping for the SKUs that actually reach the dock.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

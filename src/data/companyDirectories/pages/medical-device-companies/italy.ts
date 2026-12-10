@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesItaly: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'italy',
-  title: 'Italian Medtech: Ministry, LivaNova and Regional Buying (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in Italy (2026)',
   metaDescription:
     'Italy medical device companies: Ministry of Health, LivaNova, Diasorin, Menarini, Esaote, Artsana, regional buying and hospital distributors.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesItaly: DirectoryPageInput = {
     'Distributore coverage scores south of Rome so a Milano subsidiary is not counted as Mezzogiorno last-mile.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

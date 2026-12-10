@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesIndia: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'india',
-  title: 'India Medtech: CDSCO, Meril and Hospital Tenders (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in India (2026)',
   metaDescription:
     'India medical device companies: Poly Medicure, HMD, Trivitron, Skanray, Meril, Transasia, BPL, Apollo buying, AIIMS tenders and CDSCO rules.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesIndia: DirectoryPageInput = {
     'Teaching-hospital versus district installed-base walks for imaging and monitoring, so a Bengaluru multinational seat is not counted as national cover.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

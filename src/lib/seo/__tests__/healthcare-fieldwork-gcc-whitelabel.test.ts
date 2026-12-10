@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { beforeAll, describe, expect, it } from 'vitest';
 import { HelmetProvider } from 'react-helmet-async';
 import { render } from '@/entry-server';
+import { fitMetaDescription, formatMetaDescriptionInRange } from '@/lib/seo-meta';
 
 const root = process.cwd();
 const TITLE = 'Healthcare Fieldwork GCC | Specialist HCP Research | BioNixus';
@@ -10,14 +11,8 @@ const DESCRIPTION =
   'White-label healthcare fieldwork across all six GCC markets for agencies, under NDA. Role-verified HCP recruitment from about 3,200 Middle East physicians.';
 const FAQ_Q = 'Does BioNixus run white-label healthcare fieldwork for agencies in the GCC?';
 
-/** Mirrors api/indexnow-key.ts normalizeDescriptionLength (production SSR, max 155). */
-function productionDescriptionClamp(description: string, max = 155): string {
-  const clean = String(description || '').replace(/\s+/g, ' ').trim();
-  if (clean.length <= max) return clean;
-  const cut = clean.slice(0, max - 1);
-  const lastSpace = cut.lastIndexOf(' ');
-  return `${(lastSpace > 90 ? cut.slice(0, lastSpace) : cut).trim().replace(/[|,;:\-–—\s]+$/, '')}.`;
-}
+/** Production SSR (api/indexnow-key.ts normalizeDescriptionLength) fits descriptions with this function. */
+const productionDescriptionClamp = (description: string): string => fitMetaDescription(description);
 
 describe('/healthcare-fieldwork-gcc white-label fieldwork', () => {
   let html = '';
@@ -92,7 +87,9 @@ describe('/healthcare-fieldwork-gcc white-label fieldwork', () => {
     const generator = readFileSync(join(root, 'scripts/generate-sitemap.mjs'), 'utf8');
     expect(generator).toContain("path: '/healthcare-fieldwork-gcc', priority: '0.8', changefreq: 'monthly', lastmod: '2026-11-05'");
     const server = readFileSync(join(root, 'server.js'), 'utf8');
-    expect(server).toContain("pathname === '/healthcare-fieldwork-gcc' && clean.length > 0 && clean.length <= 155");
+    // The dev server no longer needs a per-URL exception: the shared fitter ships finished copy unchanged.
+    expect(server).toContain('return formatMetaDescriptionInRange(description);');
+    expect(formatMetaDescriptionInRange(DESCRIPTION)).toBe(DESCRIPTION);
     expect(readFileSync(join(root, 'public/home-staging.html'), 'utf8')).not.toContain(FAQ_Q);
   });
 });

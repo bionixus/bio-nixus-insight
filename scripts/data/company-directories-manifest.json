@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T11:11:04.151Z",
+  "generatedAt": "2026-12-10T18:04:01.397Z",
   "directories": [
     {
       "path": "/automotive-distributors-bahrain",
@@ -379,7 +379,7 @@
       "path": "/banks-spain",
       "entity": "banks",
       "country": "spain",
-      "title": "Spanish Banks: Santander, Cajas Legacy and Banco de España (2026)",
+      "title": "Spanish Banks: Santander, Cajas and Banco de España (2026)",
       "metaDescription": "Spanish banks directory: Santander, BBVA, CaixaBank, Sabadell, Bankinter, Unicaja, Openbank, Banco de España, FROB and FGD — cajas and resolution.",
       "h1": "Banks in Spain",
       "companies": 18,
@@ -388,7 +388,7 @@
         "url": "https://www.bde.es",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -804,7 +804,7 @@
       "path": "/cro-companies-saudi-arabia",
       "entity": "cro-companies",
       "country": "saudi-arabia",
-      "title": "Top 20 Clinical Research Organizations in Saudi Arabia (2026)",
+      "title": "20 Clinical Research Organizations in Saudi Arabia (2026)",
       "metaDescription": "CROs in Saudi Arabia: IQVIA, ICON, Parexel, PPD, Syneos, ArabMed CRO, ClinArt MENA, KFSHRC, KAIMRC and the SFDA — service scope, sites and approval routes.",
       "h1": "Clinical Research Organizations in Saudi Arabia",
       "companies": 20,
@@ -813,7 +813,7 @@
         "url": "https://www.sfda.gov.sa",
         "asOf": "2026-09-03"
       },
-      "lastmod": "2026-09-03",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1739,7 +1739,7 @@
       "path": "/medical-device-companies-australia",
       "entity": "medical-device-companies",
       "country": "australia",
-      "title": "Australia Medtech: TGA, Cochlear and State Buying (2026)",
+      "title": "Top 16 Medical Device Companies in Australia (2026)",
       "metaDescription": "Australia medical device companies: TGA, Cochlear, ResMed, Nanosonics, Sonic Healthcare, state health buying and hospital device distributors.",
       "h1": "Medical Device Companies in Australia",
       "companies": 16,
@@ -1748,7 +1748,7 @@
         "url": "https://www.tga.gov.au",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1773,7 +1773,7 @@
       "path": "/medical-device-companies-brazil",
       "entity": "medical-device-companies",
       "country": "brazil",
-      "title": "Brazil Medtech: Anvisa, SUS Buying and Local Makers (2026)",
+      "title": "Top 16 Medical Device Companies in Brazil (2026)",
       "metaDescription": "Brazil medical device companies: Anvisa, SUS buying, Baumer, Fanem, Siemens, GE, B. Braun, Unimed, Hapvida and hospital distributors.",
       "h1": "Medical Device Companies in Brazil",
       "companies": 16,
@@ -1782,7 +1782,7 @@
         "url": "https://www.gov.br/anvisa",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1790,7 +1790,7 @@
       "path": "/medical-device-companies-canada",
       "entity": "medical-device-companies",
       "country": "canada",
-      "title": "Canada Medtech: Health Canada, GPOs and Provinces (2026)",
+      "title": "Top 16 Medical Device Companies in Canada (2026)",
       "metaDescription": "Canada medical device companies: Health Canada, Medtronic, Abbott, provincial authorities, Ontario Health, hospital GPOs and local device firms.",
       "h1": "Medical Device Companies in Canada",
       "companies": 16,
@@ -1799,7 +1799,7 @@
         "url": "https://www.canada.ca/en/health-canada.html",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1807,7 +1807,7 @@
       "path": "/medical-device-companies-china",
       "entity": "medical-device-companies",
       "country": "china",
-      "title": "China Medtech: Mindray, NMPA and Volume Buying (2026)",
+      "title": "Top 16 Medical Device Companies in China (2026)",
       "metaDescription": "China medical device companies: Mindray, United Imaging, MicroPort, Weigao, Yuwell, Neusoft, Shinva, GE, Siemens, Philips, Sinopharm and NMPA.",
       "h1": "Medical Device Companies in China",
       "companies": 16,
@@ -1816,7 +1816,7 @@
         "url": "https://www.nmpa.gov.cn",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1841,7 +1841,7 @@
       "path": "/medical-device-companies-france",
       "entity": "medical-device-companies",
       "country": "france",
-      "title": "French Medtech: ANSM, AP-HP Buying and IVD Houses (2026)",
+      "title": "Top 16 Medical Device Companies in France (2026)",
       "metaDescription": "France medical device companies: ANSM, AP-HP buying, bioMérieux, Guerbet, Stago, Air Liquide Medical, Essilor, Siemens, GE and Philips.",
       "h1": "Medical Device Companies in France",
       "companies": 16,
@@ -1850,7 +1850,7 @@
         "url": "https://ansm.sante.fr",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1858,7 +1858,7 @@
       "path": "/medical-device-companies-germany",
       "entity": "medical-device-companies",
       "country": "germany",
-      "title": "German Medtech Makers, BfArM and Hospital Buying (2026)",
+      "title": "Top 17 Medical Device Companies in Germany (2026)",
       "metaDescription": "German medical device companies: Siemens Healthineers, B. Braun, Fresenius, Zeiss, Dräger, Karl Storz, Ottobock, Biotronik, Hartmann, Roche, BfArM, GKV buying.",
       "h1": "Medical Device Companies in Germany",
       "companies": 17,
@@ -1867,7 +1867,7 @@
         "url": "https://www.bfarm.de",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1875,7 +1875,7 @@
       "path": "/medical-device-companies-india",
       "entity": "medical-device-companies",
       "country": "india",
-      "title": "India Medtech: CDSCO, Meril and Hospital Tenders (2026)",
+      "title": "Top 16 Medical Device Companies in India (2026)",
       "metaDescription": "India medical device companies: Poly Medicure, HMD, Trivitron, Skanray, Meril, Transasia, BPL, Apollo buying, AIIMS tenders and CDSCO rules.",
       "h1": "Medical Device Companies in India",
       "companies": 16,
@@ -1884,7 +1884,7 @@
         "url": "https://cdsco.gov.in",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1926,7 +1926,7 @@
       "path": "/medical-device-companies-italy",
       "entity": "medical-device-companies",
       "country": "italy",
-      "title": "Italian Medtech: Ministry, LivaNova and Regional Buying (2026)",
+      "title": "Top 16 Medical Device Companies in Italy (2026)",
       "metaDescription": "Italy medical device companies: Ministry of Health, LivaNova, Diasorin, Menarini, Esaote, Artsana, regional buying and hospital distributors.",
       "h1": "Medical Device Companies in Italy",
       "companies": 16,
@@ -1935,7 +1935,7 @@
         "url": "https://www.salute.gov.it",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1977,7 +1977,7 @@
       "path": "/medical-device-companies-malaysia",
       "entity": "medical-device-companies",
       "country": "malaysia",
-      "title": "Malaysia Medtech: MDA, Gloves and Hospital Buying (2026)",
+      "title": "Top 16 Medical Device Companies in Malaysia (2026)",
       "metaDescription": "Malaysia medical device companies: MDA, Top Glove, Kossan, Supermax, IHH Pantai, Pharmaniaga, Siemens MY and local hospital distributors.",
       "h1": "Medical Device Companies in Malaysia",
       "companies": 16,
@@ -1986,7 +1986,7 @@
         "url": "https://www.mda.gov.my",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -1994,7 +1994,7 @@
       "path": "/medical-device-companies-mexico",
       "entity": "medical-device-companies",
       "country": "mexico",
-      "title": "Mexico Medtech: COFEPRIS, IMSS and Private Groups (2026)",
+      "title": "Top 16 Medical Device Companies in Mexico (2026)",
       "metaDescription": "Mexico medical device companies: COFEPRIS, IMSS, ISSSTE, PiSA, Siemens, GE, Médica Sur, ABC Hospital and local device distributors.",
       "h1": "Medical Device Companies in Mexico",
       "companies": 16,
@@ -2003,7 +2003,7 @@
         "url": "https://www.gob.mx/cofepris",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -2079,7 +2079,7 @@
       "path": "/medical-device-companies-south-korea",
       "entity": "medical-device-companies",
       "country": "south-korea",
-      "title": "Korea Medtech: Samsung Medison, MFDS and NHIS (2026)",
+      "title": "Top 16 Medical Device Companies in South Korea (2026)",
       "metaDescription": "South Korea medtech: Samsung Medison, Alpinion, Osstem, Vatech, Lunit, Seegene, Siemens KR, MFDS registration and NHIS hospital buying.",
       "h1": "Medical Device Companies in South Korea",
       "companies": 16,
@@ -2088,7 +2088,7 @@
         "url": "https://www.mfds.go.kr",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -2096,7 +2096,7 @@
       "path": "/medical-device-companies-spain",
       "entity": "medical-device-companies",
       "country": "spain",
-      "title": "Spanish Medtech: AEMPS, Grifols and Regional Services (2026)",
+      "title": "Top 16 Medical Device Companies in Spain (2026)",
       "metaDescription": "Spain medical device companies: AEMPS, Grifols, Werfen, Palex, Fenin, SERMAS, Andalusia health services and multinational device offices.",
       "h1": "Medical Device Companies in Spain",
       "companies": 16,
@@ -2105,7 +2105,7 @@
         "url": "https://www.aemps.gob.es",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },
@@ -2147,7 +2147,7 @@
       "path": "/medical-device-companies-uk",
       "entity": "medical-device-companies",
       "country": "uk",
-      "title": "UK Medtech: Smith & Nephew, MHRA and NHS Supply (2026)",
+      "title": "Top 16 Medical Device Companies in the UK (2026)",
       "metaDescription": "UK medical device companies: Smith & Nephew, Convatec, Medtronic, J&J MedTech, Olympus, GE HealthCare, Renishaw, MHRA, NICE and NHS Supply Chain.",
       "h1": "Medical Device Companies in the UK",
       "companies": 16,
@@ -2156,7 +2156,7 @@
         "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
         "asOf": "2026-09-05"
       },
-      "lastmod": "2026-09-05",
+      "lastmod": "2026-12-10",
       "priority": "0.86",
       "changefreq": "monthly"
     },

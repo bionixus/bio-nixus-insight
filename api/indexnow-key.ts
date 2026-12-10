@@ -17,7 +17,7 @@ import { resolveUntranslatedLocaleRedirect } from '../lib/untranslated-locale-re
 import { stripDefaultOrganizationJsonLd } from '../lib/strip-industries-insights-org.mjs';
 import { dedupeBlogOpenGraphTags } from '../lib/dedupe-blog-og-tags.mjs';
 import { ensureRobotsMeta } from '../lib/robots-meta.mjs';
-import { fitBrandedSeoTitle, titleHasBrandSuffix, truncateSeoTitleAtWordBoundary } from '../src/server/seo-meta.js';
+import { fitBrandedSeoTitle, fitMetaDescription, titleHasBrandSuffix, truncateSeoTitleAtWordBoundary } from '../src/server/seo-meta.js';
 import { decodeHtmlEntities, escapeHtmlAttribute, normalizeDescriptionMetaTags } from '../lib/html-meta-escape.mjs';
 import { applyGtmContainerId } from '../lib/gtmConsentHtml.mjs';
 
@@ -379,15 +379,16 @@ function buildFallbackDescription(pathname: string): string {
   return `${titleCaseFromSlug(segment)} page from BioNixus with healthcare and pharmaceutical market research insights and services context.`;
 }
 
-function normalizeDescriptionLength(description: string, max = 155, pathname?: string): string {
+/** SERP ceiling for meta descriptions. Keep in sync with DESC_MAX in src/server/seo-meta.js. */
+const META_DESCRIPTION_MAX = 160;
+
+function normalizeDescriptionLength(description: string, max = META_DESCRIPTION_MAX, pathname?: string): string {
   const clean = String(description || '').replace(/\s+/g, ' ').trim();
   // CTR-engineered descriptions must ship exact (often outside the clamp band).
   if (pathname && isCtrSeoPath(pathname)) return clean;
   if (!clean) return 'BioNixus healthcare and pharmaceutical market research insights.';
-  if (clean.length <= max) return clean;
-  const cut = clean.slice(0, max - 1);
-  const lastSpace = cut.lastIndexOf(' ');
-  return `${(lastSpace > 90 ? cut.slice(0, lastSpace) : cut).trim().replace(/[|,;:\-–—\s]+$/, '')}.`;
+  // Ends at a complete sentence or clause. Never an ellipsis, a dash stub or a dangling connector.
+  return fitMetaDescription(clean, max) || clean;
 }
 
 function shouldForceLocaleFallback(pathname: string, chosen: string | undefined): boolean {
@@ -470,7 +471,7 @@ function shouldForceArabicMetaDescription(pathname: string, chosen: string | und
 
 function ensureMetaDescriptionTag(html: string, pathname: string): string {
   const ctr = getCtrSeo(pathname);
-  const fallbackDescription = normalizeDescriptionLength(buildFallbackDescription(pathname), 155, pathname);
+  const fallbackDescription = normalizeDescriptionLength(buildFallbackDescription(pathname), META_DESCRIPTION_MAX, pathname);
   const matches = Array.from(html.matchAll(/<meta[^>]+name=(["'])description\1[^>]*>/ig));
   const chosen = matches
     .map((m) => {
@@ -486,7 +487,7 @@ function ensureMetaDescriptionTag(html: string, pathname: string): string {
     : forceArDescription
       ? fallbackDescription
       : (chosen || fallbackDescription);
-  const normalizedContent = normalizeDescriptionLength(decodeHtmlEntities(base), 155, pathname);
+  const normalizedContent = normalizeDescriptionLength(decodeHtmlEntities(base), META_DESCRIPTION_MAX, pathname);
   const safeContent = escapeHtmlAttribute(normalizedContent);
 
   const withoutDescriptions = html.replace(/<meta[^>]+name=(["'])description\1[^>]*>\s*/ig, '');

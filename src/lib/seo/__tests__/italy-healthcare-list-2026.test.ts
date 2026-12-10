@@ -2,7 +2,7 @@ import { readFileSync } from 'node:fs';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { HelmetProvider } from 'react-helmet-async';
 import { render } from '@/entry-server';
-import { fitBrandedSeoTitle } from '@/lib/seo-meta';
+import { fitBrandedSeoTitle, fitMetaDescription } from '@/lib/seo-meta';
 
 const PAGE = '/insights/top-healthcare-market-research-companies-italy-2026';
 const TITLE = 'Healthcare Market Research Companies Italy 2026 | BioNixus';
@@ -11,14 +11,8 @@ const DESCRIPTION =
 const H1 = 'Top Healthcare Market Research Company in Italy: 2026 Guide';
 const SOURCE_TITLE = 'Top Healthcare Market Research Companies in Italy 2026 | BioNixus';
 
-/** Mirrors api/indexnow-key.ts normalizeDescriptionLength (production SSR, max 155). */
-function productionDescriptionClamp(description: string, max = 155): string {
-  const clean = String(description || '').replace(/\s+/g, ' ').trim();
-  if (clean.length <= max) return clean;
-  const cut = clean.slice(0, max - 1);
-  const lastSpace = cut.lastIndexOf(' ');
-  return `${(lastSpace > 90 ? cut.slice(0, lastSpace) : cut).trim().replace(/[|,;:\-–—\s]+$/, '')}.`;
-}
+/** Production SSR (api/indexnow-key.ts normalizeDescriptionLength) fits descriptions with this function. */
+const productionDescriptionClamp = (description: string): string => fitMetaDescription(description);
 
 describe('Italy body fixes on the frozen MR list and the service page', () => {
   it('removes the best/independent claims and the invented Italy HQ on the MR list', async () => {

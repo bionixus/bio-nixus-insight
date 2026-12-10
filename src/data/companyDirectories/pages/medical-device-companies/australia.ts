@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesAustralia: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'australia',
-  title: 'Australia Medtech: TGA, Cochlear and State Buying (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in Australia (2026)',
   metaDescription:
     'Australia medical device companies: TGA, Cochlear, ResMed, Nanosonics, Sonic Healthcare, state health buying and hospital device distributors.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesAustralia: DirectoryPageInput = {
     'Sonic Healthcare pathology-buyer interviews on IVD files so the operator is not confused with a manufacturer.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };
