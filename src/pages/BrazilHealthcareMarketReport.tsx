@@ -48,6 +48,10 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus support Brazil-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Brazilian and Latin American pharmaceutical and medical device companies in entering GCC and MENA markets. From our London office, we provide SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender and hospital formulary data; physician panel surveys across all major therapeutic areas; and comparative Brazil vs. GCC market intelligence. Brazil and the GCC share several commercial parallels — large generic medicine markets, centralized public procurement, and premium private hospital sectors — that make BioNixus\'s cross-regional intelligence particularly relevant for Brazilian pharma companies planning MENA expansion.',
   },
+  {
+    question: 'How do CONITEC HTA decisions compare to GCC payer pathways?',
+    answer: 'CONITEC evaluates cost-effectiveness and budget impact for SUS incorporation using Brazilian comparators and public-sector perspectives. GCC pathways differ by country — Saudi SFDA Economic Evaluation System, UAE emirate formularies, Kuwait MoH tenders — but the commercial question is similar: prove value to a centralized payer before private insurance amplifies uptake. BioNixus runs parallel primary modules so LATAM affiliates can stress-test messaging and evidence packages before exporting the same dossier to Riyadh or Dubai without assuming identical committee behaviour.',
+  },
 ], 'brazil');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/brazil-healthcare-market-report');
@@ -63,7 +67,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-08-22',
+    dateModified: '2026-12-10',
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {
@@ -78,7 +82,7 @@ const jsonLd = [
     countryName: "Brazil",
     marketSlug: "brazil",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-08-22",
+    modifiedDate: "2026-12-10",
   })
 ];
 
@@ -117,7 +121,20 @@ const BrazilHealthcareMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Brazil is Latin America's largest healthcare market and a dual-channel commercial environment — SUS universal public healthcare serving 170+ million patients alongside a 50-million-strong ANS-regulated private insurance sector. For methods and multi-country coverage, start from BioNixus's <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">healthcare market research hub</Link>. The CONITEC HTA pathway for SUS incorporation and CMED price regulation are the dominant access mechanisms; premium private hospitals operate at international price points with minimal regulation.</p>
-          <p className="text-muted-foreground leading-relaxed">For GCC/MENA intelligence, see our <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">GCC Pharmaceutical Market Report 2026</Link>.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            For GCC/MENA intelligence, see our{' '}
+            <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">
+              GCC Pharmaceutical Market Report 2026
+            </Link>
+            .
+          </p>
+          <p className="text-muted-foreground leading-relaxed">
+            Brazilian affiliates expanding to the Gulf often underestimate how much SUS versus ANS channel logic differs from NUPCO tenders and emirate formularies — yet both regions combine heavy generic volume with high-income private tiers (Albert Einstein and Sírio-Libanês in Brazil; DHA/DOH networks in the UAE). BioNixus links{' '}
+            <Link to="/healthcare-market-research/brazil" className="text-primary hover:underline font-medium">
+              Brazil healthcare market research
+            </Link>{' '}
+            with Saudi and UAE hubs so commercial, access, and medical affairs teams receive decision-linked evidence rather than disconnected country PDFs.
+          </p>
         </div>
       </section>
               <MarketIntelligenceSections marketSlug="brazil" countryName="Brazil" variant="healthcare" />

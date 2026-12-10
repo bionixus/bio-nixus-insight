@@ -119,12 +119,34 @@ export default function ArPharmaCompaniesDirectoryPage({ countrySlug }: Props) {
 
         <DirectoryJumpNav
           items={[
+            ...(config.bodySections?.length
+              ? [{ href: '#market-context', label: 'سياق السوق' }]
+              : []),
             { href: '#companies', label: 'الشركات' },
             { href: '#related', label: 'روابط' },
             { href: '#faq', label: 'أسئلة' },
             { href: '#methodology', label: 'المنهجية' },
           ]}
         />
+
+        {config.bodySections?.length ? (
+          <section className="section-padding py-12" id="market-context">
+            <div className="container-wide max-w-5xl mx-auto space-y-10">
+              {config.bodySections.map((section) => (
+                <div key={section.id} id={section.id}>
+                  <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-4">
+                    {section.title}
+                  </h2>
+                  {section.paragraphs.map((paragraph) => (
+                    <p key={paragraph.slice(0, 48)} className="text-muted-foreground leading-relaxed mb-4">
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         <section className="section-padding py-16 bg-muted/30" id="companies">
           <div className="container-wide max-w-5xl mx-auto">
@@ -168,6 +190,15 @@ export default function ArPharmaCompaniesDirectoryPage({ countrySlug }: Props) {
                 </tbody>
               </table>
             </div>
+            {config.afterTableParagraphs?.length ? (
+              <div className="mt-8 max-w-3xl space-y-4">
+                {config.afterTableParagraphs.map((paragraph) => (
+                  <p key={paragraph.slice(0, 40)} className="text-muted-foreground leading-relaxed">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            ) : null}
             <div className="mt-8">
               <ConversionCTA
                 variant="talk-to-research"
@@ -204,6 +235,13 @@ export default function ArPharmaCompaniesDirectoryPage({ countrySlug }: Props) {
               <p className="text-sm text-muted-foreground leading-relaxed mb-4">
                 يجمع هذا الدليل وقائع معلنة من مواقع الشركات والهيئات ومن عمل بيونيكسس الميداني. ليس ترتيب حصة ولا بديلاً
                 عن تدقيق IQVIA أو اشتراك نيلسن. بيونيكسس تبيع بحثاً أولياً على مستوى الحساب والعبوة يُكمّل تلك الاشتراكات.
+              </p>
+              <p className="text-sm text-muted-foreground leading-relaxed mb-4">
+                الأسماء في الجدول أعلاه مختارة لأنها تظهر في موجزات ميدانية مصرية — مصنع محلي، مكتب متعدد الجنسيات، أو موزّع
+                يحدد وصول العبوة. عندما يطلب فريقكم مقارنة إيبيكو بإيفا أو فايزر بروش، نبني العينة حول المستشفيات والموزّعين
+                الذين يتحرك عندهما القرار، لا حول قائمة SEO. للسياق التنظيمي الكامل للهيئة المصرية للدواء والتأمين الصحي
+                الشامل، ابدأوا من الدليل الإنجليزي الموسّع ثم عودوا لهذا الملخص العربي للحسابات الأكثر تداولاً في القاهرة
+                والإسكندرية.
               </p>
               <p className="text-sm text-muted-foreground leading-relaxed">
                 للنسخة الإنجليزية:{' '}
