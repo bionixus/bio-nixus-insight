@@ -14,7 +14,7 @@ const freeze = JSON.parse(read('data/seo/title-freeze.json')) as {
 const HEOR_TITLE = 'HEOR Consulting Services: Health Economics & Outcomes Research';
 const HEOR_DESCRIPTION =
   'HEOR consulting for pharma and medtech: cost-effectiveness models, budget impact, RWE and payer value dossiers. BioNixus HEOR services. 48-hour proposal.';
-const NIELSEN_TITLE = 'NielsenIQ vs Competitors: Audit or Fieldwork (2026)';
+const NIELSEN_TITLE = 'Nielsen Alternatives & Competitors: Audit or Fieldwork';
 const NIELSEN_DESCRIPTION =
   'Nielsen alternatives compared for 2026: keep NielsenIQ for national retail audits, and brief BioNixus for named accounts, traditional trade and SKU-level cuts.';
 
@@ -40,7 +40,7 @@ describe('HEOR and Nielsen snippets (Nov 2026)', () => {
     expect(read('src/pages/HeorConsulting.tsx')).toContain('modifiedAt="2026-11-01"');
     const sitemap = read('public/sitemap.xml');
     expect(sitemap).toMatch(/\/heor-consulting<\/loc>\s*<lastmod>2026-11-01<\/lastmod>/);
-    expect(sitemap).toMatch(/\/nielsen-alternative<\/loc>\s*<lastmod>2026-11-01<\/lastmod>/);
+    expect(sitemap).toMatch(/\/nielsen-alternative<\/loc>\s*<lastmod>2026-12-10<\/lastmod>/);
   });
 
   it('SSRs the HEOR description', async () => {

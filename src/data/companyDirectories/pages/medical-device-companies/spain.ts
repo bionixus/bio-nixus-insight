@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesSpain: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'spain',
-  title: 'Spanish Medtech: AEMPS, Grifols and Regional Services (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in Spain (2026)',
   metaDescription:
     'Spain medical device companies: AEMPS, Grifols, Werfen, Palex, Fenin, SERMAS, Andalusia health services and multinational device offices.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesSpain: DirectoryPageInput = {
     'Quirónsalud, HM and Vithas committee interviews timed against public concurso calendars.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

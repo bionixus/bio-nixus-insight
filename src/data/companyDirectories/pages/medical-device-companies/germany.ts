@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesGermany: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'germany',
-  title: 'German Medtech Makers, BfArM and Hospital Buying (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 17 Medical Device Companies in Germany (2026)',
   metaDescription:
     'German medical device companies: Siemens Healthineers, B. Braun, Fresenius, Zeiss, Dräger, Karl Storz, Ottobock, Biotronik, Hartmann, Roche, BfArM, GKV buying.',
   introLead:
@@ -212,5 +213,5 @@ export const medicalDeviceCompaniesGermany: DirectoryPageInput = {
     'Land-by-Land Fachhändler coverage scores so a Meerbusch subsidiary is not treated as national last-mile.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

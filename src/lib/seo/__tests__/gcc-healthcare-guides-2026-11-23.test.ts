@@ -7,7 +7,7 @@ import {
   HEALTHCARE_LIST_MERGE_DATE,
   formatHealthcareListDate,
 } from '@/data/topCompanies/dedicatedHealthcareGuide';
-import { fitBrandedSeoTitle } from '@/lib/seo-meta';
+import { fitBrandedSeoTitle, fitMetaDescription } from '@/lib/seo-meta';
 import { isSsrNotFoundPage } from '../../../../seo-noise-query.mjs';
 
 const RESIDENCY_SLUG = 'health-data-residency-gcc-mena-research-2026';
@@ -105,19 +105,8 @@ function jsonLd(head: string): JsonLdNode[] {
   );
 }
 
-/**
- * Same 155-character cut as `normalizeDescriptionLength` in api/indexnow-key.ts.
- * A description that is 156–160 characters is rewritten at the last word and can
- * end mid-phrase ("Proposal in.").
- */
-function productionDescription(description: string): string {
-  const clean = description.replace(/\s+/g, ' ').trim();
-  const max = 155;
-  if (clean.length <= max) return clean;
-  const cut = clean.slice(0, max - 1);
-  const lastSpace = cut.lastIndexOf(' ');
-  return `${(lastSpace > 90 ? cut.slice(0, lastSpace) : cut).trim().replace(/[|,;:\-–—\s]+$/, '')}.`;
-}
+/** Production SSR (`normalizeDescriptionLength` in api/indexnow-key.ts) fits descriptions with this function. */
+const productionDescription = (description: string): string => fitMetaDescription(description);
 
 function metaBy(head: string, attr: 'name' | 'property', key: string): string[] {
   const re = new RegExp(`<meta\\b[^>]*\\b${attr}=["']${key}["'][^>]*>`, 'gi');

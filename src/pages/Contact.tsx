@@ -343,11 +343,12 @@ const Contact = () => {
             </p>
 
             {language === 'en' ? (
-              <div className="sr sr-up mb-4 w-full max-w-xl">
+              <div id="scoping-call" className="sr sr-up mb-4 w-full max-w-xl scroll-mt-28">
                 <ScopingCallButton
                   ctaId="contact-hero-scoping-call"
                   ctaLocation="contact_hero"
                   sourceContext="Contact page"
+                  openOnHash="scoping-call"
                   className="inline-flex w-full sm:w-auto items-center justify-center gap-2 px-7 py-3.5 bg-white text-primary font-semibold rounded-md hover:bg-white/90 transition-colors"
                 />
                 <ScopingCallAgenda tone="inverse" className="mt-4" />

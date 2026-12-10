@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesFrance: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'france',
-  title: 'French Medtech: ANSM, AP-HP Buying and IVD Houses (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in France (2026)',
   metaDescription:
     'France medical device companies: ANSM, AP-HP buying, bioMérieux, Guerbet, Stago, Air Liquide Medical, Essilor, Siemens, GE and Philips.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesFrance: DirectoryPageInput = {
     'Ramsay Santé and Elsan committee interviews timed against AP-HP lot calendars.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

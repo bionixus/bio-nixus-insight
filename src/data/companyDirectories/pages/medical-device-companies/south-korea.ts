@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesSouthKorea: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'south-korea',
-  title: 'Korea Medtech: Samsung Medison, MFDS and NHIS (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in South Korea (2026)',
   metaDescription:
     'South Korea medtech: Samsung Medison, Alpinion, Osstem, Vatech, Lunit, Seegene, Siemens KR, MFDS registration and NHIS hospital buying.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesSouthKorea: DirectoryPageInput = {
     '수입업체 coverage scores so a Seoul multinational seat is not counted as secondary-hospital last-mile.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

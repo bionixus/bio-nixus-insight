@@ -3,6 +3,9 @@ import type { DirectoryPageInput } from '../../types';
 export const croCompaniesSaudiArabia: DirectoryPageInput = {
   entity: 'cro-companies',
   countrySlug: 'saudi-arabia',
+  // The generated "Top 20 Clinical Research Organizations in Saudi Arabia (2026)" is 61 characters
+  // and shipped as "…in Saudi Arabia…" without the year.
+  title: '20 Clinical Research Organizations in Saudi Arabia (2026)',
   metaDescription:
     'CROs in Saudi Arabia: IQVIA, ICON, Parexel, PPD, Syneos, ArabMed CRO, ClinArt MENA, KFSHRC, KAIMRC and the SFDA — service scope, sites and approval routes.',
   introLead:
@@ -232,5 +235,5 @@ export const croCompaniesSaudiArabia: DirectoryPageInput = {
     'Sponsor interviews with regional medical directors on CRO selection criteria, budget benchmarks and satisfaction with local representation services in the Kingdom.',
   ],
   publishedDate: '2026-09-03',
-  modifiedDate: '2026-09-03',
+  modifiedDate: '2026-12-10',
 };

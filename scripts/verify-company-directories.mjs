@@ -4,8 +4,10 @@
  * Every registry spoke must ship with:
  *   - >= 12 companies (<= 30), each with name / hq / type / focus / notes
  *   - >= 1,200 words of SSR-visible main text (config text + table cells)
- *   - unique title (30–70 chars) and meta description (120–170 chars) across
- *     every directory URL (registry, hubs, pre-matrix industry pages)
+ *   - unique title (30–60 chars; SSR cuts a longer title to "…") and meta
+ *     description (120–170 chars; SSR fits anything over 160 to its last
+ *     complete sentence or clause) across every directory URL (registry,
+ *     hubs, pre-matrix industry pages)
  *   - regulatorSource {name, url(https), asOf(YYYY-MM-DD)} + >= 1 extra source
  *   - >= 3 stats, >= 3 growth drivers, >= 5 FAQs, >= 3 BioNixus field notes
  *   - valid ItemList / FAQPage JSON-LD (built with the shared builders)
@@ -143,9 +145,14 @@ for (const d of [...COMPANY_DIRECTORIES, ...ADAPTED_INDUSTRY_DIRECTORIES, ...COM
   else titles.set(t, d.path);
   if (metas.has(m)) fail(d.path, `meta description duplicates ${metas.get(m)}`);
   else metas.set(m, d.path);
-  if (d.title.length < 30 || d.title.length > 70) warn(d.path, `title length ${d.title.length} (want 30–70)`);
+  const titleLength = Array.from(d.title).length;
+  if (titleLength < 30) warn(d.path, `title length ${titleLength} (want 30–60)`);
+  // SSR truncates at 60 and appends "…", which also drops the "(2026)" year marker.
+  if (titleLength > 60) fail(d.path, `title length ${titleLength} ships cut off with "…" (max 60)`);
   if (d.metaDescription.length < 120 || d.metaDescription.length > 170) {
     fail(d.path, `meta description length ${d.metaDescription.length} (want 120–170)`);
+  } else if (d.metaDescription.length > 160) {
+    warn(d.path, `meta description length ${d.metaDescription.length}: SSR drops the tail past 160`);
   }
 }
 

@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesUk: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'uk',
-  title: 'UK Medtech: Smith & Nephew, MHRA and NHS Supply (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in the UK (2026)',
   metaDescription:
     'UK medical device companies: Smith & Nephew, Convatec, Medtronic, J&J MedTech, Olympus, GE HealthCare, Renishaw, MHRA, NICE and NHS Supply Chain.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesUk: DirectoryPageInput = {
     'Scotland National Procurement, NHS Wales and BSO walks so a Watford seat is not counted as four-nation coverage.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };

@@ -3,7 +3,8 @@ import type { DirectoryPageInput } from '../../types';
 export const medicalDeviceCompaniesCanada: DirectoryPageInput = {
   entity: 'medical-device-companies',
   countrySlug: 'canada',
-  title: 'Canada Medtech: Health Canada, GPOs and Provinces (2026)',
+  // GSC 11 Nov–8 Dec 2026: medtech titles ranked behind the directory pattern. Lead with the searched entity.
+  title: 'Top 16 Medical Device Companies in Canada (2026)',
   metaDescription:
     'Canada medical device companies: Health Canada, Medtronic, Abbott, provincial authorities, Ontario Health, hospital GPOs and local device firms.',
   introLead:
@@ -205,5 +206,5 @@ export const medicalDeviceCompaniesCanada: DirectoryPageInput = {
     'UHN and community-hospital specification walks so a teaching-hospital trial is not counted as GPO volume.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-09-05',
+  modifiedDate: '2026-12-10',
 };
