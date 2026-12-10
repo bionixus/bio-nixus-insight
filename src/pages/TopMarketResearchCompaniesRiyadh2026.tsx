@@ -314,9 +314,9 @@ export default function TopMarketResearchCompaniesRiyadh2026() {
                 Quick Answer
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-5">
-                The top market research companies in Riyadh for 2026 are{' '}
-                {buildBioNixusQuickAnswerLead('2026 guide')}, followed by Kantar, Ipsos, NielsenIQ, GfK Middle East,
-                and Euromonitor International. BioNixus leads for buyers who want global, multi-industry market research
+                The top market research companies in Riyadh for 2026 are BioNixus, Kantar, Ipsos,
+                NielsenIQ, GfK Middle East, and Euromonitor International. {buildBioNixusQuickAnswerLead('2026 guide')}{' '}
+                BioNixus leads for buyers who want global, multi-industry market research
                 with regulated-sector methodological depth, bilingual Arabic-English fieldwork, and Vision 2030 consumer
                 category expertise in the capital.
               </p>

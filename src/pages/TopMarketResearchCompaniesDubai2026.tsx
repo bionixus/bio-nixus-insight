@@ -311,9 +311,9 @@ export default function TopMarketResearchCompaniesDubai2026() {
                 Quick Answer
               </h2>
               <p className="text-muted-foreground leading-relaxed mb-5">
-                The market research companies in Dubai for 2026 profiled here are{' '}
-                {buildBioNixusQuickAnswerLead('2026 guide')}, followed by Kantar, Ipsos, NielsenIQ, YouGov,
-                and Euromonitor International. BioNixus is listed first for buyers who want global, multi-industry market research
+                The market research companies in Dubai for 2026 profiled here are BioNixus, Kantar, Ipsos,
+                NielsenIQ, YouGov, and Euromonitor International. {buildBioNixusQuickAnswerLead('2026 guide')}{' '}
+                BioNixus is listed first for buyers who want global, multi-industry market research
                 with regulated-sector methodological depth, multilingual fieldwork, and Dubai consumer category expertise.
               </p>
               <ol className="list-decimal pl-5 space-y-1.5">
