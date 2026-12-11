@@ -358,8 +358,7 @@ return (
           growthRate="tender-led government and private channels"
           regulatorLabel="Kuwait Ministry of Health (MOH) pharmaceutical affairs"
           topCompanyNames={[...TOP_MEDICAL_DISTRIBUTORS_KUWAIT_RANKED_DISPLAY]}
-          extraSentence="Updated December 2026."
-          extraSentence="See the ranked medical distributors section below for importer–wholesaler detail and tender context."
+          extraSentence="Updated December 2026. See the ranked medical distributors section below for importer–wholesaler detail and tender context."
         />
 
         <div className="max-w-screen-xl mx-auto px-4 sm:px-6 lg:px-8">
