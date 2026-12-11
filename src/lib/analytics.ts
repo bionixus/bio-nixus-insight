@@ -50,7 +50,7 @@ export function trackMeetingBooked(params: {
   timeline?: string;
   markets?: string;
 }) {
-  trackGaEvent('meeting_booked', {
+  const payload = {
     form_id: params.formId,
     source_context: params.sourceContext || undefined,
     need: params.need || undefined,
@@ -58,7 +58,9 @@ export function trackMeetingBooked(params: {
     timeline: params.timeline || undefined,
     markets: params.markets || undefined,
     page_path: analyticsPagePath(),
-  });
+  };
+  trackGaEvent('meeting_requested', payload);
+  trackGaEvent('meeting_booked', payload);
 }
 
 /** Fires when a visitor opens the self-serve scheduling link after requesting a scoping call. */

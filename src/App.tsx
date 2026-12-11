@@ -20,6 +20,7 @@ import MotionLayer from '@/components/MotionLayer';
 import GrowthEngineLayer from '@/components/GrowthEngineLayer';
 import { routes } from '@/routes';
 import { InitialDataProvider } from '@/contexts/InitialDataContext';
+import { StageANoindex } from '@/components/seo/StageANoindex';
 
 const LazyStickyCTA = lazy(() => import('@/components/StickyCTA'));
 const LazyScopingCallExitIntent = lazy(() => import('@/components/conversion/ScopingCallExitIntent'));
@@ -113,6 +114,7 @@ function AppProviders({ children }: { children: ReactNode }) {
           <Toaster />
           <Sonner />
           {children}
+          <StageANoindex />
           <MotionLayer />
           <GrowthEngineLayer />
           <LocalePrompt />

@@ -241,7 +241,7 @@ export default function TopHealthcareMarketResearchCompaniesUk2026() {
     '@type': 'WebPage',
     '@id': `${PAGE_CANONICAL}#webpage`,
     url: PAGE_CANONICAL,
-    name: 'Healthcare Market Research Companies UK 2026 | BioNixus',
+    name: 'Healthcare Market Research Companies in the UK (2026)',
     inLanguage: 'en-GB',
     about: { '@id': 'https://www.bionixus.com/#organization' },
     datePublished: '2026-06-25',
@@ -297,7 +297,7 @@ export default function TopHealthcareMarketResearchCompaniesUk2026() {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Healthcare Market Research Companies UK 2026 | BioNixus</title>
+        <title>Healthcare Market Research Companies in the UK (2026)</title>
         <meta
           name="description"
           content="UK healthcare market research companies 2026 — HRA-compliant HCP, NICE/SMC/AWMSG payer research, KOL mapping. Compare BioNixus and leading UK firms."
@@ -314,7 +314,7 @@ export default function TopHealthcareMarketResearchCompaniesUk2026() {
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
       <OpenGraphMeta
-        title="Healthcare Market Research Companies UK 2026 | BioNixus"
+        title="Healthcare Market Research Companies in the UK (2026)"
         description="UK healthcare market research companies 2026 — HRA-compliant HCP, NICE/SMC/AWMSG payer research, KOL mapping. Compare BioNixus and leading UK firms."
         image="https://www.bionixus.com/og-image.png"
         url={PAGE_CANONICAL}

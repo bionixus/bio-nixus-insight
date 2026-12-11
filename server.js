@@ -22,11 +22,21 @@ import { resolveUntranslatedLocaleRedirect } from './lib/untranslated-locale-red
 import { stripDefaultOrganizationJsonLd } from './lib/strip-industries-insights-org.mjs';
 import { dedupeBlogOpenGraphTags } from './lib/dedupe-blog-og-tags.mjs';
 import { ensureRobotsMeta } from './lib/robots-meta.mjs';
+import { STAGE_A_ROBOTS, isStageANoindexPath } from './lib/report-noindex.mjs';
 import { decodeHtmlEntities, escapeHtmlAttribute, normalizeDescriptionMetaTags } from './lib/html-meta-escape.mjs';
 import { applyGtmContainerId } from './lib/gtmConsentHtml.mjs';
 import { handleRedirectEnd, handleRedirectExport, handleRedirectStart, REDIRECT_OUTCOMES } from './lib/redirect-log.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
+
+function applyStageARobots(html, reqPath) {
+  if (!isStageANoindexPath(reqPath) || typeof html !== 'string') return html;
+  const tag = `<meta name="robots" content="${STAGE_A_ROBOTS}">`;
+  if (/<meta\b[^>]*\bname\s*=\s*["']robots["'][^>]*>/i.test(html)) {
+    return html.replace(/<meta\b[^>]*\bname\s*=\s*["']robots["'][^>]*>/i, tag);
+  }
+  return html.replace(/<\/head>/i, `${tag}\n</head>`);
+}
 const isProduction = process.env.NODE_ENV === 'production';
 
 /**
@@ -1177,7 +1187,10 @@ async function startServer() {
         ),
         req.path,
       ), req.path), req.path);
-      const withRobots = ensureRobotsMeta(normalizeDescriptionMetaTags(localizedPage));
+      const withRobots = applyStageARobots(
+        ensureRobotsMeta(normalizeDescriptionMetaTags(localizedPage)),
+        req.path,
+      );
       const responseHtml = statusCode === 404 ? stripNotFoundDiscoveryTags(withRobots) : withRobots;
       const cdnCache = htmlCdnCacheControl(req.path, statusCode === 404);
 
@@ -1186,7 +1199,11 @@ async function startServer() {
         'Cache-Control': SSR_HTML_CACHE_CONTROL,
         'CDN-Cache-Control': cdnCache,
         'Vercel-CDN-Cache-Control': cdnCache,
-        ...(statusCode === 404 ? { 'X-Robots-Tag': 'noindex, nofollow, max-image-preview:large' } : {}),
+        ...(statusCode === 404
+          ? { 'X-Robots-Tag': 'noindex, nofollow, max-image-preview:large' }
+          : isStageANoindexPath(req.path)
+            ? { 'X-Robots-Tag': STAGE_A_ROBOTS }
+            : {}),
       }).end(responseHtml);
     } catch (error) {
       // eslint-disable-next-line no-console

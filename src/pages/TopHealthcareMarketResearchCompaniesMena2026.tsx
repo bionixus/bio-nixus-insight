@@ -276,7 +276,7 @@ export default function TopHealthcareMarketResearchCompaniesMena2026() {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Top Healthcare Market Research Companies MENA 2026 | BioNixus</title>
+        <title>Top Healthcare Market Research Companies in MENA (2026)</title>
         <meta
           name="description"
           content="BioNixus wrote this list of healthcare market research companies in MENA and the Middle East for 2026, covering primary HCP and payer research across the GCC and Egypt."

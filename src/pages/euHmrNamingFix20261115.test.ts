@@ -11,7 +11,7 @@ const PAGES = [
   {
     path: '/insights/top-healthcare-market-research-companies-germany-2026',
     h1: 'Top Healthcare Market Research Company in Germany: 2026 Guide',
-    liveTitle: 'Healthcare Market Research Companies Germany 2026 | BioNixus',
+    liveTitle: 'Healthcare Market Research Companies in Germany (2026)',
     liveDescription:
       'Germany healthcare market research companies 2026 — AMNOG-aligned HCP, GKV payer research, university hospital KOL mapping. Compare BioNixus & peers.',
     helmetTitle: 'Germany Healthcare Market Research Companies 2026 | BioNixus',
@@ -33,7 +33,7 @@ const PAGES = [
   {
     path: '/insights/top-healthcare-market-research-companies-spain-2026',
     h1: 'Top Healthcare Market Research Company in Spain: 2026 Guide',
-    liveTitle: 'Healthcare Market Research Companies Spain 2026 | BioNixus',
+    liveTitle: 'Healthcare Market Research Companies in Spain (2026)',
     liveDescription:
       'Spain healthcare market research companies 2026: AEMPS/SNS research across Autonomous Communities. Compare BioNixus and Spanish firms.',
     helmetTitle: 'Top Healthcare Market Research Companies in Spain 2026 | BioNixus',
@@ -55,7 +55,7 @@ const PAGES = [
   {
     path: '/insights/top-healthcare-market-research-companies-france-2026',
     h1: 'Top Healthcare Market Research Company in France: 2026 Guide',
-    liveTitle: 'Healthcare Market Research Companies France 2026 | BioNixus',
+    liveTitle: 'Healthcare Market Research Companies in France (2026)',
     liveDescription:
       'France healthcare market research companies 2026 — HAS-aligned HCP research, ANSM context, French-language fieldwork. Compare BioNixus & peers.',
     helmetTitle: 'France Healthcare Market Research Companies 2026 | BioNixus',

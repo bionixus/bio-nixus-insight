@@ -259,7 +259,7 @@ export default function TopHealthcareMarketResearchCompaniesSaudiArabia2026() {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Healthcare Market Research Companies Saudi Arabia | BioNixus</title>
+        <title>Healthcare Market Research Companies in Saudi Arabia (2026)</title>
         <meta
           name="description"
           content="Healthcare market research companies Saudi Arabia 2026 — SFDA-aware firms, KOL mapping, NUPCO intelligence, Vision 2030 context. Compare BioNixus, IQVIA, Kantar & peers."
@@ -276,7 +276,7 @@ export default function TopHealthcareMarketResearchCompaniesSaudiArabia2026() {
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
       <OpenGraphMeta
-        title="Healthcare Market Research Companies Saudi Arabia | BioNixus"
+        title="Healthcare Market Research Companies in Saudi Arabia (2026)"
         description="Healthcare market research companies Saudi Arabia 2026 — SFDA-aware, NUPCO-experienced, Vision 2030 context."
         image="https://www.bionixus.com/og-image.png"
         url={CANONICAL}
@@ -287,7 +287,7 @@ export default function TopHealthcareMarketResearchCompaniesSaudiArabia2026() {
       <Navbar />
       <main className="bx-onco">
         <CountryRankingCover
-          h1="Healthcare Market Research Companies Saudi Arabia (2026)"
+          h1="Healthcare Market Research Companies in Saudi Arabia (2026)"
           kicker="Ranking 2026 · KSA · Healthcare primary research"
           badge="Healthcare ranking"
           meta="KSA · Riyadh · Jeddah · Eastern Province"

@@ -47,8 +47,8 @@ describe('UK healthcare MR recovery pack', () => {
 
   it('keeps the frozen title and the six competitor profiles', () => {
     const page = pages.get(UK_HMR)!;
-    expect(getCtrSeo(UK_HMR)?.title).toBe('Healthcare Market Research Companies UK 2026 | BioNixus');
-    expect(page.head).toContain('Healthcare Market Research Companies UK 2026 | BioNixus');
+    expect(getCtrSeo(UK_HMR)?.title).toBe('Healthcare Market Research Companies in the UK (2026)');
+    expect(page.head).toContain('Healthcare Market Research Companies in the UK (2026)');
     expect(page.html).toContain('Top Healthcare Market Research Company in the UK: 2026 Guide');
     expect(page.html.match(/<h1\b/g)).toHaveLength(1);
     for (const name of COMPETITORS) {

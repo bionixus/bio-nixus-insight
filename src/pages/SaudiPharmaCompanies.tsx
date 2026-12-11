@@ -56,6 +56,26 @@ const pharmaCompanies: PharmaCompany[] = [
   { name: 'Hikma Pharmaceuticals', hq: 'Jordan / UK', type: 'Regional', therapeuticAreas: 'Injectables, generics, branded generics', notes: 'MENA-headquartered MNC; strong injectable portfolio in KSA hospitals' },
   { name: 'NAHDI Medical Company', hq: 'Saudi Arabia', type: 'Distributor', therapeuticAreas: 'Retail pharmacy, OTC, consumer health', notes: 'Largest pharmacy chain in KSA (1,100+ stores); major OTC distributor' },
   { name: 'Al Dawaa Pharmacies', hq: 'Saudi Arabia', type: 'Distributor', therapeuticAreas: 'Retail pharmacy, OTC, consumer health', notes: '2nd largest pharmacy chain; 900+ stores nationwide' },
+  { name: 'Avalon Pharma', hq: 'Riyadh', type: 'Local Manufacturer', therapeuticAreas: 'Dermatology, respiratory, consumer health', notes: 'SFDA-licensed manufacturer listed in Riyadh' },
+  { name: 'Jazeera Pharmaceutical Industries', hq: 'Riyadh', type: 'Local Manufacturer', therapeuticAreas: 'Generics', notes: 'SFDA-licensed manufacturer' },
+  { name: 'Batterjee Pharma', hq: 'Jeddah', type: 'Local Manufacturer', therapeuticAreas: 'Generics, contract manufacturing', notes: 'SFDA-licensed manufacturer' },
+  { name: 'Tamer Group', hq: 'Jeddah', type: 'Distributor', therapeuticAreas: 'Hospital and retail distribution', notes: 'National distributor' },
+  { name: 'Bayer', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Cardiovascular, consumer health, oncology', notes: 'SFDA-registered portfolio' },
+  { name: 'Abbott', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Diagnostics, nutrition, established pharmaceuticals', notes: 'SFDA-registered portfolio' },
+  { name: 'Johnson & Johnson', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Immunology, oncology, neuroscience', notes: 'SFDA-registered innovative portfolio' },
+  { name: 'Servier', hq: 'France', type: 'MNC Office', therapeuticAreas: 'Cardiology, oncology', notes: 'SFDA-registered portfolio' },
+  { name: 'Organon', hq: 'USA', type: 'MNC Office', therapeuticAreas: "Women's health, biosimilars", notes: 'SFDA-registered portfolio' },
+  { name: 'Sandoz', hq: 'Switzerland', type: 'MNC Office', therapeuticAreas: 'Generics, biosimilars', notes: 'SFDA-registered generics and biosimilars' },
+  { name: 'Merck Group', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Oncology, fertility, neurology', notes: 'SFDA-registered. Distinct from MSD' },
+  { name: 'Takeda', hq: 'Japan', type: 'MNC Office', therapeuticAreas: 'Gastroenterology, oncology, rare diseases', notes: 'SFDA-registered portfolio' },
+  { name: 'Amgen', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Oncology, inflammation, bone health', notes: 'SFDA-registered biologic portfolio' },
+  { name: 'Gilead', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Virology, oncology', notes: 'SFDA-registered portfolio' },
+  { name: 'Viatris', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Generics, established brands', notes: 'SFDA-registered portfolio' },
+  { name: 'Astellas', hq: 'Japan', type: 'MNC Office', therapeuticAreas: 'Oncology, urology, immunology', notes: 'SFDA-registered portfolio; local manufacturing partnership with Tabuk' },
+  { name: 'Daiichi Sankyo', hq: 'Japan', type: 'MNC Office', therapeuticAreas: 'Cardiovascular, oncology', notes: 'SFDA-registered portfolio' },
+  { name: 'Bristol-Myers Squibb', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Oncology, haematology, immunology', notes: 'SFDA-registered portfolio' },
+  { name: 'Teva', hq: 'Israel', type: 'MNC Office', therapeuticAreas: 'Generics, specialty, respiratory', notes: 'SFDA-registered generics and specialty portfolio' },
+  { name: 'Menarini', hq: 'Italy', type: 'MNC Office', therapeuticAreas: 'Cardiology, pain, respiratory', notes: 'SFDA-registered portfolio' },
 ];
 
 const faqItems = [
@@ -81,7 +101,7 @@ const SaudiPharmaCompanies = () => {
         <title>Top 20 Pharmaceutical Companies in Saudi Arabia (2026 List)</title>
         <meta name="description" content="2026 ranking of pharmaceutical companies in Saudi Arabia — SPIMACO, Tabuk, MNCs, NUPCO tenders and localization. By BioNixus, KSA healthcare research experts." />        <link rel="canonical" href={citationUrl} />
         <script type="application/ld+json">{JSON.stringify(buildPharmaCompaniesItemListLd(citationUrl, pharmaCompanies.map((c) => c.name)))}</script>
-        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', image: 'https://www.bionixus.com/og-image.png', headline: 'Pharmaceutical Companies in Saudi Arabia: Complete Industry Guide 2026', description: 'Comprehensive guide to pharmaceutical companies operating in Saudi Arabia — local manufacturers, MNC offices, distributors, $12.4B market data, SFDA regulatory landscape, and Vision 2030 outlook.', url: citationUrl, datePublished: '2026-02-15', dateModified: '2026-02-15', author: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus' }, publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } } })}</script>
+        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', image: 'https://www.bionixus.com/og-image.png', headline: 'Pharmaceutical Companies in Saudi Arabia: Complete Industry Guide 2026', description: 'Comprehensive guide to pharmaceutical companies operating in Saudi Arabia — local manufacturers, MNC offices, distributors, $12.4B market data, SFDA regulatory landscape, and Vision 2030 outlook.', url: citationUrl, datePublished: '2026-02-15', dateModified: '2026-12-12', author: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus' }, publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } } })}</script>
         <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.bionixus.com/' }, { '@type': 'ListItem', position: 2, name: 'Resources', item: 'https://www.bionixus.com/resources' }, { '@type': 'ListItem', position: 3, name: 'Pharmaceutical Companies in Saudi Arabia', item: citationUrl }] })}</script>
         <script type="application/ld+json">{JSON.stringify(buildPharmaCompaniesFaqLd(citationUrl, faqItems))}</script>
       </Helmet>
@@ -129,7 +149,7 @@ const SaudiPharmaCompanies = () => {
           proposalLabel="Request a Saudi Arabia proposal"
           citationUrl={citationUrl}
           citeHeadline="Pharmaceutical Companies in Saudi Arabia: Complete Industry Guide 2026"
-          citeMonthYear="Feb. 2026"
+          citeMonthYear="Dec. 2026"
         />
         <ReportEarlyCtaBar config={PHARMA_CONVERSION} />
 
@@ -139,6 +159,7 @@ const SaudiPharmaCompanies = () => {
           growthRate="largest GCC pharmaceutical market"
           regulatorLabel="Saudi Food and Drug Authority (SFDA) and NUPCO procurement"
           topCompanyNames={pharmaCompanies.map((c) => c.name)}
+          extraSentence="Updated December 2026."
         />
 
         <ReportContentWithAside config={PHARMA_CONVERSION}>

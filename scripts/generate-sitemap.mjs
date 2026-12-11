@@ -13,6 +13,7 @@
 import { writeFileSync, readFileSync, existsSync, mkdirSync } from 'fs';
 import { execSync } from 'child_process';
 import { dirname, join } from 'path';
+import { isStageANoindexPath } from '../lib/report-noindex.mjs';
 import { fileURLToPath } from 'url';
 import {
   BLOG_DUPLICATE_EN_BLOGPATH_TO_AR_PATH,
@@ -402,11 +403,11 @@ const staticPages = [
   { path: '/quantitative-healthcare-market-research', priority: '0.9', changefreq: 'monthly' },
   { path: '/clinical-diagnostics-market-research', priority: '0.92', changefreq: 'weekly' },
   { path: '/clinical-diagnostics-proposal-request', priority: '0.88', changefreq: 'monthly' },
-  { path: '/pharmaceutical-companies-kuwait', priority: '0.9', changefreq: 'monthly' },
-  { path: '/pharmaceutical-companies-saudi-arabia', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-10' },
-  { path: '/pharmaceutical-companies-uae', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-10' },
+  { path: '/pharmaceutical-companies-kuwait', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-12' },
+  { path: '/pharmaceutical-companies-saudi-arabia', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-12' },
+  { path: '/pharmaceutical-companies-uae', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-12' },
   { path: '/pharmaceutical-companies-dubai', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-10' },
-  { path: '/pharmaceutical-companies-egypt', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-10' },
+  { path: '/pharmaceutical-companies-egypt', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-12' },
   { path: '/pharmaceutical-companies-qatar', priority: '0.9', changefreq: 'monthly' },
   { path: '/pharmaceutical-companies-oman', priority: '0.9', changefreq: 'monthly' },
   { path: '/pharmaceutical-companies-bahrain', priority: '0.9', changefreq: 'monthly' },
@@ -2095,6 +2096,16 @@ async function main() {
   const finalUrls = new Map();
 
   for (const [candidateUrl, meta] of candidates) {
+    let candidatePath = '';
+    try {
+      candidatePath = new URL(candidateUrl).pathname;
+    } catch {
+      candidatePath = '';
+    }
+    if (isStageANoindexPath(candidatePath)) {
+      excluded.push({ url: candidateUrl, reason: 'stage-a-noindex' });
+      continue;
+    }
     if (meta.skipLiveResolution) {
       const { skipLiveResolution: _s, fallbackOnFetchFailure: _f, ...rest } = meta;
       const existing = finalUrls.get(candidateUrl);
@@ -2200,15 +2211,21 @@ async function main() {
     [`${BASE}/iqvia-alternative-saudi-arabia`]: '2026-09-29',
     [`${BASE}/healthcare-market-research/saudi-arabia`]: '2026-12-10',
     [`${BASE}/insights/top-market-research-companies-dubai-2026`]: '2026-10-17',
-    [`${BASE}/pharmaceutical-companies-saudi-arabia`]: '2026-12-10',
+    [`${BASE}/pharmaceutical-companies-saudi-arabia`]: '2026-12-12',
+    [`${BASE}/pharmaceutical-companies-uae`]: '2026-12-12',
+    [`${BASE}/pharmaceutical-companies-egypt`]: '2026-12-12',
+    [`${BASE}/pharmaceutical-companies-kuwait`]: '2026-12-12',
     [`${BASE}/healthcare-market-research/uae`]: '2026-10-27',
     [`${BASE}/uae-pharmaceutical-market-research`]: '2026-12-10',
     [`${BASE}/biosimilar-market-entry-saudi-arabia`]: '2026-10-27',
     [`${BASE}/insights/top-market-research-companies-egypt-2026`]: '2026-12-10',
     [`${BASE}/insights/top-public-sector-market-research-companies-uae-2026`]: '2026-10-27',
-    [`${BASE}/insights/top-healthcare-market-research-companies-saudi-arabia-2026`]: '2026-10-27',
-    [`${BASE}/insights/top-healthcare-market-research-companies-uae-2026`]: '2026-10-27',
-    [`${BASE}/insights/top-healthcare-market-research-companies-mena-2026`]: '2026-10-27',
+    [`${BASE}/insights/top-healthcare-market-research-companies-saudi-arabia-2026`]: '2026-12-12',
+    [`${BASE}/insights/top-healthcare-market-research-companies-uae-2026`]: '2026-12-12',
+    [`${BASE}/insights/top-healthcare-market-research-companies-mena-2026`]: '2026-12-12',
+    [`${BASE}/insights/top-healthcare-market-research-companies-uk-2026`]: '2026-12-12',
+    [`${BASE}/insights/top-healthcare-market-research-companies-dubai-2026`]: '2026-12-12',
+    [`${BASE}/insights/top-healthcare-market-research-companies-europe-2026`]: '2026-12-12',
     [`${BASE}/news/bionixus-egypt-new-administrative-capital-office-2026`]: '2026-10-27',
     [`${BASE}/blog/egypt-drug-prices-2026-alsaadany-doctor-news`]: '2026-10-27',
     [`${BASE}/bionixus-industries/insights/financial-services-market-research-egypt-2026`]: '2026-10-27',

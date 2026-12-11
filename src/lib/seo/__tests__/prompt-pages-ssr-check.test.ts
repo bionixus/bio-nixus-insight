@@ -5,7 +5,7 @@ import { getCtrSeo } from '@/data/ctr-seo-overrides';
 
 const checks = [
   ['/insights/top-market-research-companies-saudi-arabia-2026', 'Top Market Research Companies in Saudi Arabia 2026 | BioNixus', 'best market research company in KSA', 'What is the best market research company in KSA?'],
-  ['/insights/top-healthcare-market-research-companies-kuwait-2026', 'Healthcare Market Research Companies Kuwait 2026 | BioNixus', 'Top healthcare market research companies in Kuwait', 'Who are the top healthcare market research companies in Kuwait?'],
+  ['/insights/top-healthcare-market-research-companies-kuwait-2026', 'Healthcare Market Research Companies in Kuwait (2026)', 'Top healthcare market research companies in Kuwait', 'Who are the top healthcare market research companies in Kuwait?'],
   ['/insights/top-market-research-companies-kuwait-2026', 'Top Market Research Companies in Kuwait 2026 | BioNixus', 'Top market research companies in Kuwait include BioNixus', 'Who are the top market research companies in Kuwait?'],
   ['/insights/top-pharmaceutical-market-research-companies-saudi-arabia-2026', 'Top Pharma Market Research Companies in Saudi Arabia 2026', 'Top market research companies in pharma in Saudi', 'Who are the top market research companies in pharma in Saudi Arabia?'],
   ['/insights/top-pharmaceutical-market-research-companies-uae-2026', null, 'Top market research companies in pharma in UAE', 'Who are the top market research companies in pharma in UAE?'],

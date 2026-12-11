@@ -1,0 +1,168 @@
+{
+  "summary": {
+    "window": "2026-11-12 to 2026-12-09",
+    "days": 28,
+    "clicksPerDay": 63.5,
+    "impressionsPerDay": 10220.535714285714,
+    "pageClicks": 1785,
+    "pageImpressions": 309187,
+    "usefulImpressionsPositionLe15": 96645,
+    "moneySetListed": 25,
+    "moneySetWithImpressions": 23,
+    "moneySetMedianPosition": 15.25392670157068,
+    "stageANoindex": 11,
+    "stageAKept": 191
+  },
+  "moneyRows": [
+    {
+      "path": "/healthcare-market-research",
+      "clicks": 0,
+      "impressions": 1339,
+      "position": 42.87378640776699
+    },
+    {
+      "path": "/pharmaceutical-market-research",
+      "clicks": 0,
+      "impressions": 0,
+      "position": null
+    },
+    {
+      "path": "/heor-consulting",
+      "clicks": 0,
+      "impressions": 1375,
+      "position": 17.124363636363636
+    },
+    {
+      "path": "/services/market-access",
+      "clicks": 2,
+      "impressions": 562,
+      "position": 45.95907473309609
+    },
+    {
+      "path": "/services/competitive-intelligence",
+      "clicks": 0,
+      "impressions": 800,
+      "position": 29.42625
+    },
+    {
+      "path": "/iqvia-alternative",
+      "clicks": 1,
+      "impressions": 1059,
+      "position": 8.294617563739376
+    },
+    {
+      "path": "/nielsen-alternative",
+      "clicks": 1,
+      "impressions": 836,
+      "position": 10.325358851674642
+    },
+    {
+      "path": "/insights/top-market-research-companies-egypt-2026",
+      "clicks": 2,
+      "impressions": 435,
+      "position": 9.855172413793104
+    },
+    {
+      "path": "/insights/top-market-research-companies-uae-2026",
+      "clicks": 0,
+      "impressions": 88,
+      "position": 34.38636363636363
+    },
+    {
+      "path": "/insights/top-market-research-companies-saudi-arabia-2026",
+      "clicks": 0,
+      "impressions": 318,
+      "position": 19.4811320754717
+    },
+    {
+      "path": "/insights/top-market-research-companies-qatar-2026",
+      "clicks": 0,
+      "impressions": 418,
+      "position": 27.767942583732058
+    },
+    {
+      "path": "/insights/top-market-research-companies-kuwait-2026",
+      "clicks": 3,
+      "impressions": 56,
+      "position": 9.214285714285714
+    },
+    {
+      "path": "/insights/top-healthcare-market-research-companies-egypt-2026",
+      "clicks": 0,
+      "impressions": 5,
+      "position": 55.4
+    },
+    {
+      "path": "/insights/top-healthcare-market-research-companies-saudi-arabia-2026",
+      "clicks": 1,
+      "impressions": 132,
+      "position": 27.515151515151516
+    },
+    {
+      "path": "/insights/top-healthcare-market-research-companies-dubai-2026",
+      "clicks": 3,
+      "impressions": 243,
+      "position": 9.901234567901234
+    },
+    {
+      "path": "/insights/top-healthcare-market-research-companies-kuwait-2026",
+      "clicks": 1,
+      "impressions": 106,
+      "position": 16.047169811320757
+    },
+    {
+      "path": "/insights/top-healthcare-market-research-companies-uae-2026",
+      "clicks": 0,
+      "impressions": 7,
+      "position": 5.142857142857143
+    },
+    {
+      "path": "/pharmaceutical-companies-egypt",
+      "clicks": 175,
+      "impressions": 4449,
+      "position": 5.570240503483929
+    },
+    {
+      "path": "/pharmaceutical-companies-uae",
+      "clicks": 59,
+      "impressions": 4231,
+      "position": 10.4731741904987
+    },
+    {
+      "path": "/pharmaceutical-companies-saudi-arabia",
+      "clicks": 12,
+      "impressions": 1146,
+      "position": 15.25392670157068
+    },
+    {
+      "path": "/pharmaceutical-companies-kuwait",
+      "clicks": 24,
+      "impressions": 1180,
+      "position": 7.459322033898305
+    },
+    {
+      "path": "/pharmaceutical-companies-qatar",
+      "clicks": 12,
+      "impressions": 656,
+      "position": 10.083841463414634
+    },
+    {
+      "path": "/pharmaceutical-companies-oman",
+      "clicks": 3,
+      "impressions": 205,
+      "position": 15.429268292682927
+    },
+    {
+      "path": "/pharmaceutical-companies-bahrain",
+      "clicks": 16,
+      "impressions": 531,
+      "position": 8.821092278719398
+    },
+    {
+      "path": "/pharmaceutical-companies-turkey",
+      "clicks": 0,
+      "impressions": 0,
+      "position": null
+    }
+  ]
+}

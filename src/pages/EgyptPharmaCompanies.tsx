@@ -56,6 +56,26 @@ const pharmaCompanies: PharmaCompany[] = [
   { name: 'AbbVie', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Immunology, oncology, neuroscience, aesthetics', notes: 'Growing franchise in Egypt' },
   { name: 'Hikma Pharmaceuticals', hq: 'Jordan / UK', type: 'Regional', therapeuticAreas: 'Injectables, generics, branded generics', notes: 'MENA-headquartered; strong in Egypt' },
   { name: 'Ibn Sina Pharma', hq: 'Egypt', type: 'Distributor', therapeuticAreas: 'Nationwide distribution', notes: 'Largest distributor in Egypt; nationwide coverage' },
+  { name: 'Rameda', hq: 'Tenth of Ramadan', type: 'Local Manufacturer', therapeuticAreas: 'Branded generics, anti-infectives', notes: 'EDA-licensed manufacturer' },
+  { name: 'Marcyrl Pharmaceutical Industries', hq: 'Cairo', type: 'Local Manufacturer', therapeuticAreas: 'Ophthalmology, generics', notes: 'EDA-licensed manufacturer' },
+  { name: 'SEDICO', hq: '6th of October City', type: 'Local Manufacturer', therapeuticAreas: 'Multi-therapeutic generics', notes: 'EDA-licensed manufacturer' },
+  { name: 'October Pharma', hq: '6th of October City', type: 'Local Manufacturer', therapeuticAreas: 'Generics, cephalosporins', notes: 'EDA-licensed manufacturer' },
+  { name: 'Vacsera', hq: 'Giza', type: 'Local Manufacturer', therapeuticAreas: 'Vaccines and sera', notes: 'State vaccine producer' },
+  { name: 'Amriya Pharmaceutical Industries', hq: 'Alexandria', type: 'Local Manufacturer', therapeuticAreas: 'Generics, cephalosporins', notes: 'EDA-licensed manufacturer' },
+  { name: 'ADWIA Pharmaceuticals', hq: 'Tenth of Ramadan', type: 'Local Manufacturer', therapeuticAreas: 'Generics', notes: 'EDA-licensed manufacturer' },
+  { name: 'Bayer', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Cardiovascular, consumer health, oncology', notes: 'EDA-registered portfolio in Egypt' },
+  { name: 'Novo Nordisk', hq: 'Denmark', type: 'MNC Office', therapeuticAreas: 'Diabetes, obesity, rare blood disorders', notes: 'EDA-registered diabetes franchise' },
+  { name: 'Eli Lilly', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Diabetes, oncology, immunology', notes: 'EDA-registered portfolio' },
+  { name: 'Johnson & Johnson', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Immunology, oncology, neuroscience', notes: 'EDA-registered innovative portfolio' },
+  { name: 'Boehringer Ingelheim', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Diabetes, respiratory, cardiovascular', notes: 'EDA-registered portfolio' },
+  { name: 'Servier', hq: 'France', type: 'MNC Office', therapeuticAreas: 'Cardiology, oncology', notes: 'EDA-registered portfolio' },
+  { name: 'Organon', hq: 'USA', type: 'MNC Office', therapeuticAreas: "Women's health, biosimilars", notes: 'EDA-registered portfolio' },
+  { name: 'Sandoz', hq: 'Switzerland', type: 'MNC Office', therapeuticAreas: 'Generics, biosimilars', notes: 'EDA-registered generics and biosimilars' },
+  { name: 'Merck Group', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Oncology, fertility, neurology', notes: 'EDA-registered. Distinct from MSD (Merck & Co.)' },
+  { name: 'Abbott', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Diagnostics, nutrition, established pharmaceuticals', notes: 'EDA-registered portfolio in Egypt' },
+  { name: 'Takeda', hq: 'Japan', type: 'MNC Office', therapeuticAreas: 'Gastroenterology, oncology, rare diseases', notes: 'EDA-registered portfolio' },
+  { name: 'Orchidia Pharmaceutical', hq: 'Cairo', type: 'Local Manufacturer', therapeuticAreas: 'Ophthalmology', notes: 'EDA-licensed manufacturer' },
+  { name: 'Medical Union Pharmaceuticals', hq: 'Cairo', type: 'Local Manufacturer', therapeuticAreas: 'Generics, multi-therapeutic', notes: 'EDA-licensed manufacturer' },
 ];
 
 const faqItems = [
@@ -81,7 +101,7 @@ const EgyptPharmaCompanies = () => {
         <title>Top 40 Pharmaceutical Companies in Egypt (2026 Ranked List)</title>
         <meta name="description" content="2026 ranking of Egypt's pharmaceutical companies — local giants, multinationals, market shares and pricing context. By Bionixus, Egypt healthcare research experts." />        <link rel="canonical" href={citationUrl} />
         <script type="application/ld+json">{JSON.stringify(buildPharmaCompaniesItemListLd(citationUrl, pharmaCompanies.map((c) => c.name)))}</script>
-        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', image: 'https://www.bionixus.com/og-image.png', headline: 'Pharmaceutical Companies in Egypt: Complete Industry Guide 2026', description: 'Comprehensive guide to pharmaceutical companies operating in Egypt — local manufacturers, MNC offices, distributors, $5.8B market data, EDA regulatory landscape, and 90% local manufacturing dominance.', url: citationUrl, datePublished: '2026-02-15', dateModified: '2026-02-15', author: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus' }, publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } } })}</script>
+        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', image: 'https://www.bionixus.com/og-image.png', headline: 'Pharmaceutical Companies in Egypt: Complete Industry Guide 2026', description: 'Comprehensive guide to pharmaceutical companies operating in Egypt — local manufacturers, MNC offices, distributors, $5.8B market data, EDA regulatory landscape, and 90% local manufacturing dominance.', url: citationUrl, datePublished: '2026-02-15', dateModified: '2026-12-12', author: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus' }, publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } } })}</script>
         <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.bionixus.com/' }, { '@type': 'ListItem', position: 2, name: 'Resources', item: 'https://www.bionixus.com/resources' }, { '@type': 'ListItem', position: 3, name: 'Pharmaceutical Companies in Egypt', item: citationUrl }] })}</script>
         <script type="application/ld+json">{JSON.stringify(buildPharmaCompaniesFaqLd(citationUrl, faqItems))}</script>
       </Helmet>
@@ -129,7 +149,7 @@ const EgyptPharmaCompanies = () => {
           proposalLabel="Request an Egypt proposal"
           citationUrl={citationUrl}
           citeHeadline="Pharmaceutical Companies in Egypt: Complete Industry Guide 2026"
-          citeMonthYear="Feb. 2026"
+          citeMonthYear="Dec. 2026"
         />
         <ReportEarlyCtaBar config={PHARMA_CONVERSION} />
 
@@ -139,6 +159,7 @@ const EgyptPharmaCompanies = () => {
           growthRate="MENA’s largest population and manufacturing base"
           regulatorLabel="Egyptian Drug Authority (EDA)"
           topCompanyNames={pharmaCompanies.map((c) => c.name)}
+          extraSentence="Updated December 2026."
         />
 
         <ReportContentWithAside config={PHARMA_CONVERSION}>

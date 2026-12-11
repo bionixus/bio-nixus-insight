@@ -57,6 +57,25 @@ const pharmaCompanies: PharmaCompany[] = [
   { name: 'Life Pharmacy', hq: 'UAE', type: 'Distributor', therapeuticAreas: 'Retail pharmacy, OTC, consumer health', notes: 'Largest pharmacy chain in UAE (300+ stores)' },
   { name: 'Aster Pharmacy', hq: 'UAE', type: 'Distributor', therapeuticAreas: 'Retail pharmacy, OTC, consumer health', notes: '250+ stores; part of Aster DM Healthcare' },
   { name: 'BinSina Pharmacy', hq: 'UAE', type: 'Distributor', therapeuticAreas: 'Retail pharmacy, OTC, consumer health', notes: 'Major UAE pharmacy chain' },
+  { name: 'Bayer', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Cardiovascular, consumer health, oncology', notes: 'MOHAP-registered portfolio' },
+  { name: 'Abbott', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Diagnostics, nutrition, established pharmaceuticals', notes: 'MOHAP-registered portfolio' },
+  { name: 'Takeda', hq: 'Japan', type: 'MNC Office', therapeuticAreas: 'Gastroenterology, oncology, rare diseases', notes: 'MOHAP-registered portfolio' },
+  { name: 'Amgen', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Oncology, inflammation, bone health', notes: 'MOHAP-registered biologic portfolio' },
+  { name: 'Servier', hq: 'France', type: 'MNC Office', therapeuticAreas: 'Cardiology, oncology', notes: 'MOHAP-registered portfolio' },
+  { name: 'Organon', hq: 'USA', type: 'MNC Office', therapeuticAreas: "Women's health, biosimilars", notes: 'MOHAP-registered portfolio' },
+  { name: 'Sandoz', hq: 'Switzerland', type: 'MNC Office', therapeuticAreas: 'Generics, biosimilars', notes: 'MOHAP-registered generics and biosimilars' },
+  { name: 'Merck Group', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Oncology, fertility, neurology', notes: 'MOHAP-registered. Distinct from MSD' },
+  { name: 'Viatris', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Generics, established brands', notes: 'MOHAP-registered portfolio' },
+  { name: 'Gilead', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Virology, oncology', notes: 'MOHAP-registered portfolio' },
+  { name: 'Gulf Drug', hq: 'Dubai', type: 'Distributor', therapeuticAreas: 'Hospital and retail distribution', notes: 'UAE distributor' },
+  { name: 'Al Ittihad Drug Store', hq: 'Abu Dhabi', type: 'Distributor', therapeuticAreas: 'Hospital and retail distribution', notes: 'Abu Dhabi distributor' },
+  { name: 'City Pharmacy Group', hq: 'Dubai', type: 'Distributor', therapeuticAreas: 'Retail pharmacy', notes: 'Dubai retail pharmacy group' },
+  { name: 'Supercare Pharmacy', hq: 'Dubai', type: 'Distributor', therapeuticAreas: 'Retail pharmacy', notes: 'UAE retail pharmacy chain' },
+  { name: 'Boots Pharmacy', hq: 'Dubai', type: 'Distributor', therapeuticAreas: 'Retail pharmacy, consumer health', notes: 'Retail pharmacies in the UAE' },
+  { name: 'Planet Pharmacy', hq: 'Dubai', type: 'Distributor', therapeuticAreas: 'Retail pharmacy', notes: 'UAE retail pharmacy chain' },
+  { name: 'Bristol-Myers Squibb', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Oncology, haematology, immunology', notes: 'MOHAP-registered portfolio' },
+  { name: 'Teva', hq: 'Israel', type: 'MNC Office', therapeuticAreas: 'Generics, specialty, respiratory', notes: 'MOHAP-registered generics and specialty portfolio' },
+  { name: 'Menarini', hq: 'Italy', type: 'MNC Office', therapeuticAreas: 'Cardiology, pain, respiratory', notes: 'MOHAP-registered portfolio' },
 ];
 
 const faqItems = [
@@ -82,7 +101,7 @@ const UaePharmaCompanies = () => {
         <title>Top 30 Pharmaceutical Companies in UAE (2026 List)</title>
         <meta name="description" content="2026 list of pharmaceutical companies in the UAE — Julphar, Neopharma, Globalpharma, MNC offices and distributors, with MOHAP/DHA/DOH context. Dubai city guide linked. By BioNixus." />        <link rel="canonical" href={citationUrl} />
         <script type="application/ld+json">{JSON.stringify(buildPharmaCompaniesItemListLd(citationUrl, pharmaCompanies.map((c) => c.name)))}</script>
-        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', image: 'https://www.bionixus.com/og-image.png', headline: 'Pharmaceutical Companies in the UAE: Complete Industry Guide 2026', description: 'Comprehensive guide to pharmaceutical companies operating in the United Arab Emirates — local manufacturers, MNC offices, distributors, $4.5B market data, MOHAP/DHA/DOH regulatory landscape, and medical tourism outlook.', url: citationUrl, datePublished: '2026-02-15', dateModified: '2026-09-03', author: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus' }, publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } } })}</script>
+        <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'Article', image: 'https://www.bionixus.com/og-image.png', headline: 'Pharmaceutical Companies in the UAE: Complete Industry Guide 2026', description: 'Comprehensive guide to pharmaceutical companies operating in the United Arab Emirates — local manufacturers, MNC offices, distributors, $4.5B market data, MOHAP/DHA/DOH regulatory landscape, and medical tourism outlook.', url: citationUrl, datePublished: '2026-02-15', dateModified: '2026-12-12', author: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus' }, publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } } })}</script>
         <script type="application/ld+json">{JSON.stringify({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: 'https://www.bionixus.com/' }, { '@type': 'ListItem', position: 2, name: 'Resources', item: 'https://www.bionixus.com/resources' }, { '@type': 'ListItem', position: 3, name: 'Pharmaceutical Companies in the UAE', item: citationUrl }] })}</script>
         <script type="application/ld+json">{JSON.stringify(buildPharmaCompaniesFaqLd(citationUrl, faqItems))}</script>
       </Helmet>
@@ -130,7 +149,7 @@ const UaePharmaCompanies = () => {
           proposalLabel="Request a UAE proposal"
           citationUrl={citationUrl}
           citeHeadline="Pharmaceutical Companies in the UAE: Complete Industry Guide 2026"
-          citeMonthYear="Feb. 2026"
+          citeMonthYear="Dec. 2026"
         />
         <ReportEarlyCtaBar config={PHARMA_CONVERSION} />
 
@@ -140,6 +159,7 @@ const UaePharmaCompanies = () => {
           growthRate="17.5% YoY — fastest-growing GCC pharma market"
           regulatorLabel="MOHAP, DHA, and DOH"
           topCompanyNames={pharmaCompanies.map((c) => c.name)}
+          extraSentence="Updated December 2026."
         />
 
         <ReportContentWithAside config={PHARMA_CONVERSION}>

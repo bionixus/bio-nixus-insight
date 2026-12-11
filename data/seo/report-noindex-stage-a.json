@@ -1,0 +1,18 @@
+{
+  "generated": "2026-12-12",
+  "window": "2026-09-11 to 2026-12-09",
+  "rule": "noindex,follow when 90-day clicks are 0, impressions are under 20, and position is worse than 20. Keep clicks >= 1, position <= 20, or impressions >= 100.",
+  "paths": [
+    "/australia-healthcare-market-report",
+    "/italy-healthcare-market-report",
+    "/market-reports/bahrain-biosimilars-market-report",
+    "/market-reports/bahrain-diabetes-market-report",
+    "/market-reports/bahrain-neurology-cns-market-report",
+    "/market-reports/bahrain-respiratory-market-report",
+    "/market-reports/china-cardiovascular-market-report",
+    "/market-reports/egypt-cardiovascular-market-report",
+    "/market-reports/kuwait-cardiovascular-market-report",
+    "/market-reports/oman-vaccines-market-report",
+    "/qatar-medical-devices-market-report"
+  ]
+}

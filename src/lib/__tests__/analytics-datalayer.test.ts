@@ -44,6 +44,12 @@ describe('trackGaEvent dataLayer', () => {
       { event: 'form_view', form_id: 'gate' },
       { event: 'form_start', form_id: 'gate' },
       {
+        event: 'meeting_requested',
+        form_id: 'scoping',
+        source_context: 'home',
+        page_path: '/reports?utm_source=test',
+      },
+      {
         event: 'meeting_booked',
         form_id: 'scoping',
         source_context: 'home',

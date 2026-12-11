@@ -16,6 +16,7 @@ import {
 } from '@/lib/seo';
 import { buildSeoDescription, normalizeSeoTitle } from '@/lib/seo-meta';
 import { getCtrSeo } from '@/data/ctr-seo-overrides';
+import { isStageANoindexPath, STAGE_A_ROBOTS } from '@/lib/seo/reportNoindex';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const ARTICLE_TYPES = new Set(['Article', 'BlogPosting', 'NewsArticle']);
@@ -165,7 +166,9 @@ export function SEOHead({
       ))}
       {noindex
         ? <meta name="robots" content="noindex, nofollow, max-image-preview:large" />
-        : <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />}
+        : isStageANoindexPath(requestPath)
+          ? <meta name="robots" content={STAGE_A_ROBOTS} />
+          : <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1" />}
 
       <meta property="og:title" content={safeTitle} />
       <meta property="og:description" content={safeDescription} />

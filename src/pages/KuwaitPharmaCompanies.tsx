@@ -36,7 +36,7 @@ import {
 import { LegacyDirectoryChrome } from '@/components/seo/DirectoryPremium';
 import { PharmaCompaniesQuickAnswer } from '@/components/seo/PharmaCompaniesQuickAnswer';
 import { CountryDirectoryLinks } from '@/components/seo/CountryDirectoryLinks';
-import { buildPharmaCompaniesFaqLd } from '@/components/seo/pharmaCompaniesSeo';
+import { buildPharmaCompaniesFaqLd, buildPharmaCompaniesItemListLd } from '@/components/seo/pharmaCompaniesSeo';
 import { PharmaCompaniesResearchLinks } from '@/components/seo/PharmaCompaniesResearchLinks';
 
 const PHARMA_CONVERSION = getPharmaGuideConfig('kuwait');
@@ -178,6 +178,18 @@ const pharmaCompanies: PharmaCompany[] = [
   { name: 'Tabuk Pharmaceutical', hq: 'Saudi Arabia', type: 'Regional', therapeuticAreas: 'Generics, anti-infectives, gastroenterology', notes: 'Part of Astellas; growing GCC exports including Kuwait' },
   { name: 'Boehringer Ingelheim', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Respiratory, cardiovascular, metabolism, oncology', notes: 'Jardiance diabetes franchise; animal health division also active' },
   { name: 'Bayer', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Cardiovascular, oncology, consumer health, crop science', notes: 'Xarelto anticoagulant leader; consumer health (Aspirin, Bepanthen) strong in retail' },
+  { name: 'Abbott', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Diagnostics, nutrition, established pharmaceuticals', notes: 'MOH-registered portfolio in Kuwait' },
+  { name: 'Johnson & Johnson', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Immunology, oncology, neuroscience', notes: 'MOH-registered innovative portfolio' },
+  { name: 'Takeda', hq: 'Japan', type: 'MNC Office', therapeuticAreas: 'Gastroenterology, oncology, rare diseases', notes: 'MOH-registered portfolio' },
+  { name: 'Amgen', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Oncology, inflammation, bone health', notes: 'MOH-registered biologic portfolio' },
+  { name: 'Servier', hq: 'France', type: 'MNC Office', therapeuticAreas: 'Cardiology, oncology', notes: 'MOH-registered portfolio' },
+  { name: 'Organon', hq: 'USA', type: 'MNC Office', therapeuticAreas: "Women's health, biosimilars", notes: 'MOH-registered portfolio' },
+  { name: 'Sandoz', hq: 'Switzerland', type: 'MNC Office', therapeuticAreas: 'Generics, biosimilars', notes: 'MOH-registered generics and biosimilars' },
+  { name: 'Merck Group', hq: 'Germany', type: 'MNC Office', therapeuticAreas: 'Oncology, fertility, neurology', notes: 'MOH-registered. Distinct from MSD' },
+  { name: 'Gilead', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Virology, oncology', notes: 'MOH-registered portfolio' },
+  { name: 'Bristol-Myers Squibb', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Oncology, haematology, immunology', notes: 'MOH-registered portfolio' },
+  { name: 'Viatris', hq: 'USA', type: 'MNC Office', therapeuticAreas: 'Generics, established brands', notes: 'MOH-registered portfolio' },
+  { name: 'Daiichi Sankyo', hq: 'Japan', type: 'MNC Office', therapeuticAreas: 'Cardiovascular, oncology', notes: 'MOH-registered portfolio' },
 ];
 
 /** Table of contents + sticky sidebar anchors (premium guide layout). */
@@ -264,7 +276,7 @@ return (
               'Guide to Kuwait pharmaceutical companies: ranked medical distributors (including Cura Health, AAW, Almojil, Central Circle Co.), local manufacturing (KSPICO), multinational offices, MOH registration, and distribution channels.',
             url: citationUrl,
             datePublished: '2026-02-15',
-            dateModified: '2026-05-26',
+            dateModified: '2026-12-12',
             author: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus' },
             publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } },
           })}
@@ -284,6 +296,7 @@ return (
           {JSON.stringify(buildPharmaCompaniesFaqLd(citationUrl, faqItems))}
         </script>
         <script type="application/ld+json">{JSON.stringify(topMedicalDistributorsItemListLd)}</script>
+        <script type="application/ld+json">{JSON.stringify(buildPharmaCompaniesItemListLd(citationUrl, pharmaCompanies.map((c) => c.name)))}</script>
       </Helmet>
       <OpenGraphMeta
         title={ogTitle}
@@ -336,7 +349,7 @@ return (
           proposalLabel="Request a Kuwait proposal"
           citationUrl={citationUrl}
           citeHeadline="Pharmaceutical Companies in Kuwait: Top Medical Distributors, MNCs & Regulatory Guide 2026"
-          citeMonthYear="May 2026"
+          citeMonthYear="Dec. 2026"
         />
 
         <PharmaCompaniesQuickAnswer
@@ -345,6 +358,7 @@ return (
           growthRate="tender-led government and private channels"
           regulatorLabel="Kuwait Ministry of Health (MOH) pharmaceutical affairs"
           topCompanyNames={[...TOP_MEDICAL_DISTRIBUTORS_KUWAIT_RANKED_DISPLAY]}
+          extraSentence="Updated December 2026."
           extraSentence="See the ranked medical distributors section below for importer–wholesaler detail and tender context."
         />
 

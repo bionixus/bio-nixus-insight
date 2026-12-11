@@ -290,7 +290,7 @@ export default function TopHealthcareMarketResearchCompaniesBrazil2026() {
               <span className="text-teal-300 text-sm font-medium uppercase tracking-wide">Brazil Healthcare Research Guide 2026</span>
             </div>
             <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 leading-tight">
-              Healthcare Market Research Companies Brazil (2026)
+              Healthcare Market Research Companies in Brazil (2026)
             </h1>
             <p className="text-lg text-teal-100 max-w-3xl mb-4">
               Brazil is Latin America's largest pharmaceutical market with ANVISA regulatory oversight, CONITEC-led HTA, and a universal SUS health system. This guide profiles the leading{' '}

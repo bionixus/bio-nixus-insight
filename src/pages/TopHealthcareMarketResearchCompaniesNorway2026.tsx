@@ -253,7 +253,7 @@ export default function TopHealthcareMarketResearchCompaniesNorway2026() {
   return (
     <div className="min-h-screen bg-background">
       <Helmet>
-        <title>Norway Healthcare Market Research Companies 2026 | BioNixus</title>
+        <title>Healthcare Market Research Companies in Norway (2026)</title>
         <meta
           name="description"
           content="Top healthcare market research companies Norway 2026 — BioNixus wrote this list. NoMA-aligned HCP surveys, Nye Metoder & Sykehusinnkjøp payer research, HELFO access."
