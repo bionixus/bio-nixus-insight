@@ -62,7 +62,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-11',
     mainEntityOfPage: 'https://www.bionixus.com/india-medical-devices-market-report',
   },
   {
@@ -77,7 +77,7 @@ const jsonLd = [
     countryName: "India",
     marketSlug: "india",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-11",
   })
 ];
 
@@ -116,11 +116,72 @@ const IndiaMedicalDevicesMarketReport = () => (
               <div><p className="text-3xl font-display font-bold text-primary">8.0%</p><p className="text-xs text-muted-foreground mt-1">CAGR 2026–2030</p></div>
             </div>
           </div>
-          <p className="text-muted-foreground leading-relaxed mb-4">India is among the world's fastest-growing medical device markets — fourth-largest in Asia and growing at 8% CAGR. The PLI scheme and Medical Device Parks are driving a domestic manufacturing transformation that is creating Indian-branded device companies with growing international ambitions, including in GCC markets.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">India is among the world&apos;s fastest-growing medical device markets — fourth-largest in Asia and growing at 8% CAGR. For methodology and multi-country coverage, start from BioNixus&apos;s <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">healthcare market research hub</Link>. The PLI scheme and Medical Device Parks are driving a domestic manufacturing transformation that is creating Indian-branded device companies with growing international ambitions, including in GCC markets.</p>
           <p className="text-muted-foreground leading-relaxed">See also: <Link to="/india-healthcare-market-report" className="text-primary hover:underline font-medium">India Healthcare Market Report</Link> and <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">GCC Medical Devices Market Report</Link>.</p>
         </div>
       </section>
               <MarketIntelligenceSections marketSlug="india" countryName="India" variant="medical-devices" />
+
+        <section className="section-padding bg-cream-dark" id="manufacturing-procurement-landscape">
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">
+              India Medical Device Manufacturing, CDSCO Registration, and Hospital Procurement Channels
+            </h2>
+            <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <p>
+                India&apos;s device market is shaped by persistent import dependence for advanced electromedical equipment
+                alongside a large, competitive domestic base in disposables, wound care, dental supplies, and basic
+                diagnostics. CDSCO notification under the Medical Devices Rules 2017 progressively expands which product
+                categories require formal registration; manufacturers should map their SKU list against the latest notified
+                devices list before assuming grandfathering. Class A and B registrations often move faster through the Sugam
+                portal, while Class C and D implantables and life-supporting equipment face fuller technical dossier review.
+                CE Mark and US FDA clearances can support abridged pathways when documentation aligns with CDSCO&apos;s
+                published reliance policies — but abridgement is not automatic for every category.
+              </p>
+              <h3 className="text-xl font-display font-semibold text-foreground mt-6 mb-2">PLI, device parks, and Make-in-India economics</h3>
+              <p>
+                The Production Linked Incentive (PLI) scheme for medical devices targets cancer-care and radiotherapy
+                equipment, radiology and imaging, anaesthesia and cardiology devices, and implants — categories where
+                import substitution has the highest policy priority. Incentives apply to incremental sales for eligible
+                domestic manufacturers for a defined window, and are often combined with co-investment in one of India&apos;s
+                Medical Device Parks (for example Andhra Pradesh MedTech Zone / AMTZ, or parks in Telangana, Tamil Nadu, and
+                Himachal Pradesh) that offer shared testing, sterilisation, and component infrastructure. For international
+                OEMs, the commercial question is rarely &quot;manufacture or import&quot; in isolation: many pursue SKD/CKD
+                assembly or licensee manufacturing with an Indian partner to qualify for PLI tiers while retaining brand
+                control, especially in orthopaedics, stents, and imaging modalities where NPPA price caps have already
+                disrupted import-heavy pricing models.
+              </p>
+              <h3 className="text-xl font-display font-semibold text-foreground mt-6 mb-2">Public versus private hospital procurement</h3>
+              <p>
+                On the public side, procurement runs through Central Medical Services Society (CMSS) and state-level
+                medical services corporations, with Ayushman Bharat PM-JAY expanding the insured population and influencing
+                empanelled hospital device utilisation. Tender cycles can be price-aggressive — particularly for consumables
+                and devices subject to NPPA caps such as coronary stents and knee implants. On the private side, chains
+                including Apollo Hospitals, Fortis, Max Healthcare, Manipal, and Narayana Health adopt premium capital
+                equipment and robotics faster than the average district hospital, often at international price points with
+                less direct NPPA exposure. Diagnostics-led groups and standalone cath labs create a third channel where
+                high-throughput device categories (IVD analysers, cath-lab disposables, imaging upgrades) move on shorter
+                commercial cycles than all-India tenders. Manufacturers planning India entry should size each channel
+                separately: public volume is large but margin-compressed; private premium accounts justify earlier adoption
+                of novel technologies and can serve as reference sites before a tender-led scale-up.
+              </p>
+              <h3 className="text-xl font-display font-semibold text-foreground mt-6 mb-2">GCC and MENA expansion from an Indian manufacturing base</h3>
+              <p>
+                Indian manufacturers of disposables, IVD reagents, and commodity orthopaedic and dental products already
+                supply GCC procurement channels where Indian-origin goods have established tender histories. SFDA, MOHAP, and
+                GCC-wide registration still require separate dossiers — CDSCO approval does not substitute for Gulf
+                registration — but Indian firms with PLI-scale production and competitive unit economics are increasingly
+                pairing India manufacturing with Dubai or Saudi distribution hubs. BioNixus supports that expansion with
+                hospital procurement intelligence, distributor mapping, and primary research with biomedical engineers and
+                materials managers in the GCC; see our{' '}
+                <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">
+                  GCC medical devices market report
+                </Link>{' '}
+                for regional context.
+              </p>
+            </div>
+          </div>
+        </section>
 
         <section className="section-padding" id="related-intelligence">
           <div className="container-wide max-w-4xl mx-auto">
