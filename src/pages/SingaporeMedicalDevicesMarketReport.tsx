@@ -62,7 +62,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-11',
     mainEntityOfPage: 'https://www.bionixus.com/singapore-medical-devices-market-report',
   },
   {
@@ -77,7 +77,7 @@ const jsonLd = [
     countryName: "Singapore",
     marketSlug: "singapore",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-10-18",
+    modifiedDate: "2026-12-11",
   })
 ];
 
@@ -116,11 +116,57 @@ const SingaporeMedicalDevicesMarketReport = () => (
               <div><p className="text-3xl font-display font-bold text-primary">7.0%</p><p className="text-xs text-muted-foreground mt-1">CAGR 2026–2030</p></div>
             </div>
           </div>
-          <p className="text-muted-foreground leading-relaxed mb-4">Singapore is the premium medical device market and regional distribution hub for Southeast Asia — analogous to Dubai's role in the Middle East. Access Consortium membership, excellent logistics infrastructure, and a premium medical tourism sector make Singapore a critical strategic node for any Asia-Pacific device commercialisation strategy.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">Singapore is the premium medical device market and regional distribution hub for Southeast Asia — analogous to Dubai&apos;s role in the Middle East. Start from BioNixus&apos;s <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">healthcare market research hub</Link> for methods and multi-country coverage. Access Consortium membership, excellent logistics infrastructure, and a premium medical tourism sector make Singapore a critical strategic node for any Asia-Pacific device commercialisation strategy.</p>
           <p className="text-muted-foreground leading-relaxed">See also: <Link to="/singapore-ivd-market-access" className="text-primary hover:underline font-medium">Singapore IVD market access</Link>, the <Link to="/insights/top-market-research-companies-singapore-2026" className="text-primary hover:underline font-medium">top market research companies in Singapore 2026</Link> ranking, the <Link to="/singapore-healthcare-market-report" className="text-primary hover:underline font-medium">Singapore Healthcare Market Report</Link>, and the <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">GCC Medical Devices Market Report</Link>.</p>
         </div>
       </section>
               <MarketIntelligenceSections marketSlug="singapore" countryName="Singapore" variant="medical-devices" />
+
+        <section className="section-padding bg-cream-dark" id="asean-distribution-procurement">
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">
+              Singapore as an ASEAN Medical Device Hub — HSA, Logistics, and Procurement Channels
+            </h2>
+            <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <p>
+                Most global medtech groups treat Singapore as the regulatory and commercial anchor for Southeast Asia even
+                when end-patient volume sits in Indonesia, Vietnam, Thailand, or Malaysia. HSA registration establishes a
+                Singapore-listed label that can support abridged or work-shared filings through the Access Consortium (with
+                MHRA, TGA, Health Canada, and Swissmedic) and reduces duplicate dossier preparation when ASEAN subsidiaries
+                re-register under national rules. Class A declaration products can reach market quickly; Class B–D devices
+                still require conformity assessment and full product registration, with timelines shorter when major-market
+                approvals are already held. Manufacturers should not conflate &quot;Singapore approved&quot; with &quot;ASEAN
+                approved&quot; — each member state retains national listing requirements, but Singapore is often the first
+                filing in the sequence because of predictable review behaviour and English-language documentation norms.
+              </p>
+              <h3 className="text-xl font-display font-semibold text-foreground mt-6 mb-2">Distribution, free-trade zones, and re-export</h3>
+              <p>
+                Jurong Innovation District, Tuas Biomedical Park, and airport-adjacent bonded facilities support regional
+                warehousing, kitting, and cold-chain distribution for implants, IVD reagents, and high-value disposables.
+                Changi air freight connectivity matters for loaner sets, urgent implant replenishment, and clinical-trial
+                device movements. Singapore&apos;s network of bilateral and ASEAN trade agreements reduces landed cost for
+                re-export into neighbouring markets when importers structure ASEAN distribution from a Singapore entity.
+                Premium private hospitals — Mount Elizabeth, Gleneagles, Farrer Park, Raffles Medical — plus the National
+                Heart Centre and Singapore General Hospital anchor utilisation for robotics, structural heart, and advanced
+                imaging; medical tourists from Indonesia, Malaysia, Vietnam, and the Middle East sustain utilisation rates
+                above what the 5.9 million resident population alone would justify.
+              </p>
+              <h3 className="text-xl font-display font-semibold text-foreground mt-6 mb-2">Growth categories and GCC parallels</h3>
+              <p>
+                AI-assisted diagnostics, robotic surgery platforms, continuous glucose monitoring, proton and precision
+                oncology infrastructure, and aesthetic-energy devices are among the fastest commercialisation categories in
+                2026, aligned with MOH digital-health initiatives and private-hospital capital plans. Singapore-based
+                manufacturers and distributors increasingly seek GCC market access where per-capita healthcare spend, medical
+                tourism, and premium private hospitals mirror Singapore&apos;s commercial profile. BioNixus fields
+                comparable intelligence for Gulf SFDA and MOHAP pathways; compare our{' '}
+                <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">
+                  GCC medical devices market report
+                </Link>{' '}
+                when planning a Singapore-plus-GCC launch sequence.
+              </p>
+            </div>
+          </div>
+        </section>
 
         <section className="section-padding" id="related-intelligence">
           <div className="container-wide max-w-4xl mx-auto">
