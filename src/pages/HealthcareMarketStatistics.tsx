@@ -4,7 +4,12 @@ import { Link } from 'react-router-dom';
 import { SEOHead } from '@/components/seo/SEOHead';
 import { BreadcrumbNav } from '@/components/seo/BreadcrumbNav';
 import { buildBreadcrumbSchema } from '@/lib/seo/schemas';
-import { MARKET_STATISTICS, MARKET_STATISTICS_LAST_UPDATED, type MarketStat } from '@/data/healthcareMarketStatistics';
+import {
+  MARKET_STATISTICS,
+  MARKET_STATISTICS_FAQ,
+  MARKET_STATISTICS_LAST_UPDATED,
+  type MarketStat,
+} from '@/data/healthcareMarketStatistics';
 
 const breadcrumbItems = [
   { name: 'Home', href: '/' },
@@ -56,6 +61,15 @@ const jsonLd = [
     datePublished: '2026-07-22',
     dateModified: MARKET_STATISTICS_LAST_UPDATED,
     mainEntityOfPage: 'https://www.bionixus.com/healthcare-market-statistics',
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: MARKET_STATISTICS_FAQ.map((item) => ({
+      '@type': 'Question',
+      name: item.question,
+      acceptedAnswer: { '@type': 'Answer', text: item.answer },
+    })),
   },
 ];
 
@@ -128,6 +142,22 @@ const HealthcareMarketStatistics = () => {
                 </div>
               </section>
             ))}
+
+            <section className="mb-12" aria-labelledby="market-statistics-faq-heading">
+              <h2 id="market-statistics-faq-heading" className="text-2xl font-display font-semibold text-foreground mb-4">
+                Frequently asked questions (sources and usage)
+              </h2>
+              <div className="space-y-3">
+                {MARKET_STATISTICS_FAQ.map((item) => (
+                  <details key={item.question} className="rounded-xl border border-border bg-card px-5 py-4">
+                    <summary className="cursor-pointer font-display font-semibold text-foreground list-none [&::-webkit-details-marker]:hidden">
+                      {item.question}
+                    </summary>
+                    <p className="mt-3 text-muted-foreground leading-relaxed text-sm">{item.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </section>
 
             <div className="mt-4 p-6 rounded-xl border border-border bg-muted/20">
               <h2 className="text-xl font-display font-semibold text-foreground mb-3">Methodology</h2>

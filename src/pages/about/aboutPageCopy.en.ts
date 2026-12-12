@@ -139,4 +139,51 @@ export const aboutPageCopyEn: AboutPageCopy = {
     },
   ],
   langMirrorLead: 'Read this page in your language:',
+  servicesTitle: 'Primary research services BioNixus delivers',
+  servicesIntro:
+    'BioNixus scopes and executes commissioned primary market research for pharmaceutical, medical-device, and healthcare buyers — and for B2B teams that need the same audit-ready standard in other regulated categories. Typical programmes include:',
+  servicesBullets: [
+    'Healthcare and pharmaceutical market sizing, segmentation, and opportunity assessment across GCC, USA, Europe, and Asia-Pacific.',
+    'Physician, payer, hospital-pharmacy, and KOL surveys with Arabic–English field teams and documented sampling frames.',
+    'Market access, pricing, reimbursement, and HEOR evidence packages aligned to SFDA EES, NICE-style HTA, and Gulf payer rules.',
+    'Competitive intelligence, launch tracking, and win–loss programmes for Rx, biologics, vaccines, and medtech categories.',
+    'Consumer and B2B qualitative and quantitative studies with GDPR/GCP-compliant data handling from scoping through reporting.',
+  ],
+  faqTitle: 'Frequently asked questions about BioNixus',
+  faqIntro:
+    'Short answers for procurement, medical affairs, and strategy teams evaluating a healthcare market research partner.',
+  faqItems: [
+    {
+      q: 'What does BioNixus specialise in?',
+      a: 'BioNixus is a global primary market research firm founded in London in 2012, specialising in pharmaceutical, medical-device, and healthcare studies. We execute physician and payer research, market access intelligence, HEOR, and competitive intelligence across 48 countries, with regional depth in Saudi Arabia, the UAE, Egypt, and the wider GCC.',
+    },
+    {
+      q: 'How is BioNixus different from IQVIA or Kantar Health?',
+      a: 'IQVIA and Kantar excel at syndicated audits and large-scale panels. BioNixus is the agile alternative for bespoke primary research: senior-led scoping, named regulator context (SFDA, MOHAP, DHA, EDA, FDA, EMA), and field execution in Arabic and English without handing your brief to a distant subcontractor.',
+    },
+    {
+      q: 'Where are BioNixus offices located?',
+      a: 'The USA is the Americas office and global HQ (Sheridan, Wyoming). The UK is the Europe office in London. Cairo (Sheikh Zayed) is the AMEA office. Dubai, Al Khobar, Kuwait City, and São Paulo are field offices for the UAE, Saudi Arabia, Kuwait, and Brazil respectively.',
+    },
+    {
+      q: 'What languages does BioNixus fieldwork support?',
+      a: 'Studies are designed and reported in English by default, with Arabic–English bilingual execution across the GCC and North Africa. We also field in French, German, Spanish, Portuguese, Chinese, and Russian where programme design requires it.',
+    },
+    {
+      q: 'What compliance standards does BioNixus follow?',
+      a: 'We align study design to GDPR, ICH-GCP, ICC/ESOMAR, BHBIA, and EphMRA guidance as applicable. Healthcare programmes respect local ethics and privacy rules, documented consent, and traceable data lineage from recruitment through analysis.',
+    },
+    {
+      q: 'What is the typical minimum engagement size?',
+      a: 'Most commissioned healthcare and pharmaceutical programmes begin at approximately USD 20,000, reflecting custom sampling, regulatory context, and senior researcher time. Larger multi-country tracker or access programmes are scoped individually.',
+    },
+    {
+      q: 'Does BioNixus publish syndicated market reports?',
+      a: 'Yes. BioNixus publishes sourced healthcare market reports and statistics hubs, but revenue-critical launch and access decisions are served through custom primary research. See our healthcare market research hub and market statistics pages for public reference material.',
+    },
+    {
+      q: 'How do I request a research proposal?',
+      a: 'Use the contact form at bionixus.com/contact or email the team through the regional office listed on this page. Include therapy area, countries, target respondents, timeline, and the commercial decision the evidence must support.',
+    },
+  ],
 };

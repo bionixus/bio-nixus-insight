@@ -18,7 +18,7 @@ export const qatarGeneralEn: CountryListicleConfig = {
   ogLocale: 'en_QA',
   inLanguage: 'en',
   datePublished: '2026-06-11',
-  dateModified: '2026-09-28',
+  dateModified: '2026-12-12',
   badge: '2026 Industry Guide',
   h1: 'Best Market Research Companies in Qatar (2026 Guide)',
   heroIntro:
@@ -38,6 +38,7 @@ export const qatarGeneralEn: CountryListicleConfig = {
     'Qatar is one of the wealthiest nations per capita in the world, with a GDP exceeding $220 billion and a population of approximately 3 million — of which roughly 85% are expatriates. The country\'s Qatar National Vision 2030 (QNV 2030) is driving economic diversification, healthcare investment, and consumer market growth that creates significant demand for rigorous market research.',
     'The pharmaceutical market in Qatar is valued at approximately $1.2 billion and growing steadily, supported by the Supreme Council of Health\'s (SCH/MoPH) national health strategy and significant investment in Hamad Medical Corporation (HMC) and Sidra Medicine. Research buyers in Qatar need partners familiar with the Ministry of Public Health (MoPH) regulatory framework and the Qatar Pharmaceutical Manufacturing Company landscape.',
     'For consumer research, Qatar\'s highly international demographic profile — with expatriate communities from South Asia, MENA, and the West — requires sophisticated multilingual sampling and demographic segmentation. Luxury, FMCG, financial services, and digital economy research are all growing categories. The right market research partner must combine global methodology standards with local Qatar execution capability and Arabic-English bilingual delivery.',
+    'Public procurement is concentrated in Hamad Medical Corporation, Primary Health Care Corporation, and Sidra Medicine, while MoPH circulars set the regulatory frame for pharmaceutical and device studies. A Qatar brief that only cites syndicated GCC averages — without naming those buyers and the Qatari nationality mix in the sample — will not survive a governance review.',
   ],
   profilesTitle: '5 Market Research Companies in Qatar (2026)',
   firms: [
