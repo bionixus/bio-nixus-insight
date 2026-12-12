@@ -119,7 +119,21 @@ const About = () => {
     [copy.breadcrumbAbout, copy.breadcrumbHome, aboutPath, homePath],
   );
 
-  const jsonLd = useMemo(() => [buildBreadcrumbSchema(breadcrumbItems)], [breadcrumbItems]);
+  const jsonLd = useMemo(() => {
+    const schemas: Record<string, unknown>[] = [buildBreadcrumbSchema(breadcrumbItems)];
+    if (copy.faqItems?.length) {
+      schemas.push({
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: copy.faqItems.map((item) => ({
+          '@type': 'Question',
+          name: item.q,
+          acceptedAnswer: { '@type': 'Answer', text: item.a },
+        })),
+      });
+    }
+    return schemas;
+  }, [breadcrumbItems, copy.faqItems]);
   const canonicalUrl = getCanonicalUrl(aboutPath);
 
   return (
@@ -336,6 +350,55 @@ const About = () => {
             </div>
           </div>
         </section>
+
+        {copy.servicesTitle && copy.servicesBullets?.length ? (
+          <section className="section-padding py-16 bg-cream-dark">
+            <div className="container-wide max-w-5xl mx-auto">
+              <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-4">{copy.servicesTitle}</h2>
+              <p className="text-muted-foreground leading-relaxed mb-6 max-w-3xl">{copy.servicesIntro}</p>
+              <ul className="list-disc pl-6 space-y-3 text-muted-foreground leading-relaxed max-w-3xl">
+                {copy.servicesBullets.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+              <p className="mt-8 text-sm text-muted-foreground">
+                <Link to="/healthcare-market-research" className="text-primary font-medium hover:underline">
+                  Healthcare market research hub
+                </Link>
+                {' · '}
+                <Link to="/insights/top-global-healthcare-market-research-companies-2026" className="text-primary font-medium hover:underline">
+                  Global healthcare research firms guide
+                </Link>
+                {' · '}
+                <Link to="/iqvia-alternative" className="text-primary font-medium hover:underline">
+                  IQVIA alternatives for primary research
+                </Link>
+              </p>
+            </div>
+          </section>
+        ) : null}
+
+        {copy.faqTitle && copy.faqItems?.length ? (
+          <section className="section-padding py-16">
+            <div className="container-wide max-w-3xl mx-auto">
+              <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-3">{copy.faqTitle}</h2>
+              {copy.faqIntro ? <p className="text-muted-foreground mb-8 leading-relaxed">{copy.faqIntro}</p> : null}
+              <div className="space-y-3">
+                {copy.faqItems.map((item) => (
+                  <details
+                    key={item.q}
+                    className="group rounded-xl border border-border bg-card px-5 py-4 open:shadow-sm"
+                  >
+                    <summary className="cursor-pointer font-display font-semibold text-foreground list-none [&::-webkit-details-marker]:hidden">
+                      {item.q}
+                    </summary>
+                    <p className="mt-3 text-muted-foreground leading-relaxed">{item.a}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          </section>
+        ) : null}
 
         <CTASection variant="research-proposal" />
       </main>

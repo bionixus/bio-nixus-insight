@@ -89,6 +89,14 @@ export interface AboutPageCopy {
   presenceIntro: string;
   offices: AboutOffice[];
   langMirrorLead: string;
+  /** Optional English-first FAQ block for E-E-A-T and thin-page depth on /about. */
+  faqTitle?: string;
+  faqIntro?: string;
+  faqItems?: { q: string; a: string }[];
+  /** Optional services summary for AI/search cite-friendly depth. */
+  servicesTitle?: string;
+  servicesIntro?: string;
+  servicesBullets?: string[];
 }
 
 export type AboutPageCopyMap = Record<Language, AboutPageCopy>;
