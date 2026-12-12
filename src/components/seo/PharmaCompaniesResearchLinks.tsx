@@ -97,6 +97,7 @@ export function PharmaCompaniesResearchLinks({ country, industry = 'pharmaceutic
   const links: Array<{ to: string; label: string }> =
     industry === 'medical device'
       ? [
+          { to: '/healthcare-market-research', label: 'Healthcare market research company' },
           ...(target.devicesReport
             ? [{ to: target.devicesReport, label: `${target.label.replace(/^the /, '')} medical devices market report` }]
             : []),
@@ -110,6 +111,7 @@ export function PharmaCompaniesResearchLinks({ country, industry = 'pharmaceutic
           { to: '/iqvia-alternative', label: 'Custom research alongside IQVIA data' },
         ]
       : [
+          { to: '/healthcare-market-research', label: 'Healthcare market research company' },
           ...(target.companiesGuide ? [target.companiesGuide] : []),
           ...(target.pharmaResearch
             ? [{ to: target.pharmaResearch, label: `Pharmaceutical market research in ${target.label}` }]

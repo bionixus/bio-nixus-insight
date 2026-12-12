@@ -123,7 +123,48 @@ async function main() {
     process.exit(1);
   }
 
+  const hubInbound = countHealthcareHubInbound(srcDir, path.join(root, 'public', 'conf'));
+  console.log(
+    `[audit-internal-links] ${hubInbound} healthcare pages link to /healthcare-market-research (target ≥150).`,
+  );
+  if (hubInbound < 150) {
+    console.error(
+      `[audit-internal-links] FAIL — hub inbound is ${hubInbound}, under the 150 healthcare-page target.`,
+    );
+    process.exit(1);
+  }
+
   console.log('[audit-internal-links] OK — every internal link target resolves to a route.');
+}
+
+const HUB_LINK = /(?:\b(?:to|href)\s*=\s*["']\/healthcare-market-research["']|\b(?:to|href)\s*=\s*\{["'`]\/healthcare-market-research["'`]\}|\]\(\/healthcare-market-research\)|\b(?:to|href)\s*:\s*["']\/healthcare-market-research["']|href=\\"\/healthcare-market-research\\")/;
+const NON_HEALTHCARE_PAGE = /(?:bank|fmcg|hotel|construction|cosmetic|logistic|automotive|food-beverage|manufactur|telecom)s?-/i;
+
+function countHealthcareHubInbound(srcDir, confDir) {
+  const pages = new Set();
+  const walkPages = (dir) => {
+    if (!fs.existsSync(dir)) return;
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walkPages(full);
+      else if (/\.tsx$/.test(entry.name) && !/\.(test|spec)\./.test(entry.name)) {
+        const rel = path.relative(srcDir, full);
+        if (rel === path.join('pages', 'healthcare-research', 'HubPage.tsx')) continue;
+        if (NON_HEALTHCARE_PAGE.test(rel)) continue;
+        const text = fs.readFileSync(full, 'utf8');
+        if (HUB_LINK.test(text)) pages.add(rel);
+      }
+    }
+  };
+  walkPages(path.join(srcDir, 'pages'));
+  if (fs.existsSync(confDir)) {
+    for (const name of fs.readdirSync(confDir)) {
+      if (!name.endsWith('.html') || NON_HEALTHCARE_PAGE.test(name)) continue;
+      const text = fs.readFileSync(path.join(confDir, name), 'utf8');
+      if (HUB_LINK.test(text)) pages.add(`conf/${name}`);
+    }
+  }
+  return pages.size;
 }
 
 await main();

@@ -151,6 +151,10 @@ const SaudiArabiaHealthcareMarketReport = () => {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               For deeper intelligence, see:{' '}
+              <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">
+                healthcare market research hub
+              </Link>
+              {', '}
               <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">
                 GCC Pharmaceutical Market Report 2026
               </Link>

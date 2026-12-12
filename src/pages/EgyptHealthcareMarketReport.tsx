@@ -156,7 +156,11 @@ const EgyptHealthcareMarketReport = () => {
               <Link to="/egypt-pharmaceutical-market-research" className="text-primary hover:underline font-medium">
                 healthcare market research company in Egypt
               </Link>{' '}
-              page and{' '}
+              page, the{' '}
+              <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">
+                healthcare market research hub
+              </Link>
+              , and{' '}
               <Link to="/market-research-egypt" className="text-primary hover:underline font-medium">
                 market research Egypt
               </Link>{' '}

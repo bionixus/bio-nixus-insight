@@ -613,6 +613,10 @@ export default function TopHealthcareMarketResearchCompaniesAbuDhabi2026() {
                 and{' '}
                 <Link to="/uae-market-access-research" className="text-primary hover:underline">
                   UAE market access research
+                </Link>
+                , and the{' '}
+                <Link to="/healthcare-market-research" className="text-primary hover:underline">
+                  healthcare market research hub
                 </Link>{' '}
                 for methodology details.
               </p>

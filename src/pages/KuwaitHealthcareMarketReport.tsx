@@ -185,6 +185,10 @@ const KuwaitHealthcareMarketReport = () => {
             </p>
             <p className="text-muted-foreground leading-relaxed">
               See also:{' '}
+              <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">
+                healthcare market research hub
+              </Link>
+              {', '}
               <Link to="/kuwait-market-access-research" className="text-primary hover:underline font-medium">
                 Kuwait Market Access Research
               </Link>

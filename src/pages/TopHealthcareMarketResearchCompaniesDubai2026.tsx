@@ -660,6 +660,10 @@ export default function TopHealthcareMarketResearchCompaniesDubai2026() {
                 <Link to="/insights/top-healthcare-market-research-companies-mena-2026" className="text-primary hover:underline">
                   MENA healthcare market research companies
                 </Link>
+                , and the{' '}
+                <Link to="/healthcare-market-research" className="text-primary hover:underline">
+                  healthcare market research hub
+                </Link>
                 .
               </p>
             </div>

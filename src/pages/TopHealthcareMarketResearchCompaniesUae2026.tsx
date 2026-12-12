@@ -606,6 +606,10 @@ export default function TopHealthcareMarketResearchCompaniesUae2026() {
                 <Link to="/healthcare-market-research/uae" className="text-primary hover:underline">
                   UAE healthcare market research overview
                 </Link>{' '}
+                and the{' '}
+                <Link to="/healthcare-market-research" className="text-primary hover:underline">
+                  healthcare market research hub
+                </Link>{' '}
                 for methodology details.
               </p>
               <ListicleIqviaBridge countryLabel="the UAE" />

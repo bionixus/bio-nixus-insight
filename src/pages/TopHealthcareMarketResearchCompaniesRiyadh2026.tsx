@@ -445,6 +445,10 @@ export default function TopHealthcareMarketResearchCompaniesRiyadh2026() {
                 and{' '}
                 <Link to="/sfda-market-access-strategy-saudi-arabia" className="text-primary hover:underline">
                   SFDA market access strategy guide
+                </Link>
+                , and the{' '}
+                <Link to="/healthcare-market-research" className="text-primary hover:underline">
+                  healthcare market research hub
                 </Link>.
               </p>
             </div>
