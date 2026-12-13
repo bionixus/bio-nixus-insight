@@ -914,9 +914,10 @@
                 transform 1.1s cubic-bezier(0.16, 1, 0.3, 1);
   }
 
-  /* LCP: paint hero headings/images before scroll-reveal JS runs (PageSpeed mobile). */
+  /* LCP: paint hero headings and the lead before scroll-reveal JS runs (PageSpeed mobile). */
   .sr-lcp,
   [data-report-hero] h1,
+  [data-report-hero] .text-base,
   [data-report-hero] img,
   [data-report-hero] figure,
   [data-hero-lcp] h1,

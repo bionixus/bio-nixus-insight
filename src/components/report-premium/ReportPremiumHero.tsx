@@ -111,7 +111,7 @@ export function ReportPremiumHero({
               {title}
             </h1>
 
-            <div className="text-base md:text-lg text-white/78 leading-relaxed mb-6 sr sr-up [&_a]:text-[#E8C56A] [&_a]:underline">
+            <div className="text-base md:text-lg text-white/78 leading-relaxed mb-6 sr-lcp [&_a]:text-[#E8C56A] [&_a]:underline">
               {description}
             </div>
 

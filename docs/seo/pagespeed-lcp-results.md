@@ -64,3 +64,15 @@ Follow-up shipped:
 **Targets:** typical SSR routes LCP &lt; 4.0s; maintain `/about` ~2.8s or better.
 
 Compare JSON `categories.performance.score` and `audits['largest-contentful-paint'].numericValue` against the CSV baseline above.
+
+## Money URLs, mobile lab, 13 December 2026
+
+Lighthouse mobile, simulated throttling, production `www.bionixus.com` before the lead-paint fix. Budget is LCP under 2.5s and CLS under 0.1.
+
+| URL | LCP | CLS | LCP element |
+|-----|-----|-----|-------------|
+| `/healthcare-market-research` | 13.4s | 0.001 | Hero lead paragraph. Time to first byte 39ms, element render delay 2,452ms. The lead sat in `.sr` (`opacity: 0`) until scroll-reveal JS. |
+| `/pharmaceutical-companies-egypt` | 1.1s | 0 | Directory hero lead. Already inside the budget. |
+| `/iqvia-alternative` | 1.7s | 0.001 | Static answer block. Already inside the budget. |
+
+The hub lead is no longer a scroll-reveal target. `ReportPremiumHero` marks that block `sr-lcp`, and the critical CSS plus `index.css` keep `[data-report-hero] .text-base` painted before JavaScript. Local production replay of the hub: LCP 1.1s, CLS 0.001, element render delay 251ms. Same paragraph. Egypt and the IQVIA page were left unchanged.
