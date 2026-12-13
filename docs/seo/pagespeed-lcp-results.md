@@ -75,4 +75,4 @@ Lighthouse mobile, simulated throttling, production `www.bionixus.com` before th
 | `/pharmaceutical-companies-egypt` | 1.1s | 0 | Directory hero lead. Already inside the budget. |
 | `/iqvia-alternative` | 1.7s | 0.001 | Static answer block. Already inside the budget. |
 
-The hub lead is no longer a scroll-reveal target. `ReportPremiumHero` marks that block `sr-lcp`, and the critical CSS plus `index.css` keep `[data-report-hero] .text-base` painted before JavaScript. Local production replay of the hub: LCP 1.1s, CLS 0.001, element render delay 251ms. Same paragraph. Egypt and the IQVIA page were left unchanged.
+The hub lead is no longer a scroll-reveal target. `ReportPremiumHero` marks that block `sr-lcp`, and the critical CSS plus `index.css` keep `[data-report-hero] .text-base` painted before JavaScript. Production replay after deploy (`x-vercel-cache: MISS`): LCP 1.3s, CLS 0, element render delay 263ms. Same paragraph. Egypt and the IQVIA page were left unchanged.
