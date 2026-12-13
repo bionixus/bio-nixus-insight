@@ -1937,7 +1937,7 @@ export default function TherapyPage() {
               <p>
                 BioNixus maps those dynamics with mixed quant and qual modules across Riyadh, Jeddah, Dammam, Abu Dhabi,
                 Dubai, and other priority cells — comparable cores for regional governance, local modules for tender and
-                formulary realism. Pair this guide with{' '}
+                formulary realism.                 Pair this guide with{' '}
                 <Link to="/gcc-pharmaceutical-market-research" className="text-primary underline">
                   GCC pharmaceutical market research
                 </Link>
@@ -1945,11 +1945,23 @@ export default function TherapyPage() {
                 <Link to="/market-reports/saudi-arabia-biosimilars-market-report" className="text-primary underline">
                   Saudi Arabia biosimilars market report
                 </Link>
+                , the{' '}
+                <Link to="/market-reports/gcc-biosimilars-market-report" className="text-primary underline">
+                  GCC biosimilars market report
+                </Link>
                 , and{' '}
                 <Link to="/healthcare-market-research/therapy/biologics" className="text-primary underline">
                   biologics market research
                 </Link>{' '}
                 when portfolios span originator defense and biosimilar launch in the same region.
+              </p>
+              <p>
+                Teams tracking the{' '}
+                <strong className="font-medium text-foreground">GCC biologics market</strong> need research that
+                reconciles SFDA registration, EES-informed hospital access, NUPCO and parallel tender calendars, and
+                pharmacist-led substitution — not syndicated volume alone. BioNixus fieldwork isolates which gate erodes
+                originator share after approval so medical and access investments land before tender awards reset price
+                expectations across the Gulf.
               </p>
             </div>
           </ReportPremiumSection>

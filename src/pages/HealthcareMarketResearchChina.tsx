@@ -48,9 +48,37 @@ const faqItems = [
     answer:
       'Yes. Chinese modules can run with comparable cells in Japan, South Korea, Singapore, Australia, and global markets — using consistent instruments. This enables global portfolio committees managing Asia-Pacific launch sequencing and NHSA-to-PMDA-to-HIRA payer benchmarking from one research partner.',
   },
+  {
+    question: 'How does DRG payment reform affect China healthcare market research design?',
+    answer:
+      'National DRG (Diagnosis-Related Group) roll-out shifts hospital margin pressure from revenue maximisation toward cost-contained pathways, changing which drugs and devices receive pharmacy committee attention after NRDL listing. BioNixus designs DRG-aware modules that capture physician prescribing under bundled payment, procurement committee scoring, and VBP-exposed category spillovers — so forecasts do not assume NRDL inclusion automatically converts to hospital use.',
+  },
+  {
+    question: 'When should China affiliates brief BioNixus versus global syndicated data vendors?',
+    answer:
+      'Brief BioNixus when decisions hinge on Tier 3A hospital formulary behaviour, NHSA negotiation narratives, provincial PRLS gaps, or VBP round timing that aggregate sales dashboards cannot explain. Syndicated sources answer national share; primary research answers which oncology centre switches to the VBP-awarded biosimilar, which Shanghai payer economist blocks your pharmacoeconomic story, and how KOL networks differ across Beijing, Guangdong, and Sichuan cells.',
+  },
 ];
 
 const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: 'Healthcare & Pharmaceutical Market Research in China',
+    description:
+      'China healthcare market research: Tier 3A hospital HCP surveys, NHSA NRDL payer studies, VBP procurement intelligence, and PIPL-compliant patient research.',
+    url: 'https://www.bionixus.com/healthcare-market-research-china',
+    image: 'https://www.bionixus.com/og-image.png',
+    datePublished: '2026-08-01',
+    dateModified: '2026-12-13',
+    author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
+    publisher: {
+      '@type': 'Organization',
+      name: 'BioNixus',
+      url: 'https://www.bionixus.com',
+      logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' },
+    },
+  },
   {
     '@context': 'https://schema.org',
     '@type': 'Service',

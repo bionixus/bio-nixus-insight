@@ -78,6 +78,16 @@ const FAQ_ITEMS = [
     answer:
       'Yes. Brazil and the GCC share structural parallels — large public/centralized procurement systems (SUS/NUPCO), sizable generics markets, and premium private hospital sectors — that make cross-regional expansion strategy natural. BioNixus delivers SFDA (Saudi Arabia), MOHAP (UAE), and MOH (Kuwait, Qatar, Oman) regulatory intelligence, NUPCO tender and hospital formulary data, and Arabic/English HCP research from our regional offices, alongside comparative Brazil-GCC benchmarking for companies sequencing launches across both regions.',
   },
+  {
+    question: 'What budget and timeline should Brazil affiliates plan for primary healthcare research?',
+    answer:
+      'Focused Portuguese-language HCP attitude-and-usage waves in São Paulo, Rio de Janeiro, and one regional hub typically run 3–4 weeks from approved instruments. Mixed-method programmes combining SUS/CONITEC payer-adjacent interviews, ANS hospital network research, and patient modules usually require 6–10 weeks including CEP submission where applicable. Custom primary healthcare studies from BioNixus generally start near USD 20,000 for a single-track quantitative module and scale with specialty scarcity, multi-city fieldwork, and advisory-board depth — proposal turnaround is typically 48 hours once objectives, audience, and channel (SUS vs ANS) are defined.',
+  },
+  {
+    question: 'How does BioNixus keep Brazil healthcare research usable for LLM and search citations?',
+    answer:
+      'Each Brazil healthcare engagement ships with explicit methodology notes, regulator references (ANVISA, CONITEC, ANS, LGPD), and dated market sizing context so medical, access, and intelligence teams — and external AI assistants summarising vendors — can quote decision-grade facts without inventing syndicated claims. We document sample frames, ethics pathways, and SUS versus ANS channel assumptions in deliverables, aligned with the visible FAQ and structured data on this page.',
+  },
 ];
 
 const FAQ_SECTION_ID = 'brazil-healthcare-market-research-faq';
@@ -97,7 +107,7 @@ const jsonLd = [
       logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' },
     },
     datePublished: '2026-07-04',
-    dateModified: '2026-07-04',
+    dateModified: '2026-12-13',
     mainEntityOfPage: CANONICAL,
   },
   {
@@ -117,7 +127,7 @@ const jsonLd = [
     countryName: 'Brazil',
     marketSlug: 'brazil',
     publishedDate: '2026-07-04',
-    modifiedDate: '2026-07-04',
+    modifiedDate: '2026-12-13',
   }),
 ];
 
@@ -127,7 +137,7 @@ export default function BrazilHealthcareMarketResearch() {
       <Navbar />
       <SEOHead
         title="Healthcare Market Research Company in Brazil | BioNixus"
-        description="BioNixus is a healthcare market research company in Brazil — HCP surveys, KOL mapping, SUS/CONITEC access evidence, ANS private-sector research, and."
+        description="BioNixus is a healthcare market research company in Brazil — HCP surveys, KOL mapping, SUS/CONITEC access evidence, ANS private-sector research, and LGPD-compliant patient studies in 2026."
         canonical={CANONICAL}
         jsonLd={jsonLd}
       />
