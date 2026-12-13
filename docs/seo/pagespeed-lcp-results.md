@@ -76,3 +76,9 @@ Lighthouse mobile, simulated throttling, production `www.bionixus.com` before th
 | `/iqvia-alternative` | 1.7s | 0.001 | Static answer block. Already inside the budget. |
 
 The hub lead is no longer a scroll-reveal target. `ReportPremiumHero` marks that block `sr-lcp`, and the critical CSS plus `index.css` keep `[data-report-hero] .text-base` painted before JavaScript. Production replay after deploy (`x-vercel-cache: MISS`): LCP 1.3s, CLS 0, element render delay 263ms. Same paragraph. Egypt and the IQVIA page were left unchanged.
+
+## Hub main thread, 13 December 2026
+
+The same mobile run that measured the live hub at 1.3s LCP also recorded **1,480ms** total blocking time. The entry bundle was 5,471 kB (1,347 kB gzip) because `buildCompanyDirectoryRoutes` imported every directory page, including company lists and prose, into the shell that hydrates every URL.
+
+The route table is now path-only (`src/data/companyDirectories/routePaths.ts`). Page copy loads with the lazy directory chunk. Entry bundle after the split: 2,893 kB (661 kB gzip). Local production replay of the hub: LCP 1.5s, CLS 0, total blocking time 550ms. `scripts/verify-company-directories.mjs` fails if the path list drifts from the registry.

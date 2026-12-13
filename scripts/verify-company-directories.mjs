@@ -43,6 +43,7 @@ await build({
   stdin: {
     contents: `
       export * from '@/data/companyDirectories';
+      export { DIRECTORY_PAGE_ROUTE_PATHS, DIRECTORY_HUB_ROUTE_PATHS } from '@/data/companyDirectories/routePaths';
       export { buildPharmaCompaniesFaqLd, buildDirectoryItemListLd } from '@/components/seo/pharmaCompaniesSeo';
     `,
     resolveDir: root,
@@ -63,6 +64,8 @@ const {
   ADAPTED_INDUSTRY_DIRECTORIES,
   COMPANY_DIRECTORY_HUBS,
   LEGACY_DIRECTORIES,
+  DIRECTORY_PAGE_ROUTE_PATHS,
+  DIRECTORY_HUB_ROUTE_PATHS,
   buildPharmaCompaniesFaqLd,
   buildDirectoryItemListLd,
 } = mod;
@@ -261,6 +264,17 @@ for (const h of COMPANY_DIRECTORY_HUBS) {
   if (!h.faq || h.faq.length < 3) fail(h.path, 'hub needs >= 3 FAQs');
   if (h.kind === 'country' && !h.countrySlug) fail(h.path, 'country hub missing countrySlug');
   if (h.kind === 'entity' && !h.entity) fail(h.path, 'entity hub missing entity');
+}
+
+// The client route table is path-only so directory copy stays out of the entry
+// bundle. It must match the pages and hubs this gate just loaded.
+const templatePaths = [...ADAPTED_INDUSTRY_DIRECTORIES, ...COMPANY_DIRECTORIES].map((d) => d.path);
+if (templatePaths.join('\n') !== [...DIRECTORY_PAGE_ROUTE_PATHS].join('\n')) {
+  fail('(route table)', 'DIRECTORY_PAGE_ROUTE_PATHS drifted from TEMPLATE_DIRECTORIES');
+}
+const hubPathList = COMPANY_DIRECTORY_HUBS.map((h) => h.path);
+if (hubPathList.join('\n') !== [...DIRECTORY_HUB_ROUTE_PATHS].join('\n')) {
+  fail('(route table)', 'DIRECTORY_HUB_ROUTE_PATHS drifted from COMPANY_DIRECTORY_HUBS');
 }
 
 // Every registry spoke's hubs must exist when referenced.
