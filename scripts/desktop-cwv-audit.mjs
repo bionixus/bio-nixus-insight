@@ -61,11 +61,23 @@ function extract(html, re) {
   return m ? m[1].trim() : null;
 }
 
+/** SERP length is the decoded text, not the HTML attribute source (`&amp;` is one character). */
+function decodeEntities(value) {
+  return value
+    .replace(/&amp;/g, '&')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;|&apos;/g, "'")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCodePoint(parseInt(n, 16)));
+}
+
 function auditHtml(html) {
-  const title = extract(html, /<title[^>]*>([^<]*)<\/title>/i);
+  const title = decodeEntities(extract(html, /<title[^>]*>([^<]*)<\/title>/i) || '');
   // Attribute order varies (react-helmet injects data-rh) — match order-agnostically.
   const metaDescTag = (html.match(/<meta\b[^>]*name="description"[^>]*>/i) || [null])[0];
-  const metaDesc = metaDescTag ? extract(metaDescTag, /content="([^"]*)"/i) : null;
+  const metaDesc = metaDescTag ? decodeEntities(extract(metaDescTag, /content="([^"]*)"/i) || '') : null;
   const canonicalTag = (html.match(/<link\b[^>]*rel="canonical"[^>]*>/i) || [null])[0];
   const canonical = canonicalTag ? extract(canonicalTag, /href="([^"]*)"/i) : null;
   const h1Count = (html.match(/<h1[\s>]/gi) || []).length;

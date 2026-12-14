@@ -82,3 +82,15 @@ The hub lead is no longer a scroll-reveal target. `ReportPremiumHero` marks that
 The same mobile run that measured the live hub at 1.3s LCP also recorded **1,480ms** total blocking time. The entry bundle was 5,471 kB (1,347 kB gzip) because `buildCompanyDirectoryRoutes` imported every directory page, including company lists and prose, into the shell that hydrates every URL.
 
 The route table is now path-only (`src/data/companyDirectories/routePaths.ts`). Page copy loads with the lazy directory chunk. Entry bundle after the split: 2,893 kB (661 kB gzip), down from 5,471 kB (1,347 kB gzip). Local replay of the hub: LCP 1.5s, CLS 0, total blocking time 550ms. Two live mobile runs after deploy: LCP 1.3s both times, layout shift 0 and 0.001, total blocking time 1,190ms and 1,340ms (the pre-split live run was 1,480ms). `scripts/verify-company-directories.mjs` fails if the path list drifts from the registry.
+
+## Money URLs, desktop lab, 14 December 2026
+
+Lighthouse desktop preset, production `www.bionixus.com`. Budget is LCP under 2.5s and CLS under 0.1. No page change followed this run.
+
+| URL | LCP | CLS | Total blocking time | Score |
+|-----|-----|-----|---------------------|-------|
+| `/healthcare-market-research` | 0.4s | 0 | 40ms | 1.00 |
+| `/pharmaceutical-companies-egypt` | 0.3s | 0 | 50ms | 1.00 |
+| `/iqvia-alternative` | 0.5s | 0.002 | 0ms | 1.00 |
+
+`npm run audit:desktop` on the top 20 impression URLs found one static flag: `/gcc-pharmaceutical-market-research` meta length 174. That count included two `&amp;` sequences. The description Google shows is 166 characters, under the script’s 170 cutoff. The audit now measures the decoded text. Titles were not edited.
