@@ -58,6 +58,21 @@ const faqItems = [
     answer:
       'Yes. US modules can run with comparable cells in the UK, EU5 (Germany, France, Italy, Spain), Brazil, Saudi Arabia, and UAE — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How much does healthcare market research cost in the USA?',
+    answer:
+      'Custom US healthcare market research typically ranges from $10,000 to $60,000 per project depending on sample size, IRB requirements, payer interview depth, and whether recruitment targets scarce AMC specialists. PBM and Medicare-focused access modules cost more than a single-metropolitan HCP attitude wave; BioNixus scopes to one decision gate so budgets map to an actionable readout rather than a generic tracker.',
+  },
+  {
+    question: 'When should US teams commission primary research instead of syndicated data alone?',
+    answer:
+      'Syndicated prescription and claims feeds answer national share and trend questions. Commission primary research when a PBM medical director blocks prior authorization, an IDN P&T committee delists your brand, or a launch committee needs message testing at named accounts. BioNixus is built for those decision moments — IRB-compliant HCP work, paired physician–payer qual, and account-level competitive intelligence that dashboards rarely explain.',
+  },
+  {
+    question: 'Which US cities and regions does BioNixus cover in healthcare fieldwork?',
+    answer:
+      'BioNixus fields HCP and payer research nationally with strong depth in Northeast academic corridors, Texas and Southeast IDN networks, Midwest community oncology, and West Coast biotech prescriber pools. Samples are weighted or stratified when a launch decision is regional — for example, Medicare Advantage-heavy markets versus commercial PBM-dominated states — rather than treating national averages as actionable for every affiliate.',
+  },
 ];
 
 const jsonLd = [
