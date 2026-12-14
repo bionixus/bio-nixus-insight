@@ -122,6 +122,35 @@ const BrazilHealthcareMarketReport = () => (
       </section>
               <MarketIntelligenceSections marketSlug="brazil" countryName="Brazil" variant="healthcare" />
 
+        <section className="section-padding" id="sus-ans-access">
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">
+              SUS, CONITEC, and ANS private-channel access 2026
+            </h2>
+            <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <p>
+                ANVISA approval opens the technical door; commercial outcomes split across SUS incorporation via CONITEC
+                HTA (with CMED-regulated prices for incorporated medicines) and ANS-regulated private plans that reimburse
+                at international price points for premium hospitals. Forecasts that average those channels underestimate how
+                long public incorporation takes and how fast private adoption can run in São Paulo, Rio, and Curitiba
+                flagship centres.
+              </p>
+              <p>
+                BioNixus maps CONITEC evidence expectations, judicial access patterns, and private PBM-style utilisation
+                management so global affiliates size Brazil with channel-specific modules. Cross-link to the{' '}
+                <Link to="/brazil-medical-devices-market-report" className="text-primary hover:underline font-medium">
+                  Brazil medical devices market report
+                </Link>{' '}
+                and{' '}
+                <Link to="/healthcare-market-research/brazil" className="text-primary hover:underline font-medium">
+                  Brazil healthcare market research
+                </Link>{' '}
+                when medtech and pharmaceutical access teams share hospital priorities.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="section-padding" id="related-intelligence">
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Related BioNixus market intelligence</h2>

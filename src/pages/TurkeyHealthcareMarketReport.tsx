@@ -122,6 +122,35 @@ const TurkeyHealthcareMarketReport = () => (
       </section>
               <MarketIntelligenceSections marketSlug="turkey" countryName="Turkey" variant="healthcare" />
 
+        <section className="section-padding" id="regulatory-access">
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">
+              Turkey healthcare regulatory and reimbursement context 2026
+            </h2>
+            <div className="space-y-4 text-muted-foreground leading-relaxed">
+              <p>
+                TİTCK remains the gateway for pharmaceutical and device marketing authorisations aligned with EU reference
+                procedures, while SGK&apos;s SUT reimbursement list and budget ceilings determine whether innovation reaches
+                treated populations at scale. Hospital procurement through public university chains, city hospitals, and
+                fast-growing private groups (Acıbadem, Memorial, Medical Park) follows distinct tender and value-committee
+                logic—BioNixus models those corridors separately for launch and access teams.
+              </p>
+              <p>
+                Medical tourism adds a premium procedural volume layer in Istanbul and Ankara that does not appear in
+                epidemiology-only sizing. Pair regulatory context with the{' '}
+                <Link to="/turkey-medical-devices-market-report" className="text-primary hover:underline font-medium">
+                  Turkey medical devices market report
+                </Link>{' '}
+                and{' '}
+                <Link to="/healthcare-market-research/turkey" className="text-primary hover:underline font-medium">
+                  Turkey healthcare market research hub
+                </Link>{' '}
+                when device and pharma programmes share hospital access planning.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <section className="section-padding" id="related-intelligence">
           <div className="container-wide max-w-4xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Related BioNixus market intelligence</h2>

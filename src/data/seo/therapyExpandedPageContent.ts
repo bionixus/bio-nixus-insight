@@ -267,6 +267,16 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'We deliver centre concentration maps, KOL connectivity dossiers, persistence and discontinuation analysis, caregiver burden narratives, and access-risk registers tied to step therapy or funding exceptions—outputs medical, access, and brand teams can operationalise without reinterpretation.',
     },
+    {
+      question: 'How should neurology forecasts treat MRI and testing backlogs?',
+      answer:
+        'Treat ordering capacity and reporting turnaround as part of the addressable funnel: patients who cannot complete required testing within payer windows never reach initiation even when clinicians intend to treat. BioNixus measures operational testing behaviour alongside prescriber intent.',
+    },
+    {
+      question: 'Can neurology research align with Gulf referral and funding pathways?',
+      answer:
+        'Yes. Bilingual Arabic–English modules capture family counselling, cross-border referral habits, and high-cost therapy committees in Saudi Arabia, UAE, and Egypt while preserving comparable metrics for global portfolio reviews.',
+    },
   ],
   'digital-health': [
     {

@@ -10,8 +10,10 @@ import { ReportPremiumSection } from '@/components/report-premium';
 import { buildFAQSchema, buildTherapyPageSchemas } from '@/lib/seo/schemas';
 import {
   THIN_THERAPY_EXPANDED_FAQS,
+  THIN_THERAPY_SLUGS,
   type ThinTherapySlug,
 } from '@/data/seo/therapyExpandedPageContent';
+import { TherapyThinPremiumExpansion } from '@/components/healthcare-research/TherapyThinPremiumExpansion';
 
 function mergeThinTherapyFaqs(
   area: string,
@@ -675,7 +677,27 @@ export default function TherapyPage() {
                         { href: '#biosimilars-modules', label: 'Research modules' },
                         { href: '#biosimilars-execution', label: 'Defense & switching' },
                       ]
-                    : [];
+                    : area === 'cardiovascular'
+                      ? [
+                          { href: '#cardiovascular-pathway', label: 'Pathway research' },
+                          { href: '#cardiovascular-modules', label: 'Research modules' },
+                        ]
+                      : area === 'neurology-cns'
+                        ? [
+                            { href: '#neurology-pathway', label: 'Pathway research' },
+                            { href: '#neurology-modules', label: 'Research modules' },
+                          ]
+                        : area === 'digital-health'
+                          ? [
+                              { href: '#digital-health-pathway', label: 'Adoption research' },
+                              { href: '#digital-health-modules', label: 'Research modules' },
+                            ]
+                          : area === 'dermatology'
+                            ? [
+                                { href: '#dermatology-pathway', label: 'Pathway research' },
+                                { href: '#dermatology-modules', label: 'Research modules' },
+                              ]
+                            : [];
   const heroTitle = isBiologics
     ? 'Biologics market research services'
     : isImmunology
@@ -2124,6 +2146,14 @@ export default function TherapyPage() {
             </div>
           </ReportPremiumSection>
         </>
+      ) : null}
+
+      {THIN_THERAPY_SLUGS.includes(area as ThinTherapySlug) &&
+      (area === 'cardiovascular' ||
+        area === 'neurology-cns' ||
+        area === 'digital-health' ||
+        area === 'dermatology') ? (
+        <TherapyThinPremiumExpansion area={area as ThinTherapySlug} />
       ) : null}
 
       {isImmunology ? (
