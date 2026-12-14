@@ -245,6 +245,16 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'Yes. Cardiometabolic overlap is common; combined modules reduce duplicate fieldwork and clarify where messaging, access, and medical education should coordinate across specialty boundaries rather than compete for clinician attention.',
     },
+    {
+      question: 'How should cardiovascular studies handle GLP-1 and cardiorenal overlap?',
+      answer:
+        'GLP-1 and SGLT2 adoption reshapes referral patterns and budget allocation in cardiology and endocrinology alike. Research should capture cross-specialty ownership of initiation and maintenance, payer step edits that push patients between specialties, and where cardiologists still control lipid or anticoagulation choices after metabolic therapy starts.',
+    },
+    {
+      question: 'What deliverables do cardiovascular brand teams request most often?',
+      answer:
+        'Typical outputs include pathway segmentation, undertreatment analysis by risk stratum, message and objection testing on guideline gaps, access-risk registers tied to formulary friction, and KOL maps linked to interventional versus chronic-care influence. BioNixus ties each deliverable to one launch or lifecycle decision named in the brief.',
+    },
   ],
   'neurology-cns': [
     {
@@ -266,6 +276,31 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       question: 'How does BioNixus support neurology and CNS strategy?',
       answer:
         'We deliver centre concentration maps, KOL connectivity dossiers, persistence and discontinuation analysis, caregiver burden narratives, and access-risk registers tied to step therapy or funding exceptions—outputs medical, access, and brand teams can operationalise without reinterpretation.',
+    },
+    {
+      question: 'How do infusion and home-administration models affect neurology research?',
+      answer:
+        'Many CNS therapies require infusion suites, home nursing, or monitoring labs that sit outside the prescribing neurologist’s control. Uptake depends on operational readiness and payer coverage for administration — research should map those bottlenecks, not only intent to prescribe.',
+    },
+    {
+      question: 'Why include caregivers in neurology market research?',
+      answer:
+        'Caregiver burden, adherence support, and shared decision-making often determine persistence in progressive CNS disease. Qualitative caregiver modules explain discontinuation that physician surveys misattribute to efficacy concerns alone.',
+    },
+    {
+      question: 'How does neurology research differ across GCC, UK, and Europe?',
+      answer:
+        'GCC programs must account for referral concentration in tertiary centres and mixed public–private funding; UK and EU5 systems vary in high-cost drug committee design and regional diagnostic throughput. Comparable cores with local access modules keep multi-market governance honest.',
+    },
+    {
+      question: 'What timeline should neurology KOL programs expect?',
+      answer:
+        'Focused specialist surveys often complete in four to six weeks; multi-centre KOL mapping with caregiver qual and access committees typically runs eight to twelve weeks when rare-disease pools are sparse and ethics review applies.',
+    },
+    {
+      question: 'Does BioNixus run neurology research in Arabic and other languages?',
+      answer:
+        'Yes. MENA neurology programs use Arabic–English instruments with clinically validated translations; EU5 and UK work is fielded in local languages where specialist nuance requires it.',
     },
   ],
   'digital-health': [
@@ -289,6 +324,21 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'We pair clinician adoption studies with payer-adjacent interviews, procurement stakeholder mapping, and pricing scenario tests—linking findings to diabetes, cardiology, or respiratory hubs where companion services intersect pharmaceutical franchises.',
     },
+    {
+      question: 'What evidence do hospital IT and procurement teams require for digital health?',
+      answer:
+        'Security review, interoperability with existing EHR workflows, liability allocation, and measurable ROI against DRG or bundled-payment incentives often gate budget release. Research should interview CIO, nursing operations, and finance stakeholders — not only clinical champions.',
+    },
+    {
+      question: 'Can digital health research cover SaMD and companion apps together?',
+      answer:
+        'Yes. Combined modules clarify whether clinicians treat regulated SaMD and wellness apps differently for prescribing and monitoring, and where reimbursement codes exist versus where products remain cash-pay — avoiding forecasts that assume app downloads equal clinical adoption.',
+    },
+    {
+      question: 'How long do digital health adoption studies take in hospital systems?',
+      answer:
+        'Pilot-readiness assessments can report in two to three weeks after scope sign-off; multi-site procurement and payer modules usually run six to eight weeks because security and finance stakeholders sit outside the clinical champion network.',
+    },
   ],
   dermatology: [
     {
@@ -310,6 +360,41 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       question: 'How does BioNixus support dermatology teams?',
       answer:
         'We deliver step-therapy maps, KOL and centre archetypes, message tests on safety monitoring and flare fear, and competitive scenarios for biosimilar or small-molecule entry—linked to aesthetic-medicine and GCC pharmaceutical context where portfolios overlap.',
+    },
+    {
+      question: 'How should dermatology research treat the medical–aesthetic channel overlap?',
+      answer:
+        'Injectables and energy-based devices compete for clinic budget and patient attention with systemic biologics in some categories. Studies should segment dermatology practices, aesthetic chains, and hospital units separately because purchasing authority and evidence expectations differ materially.',
+    },
+    {
+      question: 'What access friction matters most in dermatology biologics?',
+      answer:
+        'Prior authorization documentation, step-therapy duration, and safety-lab monitoring burdens often delay initiation more than clinical skepticism. Quantifying those frictions helps access teams negotiate with PBMs and hospital formularies with operational fixes, not only clinical data drops.',
+    },
+    {
+      question: 'How does dermatology research support launch sequencing in the GCC?',
+      answer:
+        'GCC dermatology demand spans ministry tenders, insurer PA workflows, and cash-pay aesthetic channels. Country-specific modules capture which channel will carry first revenue for immune-mediated disease versus cosmetic positioning — critical when reference pricing links the six Gulf markets.',
+    },
+    {
+      question: 'Which stakeholders beyond dermatologists influence uptake?',
+      answer:
+        'Primary-care gatekeepers, pharmacists with substitution roles, nurses managing home injections, and payer medical directors shape real-world uptake. Weighting by pathway leverage prevents over-sampling specialists who endorse but do not control first access.',
+    },
+    {
+      question: 'How does BioNixus price dermatology market research?',
+      answer:
+        'Custom dermatology programs typically fall between $10,000 and $60,000 depending on qual versus quant mix, country count, and whether step-therapy payer depth is included. BioNixus scopes to one decision — launch sequencing, PA mitigation, or biosimilar defence — before fieldwork starts.',
+    },
+    {
+      question: 'Can dermatology research include patient photography and quality-of-life endpoints?',
+      answer:
+        'Yes, when protocols and ethics approvals allow. Patient-reported outcomes and disease-specific QoL instruments complement physician surveys by explaining adherence and switching that prescribing data alone cannot surface.',
+    },
+    {
+      question: 'How does dermatology research support aesthetic versus medical portfolio splits?',
+      answer:
+        'Portfolio teams often separate medical dermatology from aesthetic injectables. BioNixus can run parallel respondent frames — hospital specialists versus aesthetic chains — so positioning and access strategy do not conflate two different buyer journeys.',
     },
   ],
   biosimilars: [
