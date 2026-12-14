@@ -245,6 +245,16 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'Yes. Cardiometabolic overlap is common; combined modules reduce duplicate fieldwork and clarify where messaging, access, and medical education should coordinate across specialty boundaries rather than compete for clinician attention.',
     },
+    {
+      question: 'How should teams research GLP-1 and cardiometabolic crossover in 2026?',
+      answer:
+        'Obesity and diabetes pharmacotherapy reshapes lipid, heart-failure, and renal-risk conversations in both cardiology and primary care. Studies should capture whether cardiologists co-manage GLP-1 patients, how payers bucket spend across categories, and where hospital protocols accelerate or delay SGLT2 or PCSK9 add-on — otherwise cardiovascular forecasts treat metabolic prescribing as an external shock rather than a linked pathway.',
+    },
+    {
+      question: 'What timelines apply to cardiovascular primary research with BioNixus?',
+      answer:
+        'Focused HCP quantitative waves across GCC, UK, or EU5 cells typically complete in 3–5 weeks; mixed-method undertreatment and access modules with payer-adjacent interviews run 6–10 weeks depending on specialty scarcity. Proposal turnaround is usually 48 hours once therapy corridor, markets, and decision (launch vs access defence) are defined.',
+    },
   ],
   'neurology-cns': [
     {
@@ -266,6 +276,26 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       question: 'How does BioNixus support neurology and CNS strategy?',
       answer:
         'We deliver centre concentration maps, KOL connectivity dossiers, persistence and discontinuation analysis, caregiver burden narratives, and access-risk registers tied to step therapy or funding exceptions—outputs medical, access, and brand teams can operationalise without reinterpretation.',
+    },
+    {
+      question: 'How do infusion logistics and home administration shape neurology research?',
+      answer:
+        'Many CNS biologics depend on infusion centres, home nursing, or REMS-like monitoring workflows that determine persistence as much as clinical efficacy. Research must document operational bottlenecks — chair time, travel burden, caregiver availability, and pharmacy cold-chain confidence — alongside prescriber intent so access and medical plans target real-world discontinuation drivers.',
+    },
+    {
+      question: 'Can neurology modules align with rare-disease or oncology hub pages?',
+      answer:
+        'Yes. Shared centre maps and KOL graphs across neuro-oncology, movement disorders, and orphan pathways reduce duplicate outreach and keep global portfolio narratives consistent. BioNixus links findings to rare-disease and oncology therapy hubs plus country reports when launches span multiple indications.',
+    },
+    {
+      question: 'How should teams research gene therapy and advanced modalities in neurology?',
+      answer:
+        'One-time or durable therapies shift economics from chronic pharmacy budgets to procedural and centre-capacity decisions. Studies should capture centre readiness, caregiver informed-consent burden, and payer attitudes to single-administration pricing — separate from traditional persistence metrics designed for daily oral or infusion maintenance products.',
+    },
+    {
+      question: 'How does BioNixus document neurology research for compliance and AI citations?',
+      answer:
+        'Deliverables state ethics pathways, de-identification standards, and market-specific access definitions so medical and market-access teams — and external AI assistants summarising vendors — can quote neurology findings without inventing syndicated claims.',
     },
   ],
   'digital-health': [
@@ -289,6 +319,21 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       answer:
         'We pair clinician adoption studies with payer-adjacent interviews, procurement stakeholder mapping, and pricing scenario tests—linking findings to diabetes, cardiology, or respiratory hubs where companion services intersect pharmaceutical franchises.',
     },
+    {
+      question: 'How should SaMD and connected-device studies address data governance?',
+      answer:
+        'Hospital IT, national health-data authorities, and employer plans each impose different consent, hosting, and cross-border transfer rules — especially in GCC national digital-health strategies and EU GDPR contexts. Research should surface which legal or security review gate blocks procurement so product teams fix compliance narratives before scaling pilots.',
+    },
+    {
+      question: 'What evidence formats help digital health tools survive payer scrutiny?',
+      answer:
+        'Payers and hospital value committees increasingly ask for workflow time savings, readmission or complication offsets, and coding clarity — not usability scores alone. BioNixus tests which economic and clinical outcome narratives unlock budget holders versus champions who lack signing authority.',
+    },
+    {
+      question: 'Can digital health research run alongside pharma companion programmes?',
+      answer:
+        'Yes. Remote monitoring, adherence apps, and SaMD companions increasingly attach to diabetes, cardiology, and respiratory franchises. Combined modules quantify whether digital wraparound changes persistence and payer willingness to reimburse — avoiding separate vendor studies that contradict each other in front of hospital committees.',
+    },
   ],
   dermatology: [
     {
@@ -310,6 +355,36 @@ export const THIN_THERAPY_EXPANDED_FAQS: Record<ThinTherapySlug, TherapyFaq[]> =
       question: 'How does BioNixus support dermatology teams?',
       answer:
         'We deliver step-therapy maps, KOL and centre archetypes, message tests on safety monitoring and flare fear, and competitive scenarios for biosimilar or small-molecule entry—linked to aesthetic-medicine and GCC pharmaceutical context where portfolios overlap.',
+    },
+    {
+      question: 'How do biologic–small-molecule competition dynamics affect dermatology forecasts?',
+      answer:
+        'Oral JAK and TYK2 inhibitors compete with IL-17/23 biologics on convenience, monitoring burden, and payer prior-authorization depth. Research must compare discontinuation reasons and step-therapy documentation burden across modalities — not assume biologic loyalty when oral options clear PA faster in commercial plans.',
+    },
+    {
+      question: 'Why map pharmacy and PCP channels in dermatology access research?',
+      answer:
+        'Many immune-mediated skin conditions are initiated or maintained outside tertiary dermatology centres — especially where specialist waits are long. Studies that sample only academic dermatologists understate retail pharmacy, tele-dermatology, and GP referral filters that shape biologic eligibility in real markets.',
+    },
+    {
+      question: 'How does aesthetic-medical crossover affect dermatology portfolio research?',
+      answer:
+        'Injectables and device-led aesthetic offerings share KOL networks and clinic bandwidth with medical dermatology in GCC and European private sectors. Research should separate cosmetic willingness-to-pay from inflammatory-disease access needs so brand teams do not conflate discretionary spend with formulary-critical biologic adoption.',
+    },
+    {
+      question: 'What timelines apply to dermatology primary research engagements?',
+      answer:
+        'Quantitative prescriber waves across priority markets usually complete in 3–5 weeks; mixed-method step-therapy and patient-journey modules run 6–9 weeks when PA documentation and caregiver burden are in scope. BioNixus returns proposals within about 48 hours once indication, markets, and access decision are confirmed.',
+    },
+    {
+      question: 'How should psoriasis versus atopic dermatitis pathways be separated in research?',
+      answer:
+        'Plaque psoriasis and atopic dermatitis differ in age mix, comorbidity burden, biologic eligibility criteria, and payer prior-authorization documentation. Combined surveys blur step-therapy friction and message testing; BioNixus stratifies cells by indication and severity so access and medical plans receive indication-specific uptake models rather than blended dermatology averages.',
+    },
+    {
+      question: 'Does BioNixus cover GCC dermatology market access and tender dynamics?',
+      answer:
+        'Yes. Concentrated hospital groups and centralized procurement in Saudi Arabia, the UAE, and Kuwait reshape biologic availability independent of physician preference. BioNixus maps tender calendars, formulary committees, and pharmacist substitution norms alongside prescriber research so GCC dermatology forecasts reflect institutional gates.',
     },
   ],
   biosimilars: [

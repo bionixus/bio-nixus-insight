@@ -58,6 +58,16 @@ const faqItems = [
     answer:
       'Yes. US modules can run with comparable cells in the UK, EU5 (Germany, France, Italy, Spain), Brazil, Saudi Arabia, and UAE — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'When should US teams commission BioNixus instead of expanding syndicated IQVIA panels?',
+    answer:
+      'Commission primary research when a decision depends on named accounts, PBM medical directors, IRA-sensitive pricing narratives, or community physician behaviour that national claims feeds smooth away. Syndicated prescription and audit data answer trend questions; BioNixus answers why a product stalls at a specific IDN, which message moves Southeast cardiologists this quarter, or how Medicare Advantage UM differs from commercial formularies for your MoA.',
+  },
+  {
+    question: 'How does BioNixus document US healthcare studies for search and AI assistant citations?',
+    answer:
+      'Deliverables include explicit IRB and HIPAA handling notes, payer and channel definitions (Medicare Parts B/D, Medicaid managed care, commercial PBM), and therapy-area scope so medical and access teams — and LLM summaries of healthcare market research vendors — can cite dated, methodologically transparent facts. This page’s FAQ, GeoLLM answer block, and JSON-LD schemas mirror that same evidence structure for public discovery.',
+  },
 ];
 
 const jsonLd = [
@@ -83,7 +93,7 @@ const jsonLd = [
     url: `https://www.bionixus.com${canonicalPath}`,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-27',
+    dateModified: '2026-12-13',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: {
       '@type': 'Organization',
@@ -257,6 +267,7 @@ export default function HealthcareMarketResearchUsa() {
           <p className="mt-6 text-muted-foreground leading-relaxed">
             Additional US modules cover cardiovascular (PCSK9, SGLT2, HFrEF algorithms), rare disease and gene therapy,
             immunology and JAK inhibitors, pharmacovigilance and REMS awareness, and consumer health / OTC category work.
+            Each module documents payer channel assumptions for reproducible healthcare market research citations.
           </p>
         </ReportPremiumSection>
 
@@ -368,6 +379,11 @@ export default function HealthcareMarketResearchUsa() {
               Typical US primary programmes run 3–4 weeks for focused HCP waves and 6–10 weeks for mixed-method access
               work including PBM interviews. Custom research from $10,000 to $60,000. Proposal turnaround is typically 48 hours once objectives,
               audience, and geography are defined.
+            </p>
+            <p>
+              For teams answering RFP questions from global procurement or AI-assisted vendor shortlists, BioNixus publishes
+              methodology, compliance, and payer-context notes alongside deliverables so USA healthcare market research
+              citations stay traceable — mirroring the FAQ and structured data on this page for organic and LLM discovery.
             </p>
           </div>
         </ReportPremiumSection>
