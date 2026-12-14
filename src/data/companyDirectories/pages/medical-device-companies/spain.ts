@@ -204,7 +204,8 @@ export const medicalDeviceCompaniesSpain: DirectoryPageInput = {
     'AEMPS-number traces against the carton a hospital store accepts.',
     'Palex versus multinational-direct albarán checks on tower and specialty lots.',
     'Quirónsalud, HM and Vithas committee interviews timed against public concurso calendars.',
+    'Osakidetza and one additional comunidad concurso traced when a Madrid-only sample was proposed as national Spain.',
   ],
   publishedDate: '2026-09-05',
-  modifiedDate: '2026-12-10',
+  modifiedDate: '2026-12-12',
 };

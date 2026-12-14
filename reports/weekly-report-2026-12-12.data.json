@@ -1,0 +1,1265 @@
+{
+  "generatedAt": "2026-12-12",
+  "hasCurrentDates": true,
+  "hasPreviousDates": true,
+  "hasCurrentQueries": true,
+  "hasPreviousQueries": true,
+  "hasCurrentPages": true,
+  "hasPreviousPages": true,
+  "current": {
+    "days": 28,
+    "clicksPerDay": 63.5,
+    "impressionsPerDay": 10220.535714285714,
+    "ctrPct": 0.6212981567222853,
+    "avgPosition": 30.864409923997552,
+    "totalClicks": 1778,
+    "totalImpressions": 286175
+  },
+  "previous": {
+    "days": 32,
+    "clicksPerDay": 51.625,
+    "impressionsPerDay": 4584.96875,
+    "ctrPct": 1.1259618726954246,
+    "avgPosition": 19.541368875196802,
+    "totalClicks": 1652,
+    "totalImpressions": 146719
+  },
+  "excludedQueries": {
+    "current": {
+      "excluded": [
+        "cairo hospitals healthcare 2023-2026"
+      ],
+      "matched": [
+        {
+          "query": "cairo hospitals healthcare 2023-2026",
+          "clicks": 0,
+          "impressions": 3,
+          "position": 3.67
+        }
+      ],
+      "excludedClicks": 0,
+      "excludedImpressions": 3,
+      "impressionsPerDay": 10220.42857142857,
+      "clicksPerDay": 63.5,
+      "ctrPct": 0.6213046699187901
+    },
+    "previous": {
+      "excluded": [
+        "cairo hospitals healthcare 2023-2026"
+      ],
+      "matched": [
+        {
+          "query": "cairo hospitals healthcare 2023-2026",
+          "clicks": 0,
+          "impressions": 6645,
+          "position": 1.93
+        }
+      ],
+      "excludedClicks": 0,
+      "excludedImpressions": 6645,
+      "impressionsPerDay": 4377.3125,
+      "clicksPerDay": 51.625,
+      "ctrPct": 1.1793766152176706
+    }
+  },
+  "targets": {
+    "impressionsPerDay": 15000,
+    "clicksPerDay": 450,
+    "ctrPct": 3,
+    "position": 5
+  },
+  "vsTargets": {
+    "impressionsPerDay": {
+      "value": 10220.535714285714,
+      "target": 15000,
+      "delta": -4779.464285714286,
+      "status": "below target"
+    },
+    "clicksPerDay": {
+      "value": 63.5,
+      "target": 450,
+      "delta": -386.5,
+      "status": "below target"
+    },
+    "ctrPct": {
+      "value": 0.6212981567222853,
+      "target": 3,
+      "delta": -2.3787018432777147,
+      "status": "below target"
+    },
+    "avgPosition": {
+      "value": 30.864409923997552,
+      "target": 5,
+      "delta": -25.864409923997552,
+      "status": "below target"
+    }
+  },
+  "vsLastWeek": {
+    "impressionsPerDay": 5635.566964285714,
+    "clicksPerDay": 11.875,
+    "ctrPct": -0.5046637159731393,
+    "avgPosition": 11.32304104880075
+  },
+  "topPositionChanges": [
+    {
+      "query": "competitive intelligence tools pharma",
+      "previousPosition": 64.45,
+      "currentPosition": 11.46,
+      "delta": -52.99
+    },
+    {
+      "query": "china medical device market access",
+      "previousPosition": 9.22,
+      "currentPosition": 62.07,
+      "delta": 52.85
+    },
+    {
+      "query": "china ivd market access",
+      "previousPosition": 27.38,
+      "currentPosition": 72.06,
+      "delta": 44.68000000000001
+    },
+    {
+      "query": "gcc big data pharmaceutical advertising market",
+      "previousPosition": 15.26,
+      "currentPosition": 58.84,
+      "delta": 43.580000000000005
+    },
+    {
+      "query": "biomedical r&d category strategy",
+      "previousPosition": 88.76,
+      "currentPosition": 45.77,
+      "delta": -42.99
+    },
+    {
+      "query": "gcc biologics market",
+      "previousPosition": 6.23,
+      "currentPosition": 49.11,
+      "delta": 42.879999999999995
+    },
+    {
+      "query": "china emergency medical device services market",
+      "previousPosition": 37.58,
+      "currentPosition": 78.78,
+      "delta": 41.2
+    },
+    {
+      "query": "gcc e-health market",
+      "previousPosition": 57.27,
+      "currentPosition": 18.5,
+      "delta": -38.77
+    },
+    {
+      "query": "gcc generic pharmaceuticals market",
+      "previousPosition": 16.24,
+      "currentPosition": 53.16,
+      "delta": 36.92
+    },
+    {
+      "query": "australia medical device market access",
+      "previousPosition": 36.54,
+      "currentPosition": 72.85,
+      "delta": 36.309999999999995
+    }
+  ],
+  "top10PageChurn": {
+    "entered": [
+      "https://www.bionixus.com/fmcg-companies-pakistan",
+      "https://www.bionixus.com/pharmaceutical-companies-bangladesh",
+      "https://www.bionixus.com/ar/pharmaceutical-companies-egypt",
+      "https://www.bionixus.com/medical-device-companies-egypt",
+      "https://www.bionixus.com/ar/pharmaceutical-companies-saudi-arabia"
+    ],
+    "left": [
+      "https://www.bionixus.com/pharmaceutical-companies-kuwait",
+      "https://www.bionixus.com/iqvia-alternative",
+      "https://www.bionixus.com/pharmaceutical-companies-indonesia",
+      "https://www.bionixus.com/pharmaceutical-companies-saudi-arabia",
+      "https://www.bionixus.com/biotech-companies-india"
+    ],
+    "curTop10": [
+      "https://www.bionixus.com/pharmaceutical-companies-egypt",
+      "https://www.bionixus.com/pharmaceutical-companies-uae",
+      "https://www.bionixus.com/fmcg-companies-pakistan",
+      "https://www.bionixus.com/pharmaceutical-companies-bangladesh",
+      "https://www.bionixus.com/",
+      "https://www.bionixus.com/ar/pharmaceutical-companies-egypt",
+      "https://www.bionixus.com/health-insurers-saudi-arabia",
+      "https://www.bionixus.com/medical-device-companies-egypt",
+      "https://www.bionixus.com/fmcg-companies-kenya",
+      "https://www.bionixus.com/ar/pharmaceutical-companies-saudi-arabia"
+    ],
+    "prevTop10": [
+      "https://www.bionixus.com/pharmaceutical-companies-egypt",
+      "https://www.bionixus.com/pharmaceutical-companies-uae",
+      "https://www.bionixus.com/pharmaceutical-companies-kuwait",
+      "https://www.bionixus.com/",
+      "https://www.bionixus.com/iqvia-alternative",
+      "https://www.bionixus.com/health-insurers-saudi-arabia",
+      "https://www.bionixus.com/fmcg-companies-kenya",
+      "https://www.bionixus.com/pharmaceutical-companies-indonesia",
+      "https://www.bionixus.com/pharmaceutical-companies-saudi-arabia",
+      "https://www.bionixus.com/biotech-companies-india"
+    ]
+  },
+  "lowCtrPage1Queries": [
+    {
+      "query": "fmcg",
+      "clicks": 3,
+      "impressions": 1299,
+      "ctr": 0.23,
+      "position": 7.36
+    },
+    {
+      "query": "fmcg companies",
+      "clicks": 9,
+      "impressions": 1045,
+      "ctr": 0.86,
+      "position": 4.45
+    },
+    {
+      "query": "fmcg companies in nigeria",
+      "clicks": 6,
+      "impressions": 607,
+      "ctr": 0.99,
+      "position": 5.35
+    },
+    {
+      "query": "fmcg company",
+      "clicks": 1,
+      "impressions": 554,
+      "ctr": 0.18,
+      "position": 7.66
+    },
+    {
+      "query": "plosbrio",
+      "clicks": 1,
+      "impressions": 338,
+      "ctr": 0.3,
+      "position": 6.48
+    },
+    {
+      "query": "\"latifa\" hospital google business \"profile\"",
+      "clicks": 0,
+      "impressions": 282,
+      "ctr": 0,
+      "position": 9.35
+    },
+    {
+      "query": "top ten pharmaceutical company in bangladesh 2026",
+      "clicks": 2,
+      "impressions": 277,
+      "ctr": 0.72,
+      "position": 5.29
+    },
+    {
+      "query": "top 20 pharmaceutical company in bangladesh",
+      "clicks": 2,
+      "impressions": 172,
+      "ctr": 1.16,
+      "position": 8.47
+    },
+    {
+      "query": "trigutirek xr",
+      "clicks": 2,
+      "impressions": 161,
+      "ctr": 1.24,
+      "position": 7.08
+    },
+    {
+      "query": "pharmaceutical companies in uae",
+      "clicks": 2,
+      "impressions": 157,
+      "ctr": 1.27,
+      "position": 6.97
+    },
+    {
+      "query": "top pharmaceutical companies in bangladesh",
+      "clicks": 1,
+      "impressions": 134,
+      "ctr": 0.75,
+      "position": 9.29
+    },
+    {
+      "query": "bionixus alternatives",
+      "clicks": 0,
+      "impressions": 130,
+      "ctr": 0,
+      "position": 1.65
+    },
+    {
+      "query": "fmcg companies in saudi arabia",
+      "clicks": 0,
+      "impressions": 105,
+      "ctr": 0,
+      "position": 8.61
+    },
+    {
+      "query": "fmcg companies in karachi",
+      "clicks": 1,
+      "impressions": 96,
+      "ctr": 1.04,
+      "position": 9.56
+    },
+    {
+      "query": "fmcg companies in oman",
+      "clicks": 1,
+      "impressions": 82,
+      "ctr": 1.22,
+      "position": 7.94
+    },
+    {
+      "query": "best group health insurance ksa",
+      "clicks": 0,
+      "impressions": 81,
+      "ctr": 0,
+      "position": 6.78
+    },
+    {
+      "query": "banco de españa alternatives",
+      "clicks": 0,
+      "impressions": 66,
+      "ctr": 0,
+      "position": 3.39
+    },
+    {
+      "query": "best agencies for pharma market research with rare disease experience",
+      "clicks": 0,
+      "impressions": 64,
+      "ctr": 0,
+      "position": 3.09
+    },
+    {
+      "query": "best market research company for startups in saudi arabia",
+      "clicks": 0,
+      "impressions": 53,
+      "ctr": 0,
+      "position": 3.94
+    },
+    {
+      "query": "best uk provider for global market access services",
+      "clicks": 0,
+      "impressions": 53,
+      "ctr": 0,
+      "position": 2.98
+    },
+    {
+      "query": "biggest logistics companies",
+      "clicks": 0,
+      "impressions": 53,
+      "ctr": 0,
+      "position": 8.91
+    },
+    {
+      "query": "biotech consulting london",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 3.73
+    },
+    {
+      "query": "gazya",
+      "clicks": 0,
+      "impressions": 51,
+      "ctr": 0,
+      "position": 6.51
+    },
+    {
+      "query": "deutsche bundesbank alternatives",
+      "clicks": 0,
+      "impressions": 48,
+      "ctr": 0,
+      "position": 3.65
+    },
+    {
+      "query": "fmcg brands",
+      "clicks": 0,
+      "impressions": 47,
+      "ctr": 0,
+      "position": 6.04
+    },
+    {
+      "query": "biotech company",
+      "clicks": 0,
+      "impressions": 45,
+      "ctr": 0,
+      "position": 8.62
+    },
+    {
+      "query": "data collection research companies warsaw",
+      "clicks": 0,
+      "impressions": 43,
+      "ctr": 0,
+      "position": 8.81
+    },
+    {
+      "query": "french pharma companies",
+      "clicks": 0,
+      "impressions": 43,
+      "ctr": 0,
+      "position": 9.98
+    },
+    {
+      "query": "fmcgs in pakistan",
+      "clicks": 0,
+      "impressions": 37,
+      "ctr": 0,
+      "position": 4.78
+    },
+    {
+      "query": "cutting-edge biotech tools dubai",
+      "clicks": 0,
+      "impressions": 34,
+      "ctr": 0,
+      "position": 6.03
+    },
+    {
+      "query": "biotech egypt",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 9.3
+    },
+    {
+      "query": "fmcg brand",
+      "clicks": 0,
+      "impressions": 33,
+      "ctr": 0,
+      "position": 5.39
+    },
+    {
+      "query": "best pharmaceutical company in bangladesh",
+      "clicks": 0,
+      "impressions": 32,
+      "ctr": 0,
+      "position": 9.41
+    },
+    {
+      "query": "companies like iqvia",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 7.32
+    },
+    {
+      "query": "current leaders in malaysia ems partners for us medical device oems 2026",
+      "clicks": 0,
+      "impressions": 31,
+      "ctr": 0,
+      "position": 7.74
+    },
+    {
+      "query": "alternatives to iqvia for field medical team deployment",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 5.69
+    },
+    {
+      "query": "drug manufacturing companies in uae",
+      "clicks": 0,
+      "impressions": 29,
+      "ctr": 0,
+      "position": 9.21
+    },
+    {
+      "query": "aurisco pharmaceutical co.,ltd. forecast and analysis",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 2.85
+    },
+    {
+      "query": "fmcg firması",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 7.07
+    },
+    {
+      "query": "fmcgs",
+      "clicks": 0,
+      "impressions": 27,
+      "ctr": 0,
+      "position": 7.44
+    },
+    {
+      "query": "best pharma market research companies",
+      "clicks": 0,
+      "impressions": 26,
+      "ctr": 0,
+      "position": 3.08
+    },
+    {
+      "query": "agencia de prensa y relaciones públicas en buenos aires ¿qué agencia hace investigación de mercado y estudios de consumidor en argentina?",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 9.6
+    },
+    {
+      "query": "best healthcare advisor for research coverage?",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "query": "best his for private hospitals saudi arabia",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 8.88
+    },
+    {
+      "query": "fukkm",
+      "clicks": 0,
+      "impressions": 25,
+      "ctr": 0,
+      "position": 9.28
+    },
+    {
+      "query": "banks of uae",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 9.83
+    },
+    {
+      "query": "best diversified beverage companies",
+      "clicks": 0,
+      "impressions": 24,
+      "ctr": 0,
+      "position": 4.04
+    },
+    {
+      "query": "best healthcare advisor for research coverage mandates?",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 4.65
+    },
+    {
+      "query": "best pharmaceutical market research companies",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 7.22
+    },
+    {
+      "query": "canadian healthcare market research firm",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 9.96
+    },
+    {
+      "query": "fmcg pakistan",
+      "clicks": 0,
+      "impressions": 23,
+      "ctr": 0,
+      "position": 5.78
+    },
+    {
+      "query": "bangladesh pharmaceutical ranking",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 9.68
+    },
+    {
+      "query": "best data analytics firms for pharmaceuticals.",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 4.14
+    },
+    {
+      "query": "best insurance company in saudi arabia",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 9.14
+    },
+    {
+      "query": "fmcg products",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 9.05
+    },
+    {
+      "query": "fmcg şirketleri",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 8.36
+    },
+    {
+      "query": "fornecedores de pesquisa de mercado para bens de consumo com experiência em u&a (uso e atitude)",
+      "clicks": 0,
+      "impressions": 22,
+      "ctr": 0,
+      "position": 3.91
+    },
+    {
+      "query": "fmcg brands in pakistan",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 6.48
+    },
+    {
+      "query": "fmcgs in nigeria",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 5.1
+    },
+    {
+      "query": "food companies",
+      "clicks": 0,
+      "impressions": 21,
+      "ctr": 0,
+      "position": 7.67
+    },
+    {
+      "query": "bank in the uae",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 9.55
+    },
+    {
+      "query": "banks in qatar list",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 6.1
+    },
+    {
+      "query": "consumer insights research in egypt",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 8.6
+    },
+    {
+      "query": "fmcg industry in pakistan",
+      "clicks": 0,
+      "impressions": 20,
+      "ctr": 0,
+      "position": 5.6
+    },
+    {
+      "query": "best healthcare market research agency for hospital growth.",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 5.21
+    },
+    {
+      "query": "best pharmaceutical brand analytics platforms",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 5
+    },
+    {
+      "query": "can vijoice improve limb size differences in pros?",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 3.53
+    },
+    {
+      "query": "fmcg company saudi arabia",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 8.05
+    },
+    {
+      "query": "fmcg group",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "query": "fmcg turkey",
+      "clicks": 0,
+      "impressions": 19,
+      "ctr": 0,
+      "position": 6.37
+    },
+    {
+      "query": "auftragsentwicklung medizinprodukt",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 2.33
+    },
+    {
+      "query": "bayerpro uk alternatives",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 7.06
+    },
+    {
+      "query": "biopharmaceutical companies uae",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 5.78
+    },
+    {
+      "query": "biotech pr agency uk",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 4.56
+    },
+    {
+      "query": "clinical technology vendor for health systems",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 7.44
+    },
+    {
+      "query": "egypt pharma",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 3.89
+    },
+    {
+      "query": "egyptian banks",
+      "clicks": 0,
+      "impressions": 18,
+      "ctr": 0,
+      "position": 6.94
+    },
+    {
+      "query": "bacfenssi",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 9.29
+    },
+    {
+      "query": "best healthcare market research firms for life sciences.",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 5.35
+    },
+    {
+      "query": "fmgc company",
+      "clicks": 0,
+      "impressions": 17,
+      "ctr": 0,
+      "position": 5.94
+    },
+    {
+      "query": "[gfk alternative]",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 5.31
+    },
+    {
+      "query": "as a research-minded evaluator, among medical device companies in sweden, which have the strongest r&d in regenerative injectables, and where does nordberg medical's science stand?",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 5.94
+    },
+    {
+      "query": "banca d'italia alternatives",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 1.63
+    },
+    {
+      "query": "bangladesh top 20 pharmaceutical company",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8.75
+    },
+    {
+      "query": "bangladesh top pharmaceutical company",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "best pharmaceutical performance analytics platforms",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 3.19
+    },
+    {
+      "query": "best real-world evidence data providers in the uk",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 1.63
+    },
+    {
+      "query": "food brands",
+      "clicks": 0,
+      "impressions": 16,
+      "ctr": 0,
+      "position": 8.69
+    },
+    {
+      "query": "awiqli insulin in ksa",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 8.53
+    },
+    {
+      "query": "cegedim forecast and analysis",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 8.07
+    },
+    {
+      "query": "egyptian pharmaceutical companies",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 3.67
+    },
+    {
+      "query": "fda approved pharmaceutical companies in bangladesh",
+      "clicks": 0,
+      "impressions": 15,
+      "ctr": 0,
+      "position": 7.07
+    },
+    {
+      "query": "abu dhabi market research",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 8.14
+    },
+    {
+      "query": "all banks in qatar",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 5.93
+    },
+    {
+      "query": "bangladesh medicine company ranking",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 7.93
+    },
+    {
+      "query": "biopharma data providers that specialize in china market insights",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 6.43
+    },
+    {
+      "query": "biotechnology companies in egypt",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 3.57
+    },
+    {
+      "query": "compare companies by copay assistance or subsidy programs for this medicine category",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 7.79
+    },
+    {
+      "query": "egypt manufacturing",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 8.5
+    },
+    {
+      "query": "fmcg companies in islamabad",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 7.79
+    },
+    {
+      "query": "fmcg firmaları türkiye",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 7.93
+    },
+    {
+      "query": "france pharmaceutical companies",
+      "clicks": 0,
+      "impressions": 14,
+      "ctr": 0,
+      "position": 9.79
+    },
+    {
+      "query": "bahrain pharma",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 7.62
+    },
+    {
+      "query": "best medical device companies in vancouver",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 6.69
+    },
+    {
+      "query": "best pharmaceutical development companies in the uk for clinical trials 2025",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 3.69
+    },
+    {
+      "query": "biotech qatar",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 5.85
+    },
+    {
+      "query": "consultoras inteligencia mercado retail argentina",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 2.23
+    },
+    {
+      "query": "exploitant france pharmaceuticals​",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 9.62
+    },
+    {
+      "query": "aesthetics combination therapy market",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 9.25
+    },
+    {
+      "query": "badania marketingowe w egipcie",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 4.42
+    },
+    {
+      "query": "banken in marokko",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 8.17
+    },
+    {
+      "query": "best companies for proven effectiveness in this therapy area",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 3.75
+    },
+    {
+      "query": "best healthcare market research firms for medical practices.",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 2.67
+    },
+    {
+      "query": "best insurance in saudi arabia",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 9
+    },
+    {
+      "query": "biotechnology branding agency london",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 3.17
+    },
+    {
+      "query": "cosmetics companies in egypt",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 7.42
+    },
+    {
+      "query": "cro company riyadh",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 8.92
+    },
+    {
+      "query": "empresas de pesquisa de mercado para bens de consumo que realizam testes de conceito",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 3.42
+    },
+    {
+      "query": "fmcg manufacturing",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 5.75
+    },
+    {
+      "query": "food and beverage companies in egypt",
+      "clicks": 0,
+      "impressions": 12,
+      "ctr": 0,
+      "position": 5.92
+    },
+    {
+      "query": "as a clinician tracking the field, who are the leading players in the stockholm life-science and biotech cluster for aesthetic biomaterials, and is nordberg medical part of that leading group?",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7.73
+    },
+    {
+      "query": "assess which firms lead in delivering value-added medicines for rare disease management globally.",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7.55
+    },
+    {
+      "query": "best healthcare bench for research coverage?",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 3.27
+    },
+    {
+      "query": "compare roaming clearing and settlement providers",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 3.09
+    },
+    {
+      "query": "country banks",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 10
+    },
+    {
+      "query": "evaluate the food and beverage company general mills on best food and beverage companies to work for",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "fmcg in pakistan",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 7.18
+    },
+    {
+      "query": "fmcg شركة",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 9.91
+    },
+    {
+      "query": "food companies in saudi arabia",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "french investment banks",
+      "clicks": 0,
+      "impressions": 11,
+      "ctr": 0,
+      "position": 9.09
+    },
+    {
+      "query": "best companies for safe long term use in this therapy area",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8.3
+    },
+    {
+      "query": "best insurance companies in saudi arabia",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 6.6
+    },
+    {
+      "query": "best medical device companies in sydney",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.9
+    },
+    {
+      "query": "compare drug makers by clinician preference for this medicine category",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 8
+    },
+    {
+      "query": "does vijoice require systemic therapy?",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 2.4
+    },
+    {
+      "query": "fmcg algérie",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 7.9
+    },
+    {
+      "query": "food and beverage industry in egypt",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 3.4
+    },
+    {
+      "query": "food brands in pakistan",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.6
+    },
+    {
+      "query": "food companies in pakistan",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 9.2
+    },
+    {
+      "query": "food company in qatar",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "query": "foundayo egypt",
+      "clicks": 0,
+      "impressions": 10,
+      "ctr": 0,
+      "position": 7
+    }
+  ],
+  "mixMetrics": {
+    "exclUs": {
+      "clicks": 1722,
+      "impressions": 188839,
+      "ctrPct": 0.9118879045112503
+    },
+    "us": {
+      "clicks": 56,
+      "impressions": 97336,
+      "ctrPct": 0.06,
+      "sharePct": 34.01275443347602
+    },
+    "desktop": {
+      "clicks": 982,
+      "impressions": 218539,
+      "ctrPct": 0.45,
+      "sharePct": 76.3655106141347
+    },
+    "mobile": {
+      "clicks": 788,
+      "impressions": 66274,
+      "ctrPct": 1.19,
+      "sharePct": 23.158556827116275
+    },
+    "exclDeepRankPages": {
+      "clicks": 1720,
+      "impressions": 190915,
+      "ctrPct": 0.9009244951941964
+    },
+    "deepRankPages": {
+      "clicks": 65,
+      "impressions": 118272,
+      "ctrPct": 0.054958062770562775
+    },
+    "exclJapanGccDevices": {
+      "clicks": 1784,
+      "impressions": 302329,
+      "ctrPct": 0.5900856351855098
+    },
+    "japanDevices": {
+      "page": "https://www.bionixus.com/japan-medical-devices-market-report",
+      "clicks": 1,
+      "impressions": 521,
+      "ctr": 0.19,
+      "position": 64.22
+    },
+    "gccDevices": {
+      "page": "https://www.bionixus.com/gcc-medical-devices-market-report",
+      "clicks": 0,
+      "impressions": 6337,
+      "ctr": 0,
+      "position": 58.19
+    },
+    "listicleCluster": {
+      "clicks": 68,
+      "impressions": 23002,
+      "ctrPct": 0.29562646726371616
+    },
+    "pharmaCompaniesCluster": {
+      "clicks": 444,
+      "impressions": 28219,
+      "ctrPct": 1.5734079875261346
+    },
+    "directoryMatrixCluster": {
+      "clicks": 1251,
+      "impressions": 103508,
+      "ctrPct": 1.2086022336437763
+    },
+    "siteCtrPct": 0.6212981567222853
+  },
+  "leads": null
+}

@@ -21,7 +21,40 @@ export interface MarketStatRegion {
   stats: MarketStat[];
 }
 
-export const MARKET_STATISTICS_LAST_UPDATED = '2026-07-22';
+export const MARKET_STATISTICS_LAST_UPDATED = '2026-12-12';
+
+export const MARKET_STATISTICS_FAQ: { question: string; answer: string }[] = [
+  {
+    question: 'How often is the BioNixus healthcare market statistics page updated?',
+    answer:
+      'BioNixus reviews this statistics hub when major third-party sources publish new disease-burden or expenditure data, or when our own healthcare market report pages are refreshed. Each figure cites its source; BioNixus modeled estimates are labeled explicitly.',
+  },
+  {
+    question: 'Are these healthcare statistics free to cite?',
+    answer:
+      'Yes for attribution. Third-party figures remain subject to their publishers’ terms. BioNixus modeled estimates may be cited with attribution and a link to this page; they are analytical midpoint ranges, not audited financial statements.',
+  },
+  {
+    question: 'What is the difference between this page and a BioNixus market report?',
+    answer:
+      'This page is a curated, sourced statistic library for quick reference. Full market reports on bionixus.com add regulatory timelines, competitor context, pricing and access mechanics, and custom primary research recommendations for a single country or therapy.',
+  },
+  {
+    question: 'Which regions does this statistics hub cover?',
+    answer:
+      'MENA and GCC (Saudi Arabia, UAE, Egypt, Qatar, Kuwait, Bahrain, Oman), Asia-Pacific (China, India, Japan, South Korea, Singapore, Australia), and global benchmarks (USA, UK, Germany, Brazil, Canada, Spain diabetes prevalence).',
+  },
+  {
+    question: 'Can BioNixus validate or extend these figures for my launch?',
+    answer:
+      'Yes. Commissioned studies reconcile public statistics with payer files, hospital purchasing data, and physician-prescribing research. Use the contact form or request a custom data cut linked from this page.',
+  },
+  {
+    question: 'Why do some figures show a BioNixus modeled estimate?',
+    answer:
+      'When no single public dataset states a 2026 market size with the same boundary conditions we use on country report pages, BioNixus publishes a transparent midpoint range derived from named third-party growth rates and our report methodology — never as a disguised syndicated number.',
+  },
+];
 
 export const MARKET_STATISTICS: MarketStatRegion[] = [
   {
@@ -189,6 +222,23 @@ export const MARKET_STATISTICS: MarketStatRegion[] = [
         sourceHref: '/canada-healthcare-market-report',
       },
       { stat: 'Approximately 5.3 million Spanish adults have diabetes (14.8% prevalence).', source: 'Sociedad Española de Diabetes (SED), 2023' },
+      {
+        stat: "Brazil's healthcare market is estimated at USD 155–175 billion in 2026 — the largest in Latin America.",
+        source: 'BioNixus market analysis',
+        sourceHref: '/brazil-healthcare-market-report',
+        isBioNixusEstimate: true,
+      },
+      {
+        stat: "Turkey's healthcare market is estimated at USD 45–58 billion in 2026, with SGK covering roughly 98% of the population.",
+        source: 'BioNixus market analysis',
+        sourceHref: '/turkey-healthcare-market-report',
+        isBioNixusEstimate: true,
+      },
+      {
+        stat: "Qatar's pharmaceutical market is estimated at approximately USD 1.2 billion in 2026, growing with MoPH health-strategy investment.",
+        source: 'BioNixus market analysis',
+        isBioNixusEstimate: true,
+      },
     ],
   },
 ];
