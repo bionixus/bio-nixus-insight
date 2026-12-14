@@ -78,6 +78,16 @@ const FAQ_ITEMS = [
     answer:
       'Yes. Brazil and the GCC share structural parallels — large public/centralized procurement systems (SUS/NUPCO), sizable generics markets, and premium private hospital sectors — that make cross-regional expansion strategy natural. BioNixus delivers SFDA (Saudi Arabia), MOHAP (UAE), and MOH (Kuwait, Qatar, Oman) regulatory intelligence, NUPCO tender and hospital formulary data, and Arabic/English HCP research from our regional offices, alongside comparative Brazil-GCC benchmarking for companies sequencing launches across both regions.',
   },
+  {
+    question: 'How does CONITEC incorporation evidence shape Brazil research?',
+    answer:
+      'SUS reimbursement for many high-cost therapies depends on CONITEC (Comissão Nacional de Incorporação de Tecnologias no SUS) incorporation decisions and PCDT clinical protocol alignment. Research should map which outcomes committees weight, where budget impact dominates, and how physician practice changes once a technology is incorporated versus merely ANVISA-approved. BioNixus designs studies that produce CONITEC-ready narratives instead of generic epidemiology slides.',
+  },
+  {
+    question: 'What is the typical timeline and cost for Brazil healthcare fieldwork?',
+    answer:
+      'Focused Portuguese-language HCP surveys often complete in three to five weeks after scope sign-off; mixed-method SUS/ANS programs with KOL depth typically run six to ten weeks depending on specialty scarcity and CEP ethics timelines. Custom projects generally fall between $10,000 and $60,000 scoped to one launch or access decision; BioNixus confirms regional feasibility before committing to national sample targets.',
+  },
 ];
 
 const FAQ_SECTION_ID = 'brazil-healthcare-market-research-faq';
@@ -97,7 +107,7 @@ const jsonLd = [
       logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' },
     },
     datePublished: '2026-07-04',
-    dateModified: '2026-07-04',
+    dateModified: '2026-12-14',
     mainEntityOfPage: CANONICAL,
   },
   {
@@ -117,7 +127,7 @@ const jsonLd = [
     countryName: 'Brazil',
     marketSlug: 'brazil',
     publishedDate: '2026-07-04',
-    modifiedDate: '2026-07-04',
+    modifiedDate: '2026-12-14',
   }),
 ];
 

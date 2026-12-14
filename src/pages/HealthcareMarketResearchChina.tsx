@@ -48,6 +48,16 @@ const faqItems = [
     answer:
       'Yes. Chinese modules can run with comparable cells in Japan, South Korea, Singapore, Australia, and global markets — using consistent instruments. This enables global portfolio committees managing Asia-Pacific launch sequencing and NHSA-to-PMDA-to-HIRA payer benchmarking from one research partner.',
   },
+  {
+    question: 'How should NRDL negotiation and VBP procurement shape China research design?',
+    answer:
+      'NRDL annual negotiation and VBP centralized tenders reset price and volume expectations faster than in most OECD markets. Research must separate physician clinical preference from procurement reality: which SKUs are actually listed, which indications survived NRDL cuts, and how hospital DRG budgets change device adoption. BioNixus triangulates HCP surveys with procurement-aware modules so forecasts reflect listing status, not NMPA approval alone.',
+  },
+  {
+    question: 'How much does healthcare market research cost in China?',
+    answer:
+      'Custom China healthcare programs typically fall in a $10,000–$60,000 band depending on Tier 3A hospital coverage, province spread, qualitative depth, and payer modules. Multi-city oncology or rare-disease KOL work costs more than a single-metropolitan HCP wave; BioNixus issues a scoped proposal within about 48 hours once therapy, audience, and decision gate are defined.',
+  },
 ];
 
 const jsonLd = [
