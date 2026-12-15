@@ -48,6 +48,16 @@ const faqItems = [
     answer:
       'Yes. New Zealand modules can run with comparable cells in the USA, UK, EU5 (Germany, France, Italy, Spain), Canada, Japan, Singapore, South Korea, and Australia — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does BioNixus map PHARMAC’s nine Factors for Consideration before listing?',
+    answer:
+      'PHARMAC decisions weight need, health benefits, costs, and implementation differently from EU HTA bodies. BioNixus designs New Zealand payer modules that translate clinical evidence into PHARMAC-ready narratives — comparator choices, budget-impact assumptions, and real-world treatment-pathway data — so sponsors are not surprised by an advisory-committee question that was answerable months earlier with the right primary fieldwork.',
+  },
+  {
+    question: 'Can research cover Medsafe provisional consent and Named Patient pathways?',
+    answer:
+      'Yes. Medsafe provisional consent and PHARMAC’s Named Patient Programme create parallel access routes with distinct prescriber behaviour. We recruit specialists who actually manage these pathways, document initiation criteria clinicians use in practice, and segment private-insurance versus public-sector uptake so launch teams do not treat Schedule listing and provisional access as a single adoption curve.',
+  },
 ];
 
 const jsonLd = [
