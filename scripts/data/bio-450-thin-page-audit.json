@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-14T04:00:36.793Z",
+    "generatedAt": "2026-12-16T04:08:13.564Z",
     "baseUrl": "https://www.bionixus.com",
     "wordThreshold": 2000,
     "totalAudited": 678,
@@ -1026,6 +1026,19 @@
       "error": null
     },
     {
+      "pathname": "/bionixus-industries",
+      "url": "https://www.bionixus.com/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Market Research Across Industries | BioNixus",
+      "h1": "One research firm guiding every industry we serve",
+      "wordCount": 1272,
+      "thin": true,
+      "gap": 728,
+      "error": null
+    },
+    {
       "pathname": "/es/about",
       "url": "https://www.bionixus.com/es/about",
       "finalUrl": "https://www.bionixus.com/es/about",
@@ -1101,19 +1114,6 @@
       "wordCount": 1209,
       "thin": true,
       "gap": 791,
-      "error": null
-    },
-    {
-      "pathname": "/bionixus-industries",
-      "url": "https://www.bionixus.com/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Market Research Across Industries | BioNixus",
-      "h1": "One research firm guiding every industry we serve",
-      "wordCount": 1203,
-      "thin": true,
-      "gap": 797,
       "error": null
     },
     {
@@ -3555,9 +3555,9 @@
       "inSitemap": true,
       "title": "Bionixus Industries | BioNixus",
       "h1": "一家研究机构， 服务我们所覆盖的每一个行业",
-      "wordCount": 430,
+      "wordCount": 496,
       "thin": true,
-      "gap": 1570,
+      "gap": 1504,
       "error": null
     },
     {
@@ -4016,6 +4016,19 @@
       "error": null
     },
     {
+      "pathname": "/bionixus-industries/insights",
+      "url": "https://www.bionixus.com/bionixus-industries/insights",
+      "finalUrl": "https://www.bionixus.com/bionixus-industries/insights",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Global Industry Market Research Insights | BioNixus",
+      "h1": "Global market research across industries",
+      "wordCount": 7750,
+      "thin": false,
+      "gap": -5750,
+      "error": null
+    },
+    {
       "pathname": "/kuwait-market-access-research",
       "url": "https://www.bionixus.com/kuwait-market-access-research",
       "finalUrl": "https://www.bionixus.com/kuwait-market-access-research",
@@ -4052,19 +4065,6 @@
       "wordCount": 7286,
       "thin": false,
       "gap": -5286,
-      "error": null
-    },
-    {
-      "pathname": "/bionixus-industries/insights",
-      "url": "https://www.bionixus.com/bionixus-industries/insights",
-      "finalUrl": "https://www.bionixus.com/bionixus-industries/insights",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Global Industry Market Research Insights | BioNixus",
-      "h1": "Global market research across industries",
-      "wordCount": 6889,
-      "thin": false,
-      "gap": -4889,
       "error": null
     },
     {
@@ -4328,6 +4328,19 @@
       "error": null
     },
     {
+      "pathname": "/uae-influenza-vaccine-report",
+      "url": "https://www.bionixus.com/uae-influenza-vaccine-report",
+      "finalUrl": "https://www.bionixus.com/uae-influenza-vaccine-report",
+      "status": 200,
+      "inSitemap": true,
+      "title": "UAE Influenza Vaccine Market Report 2026 | BioNixus",
+      "h1": "UAE Influenza Vaccine Report 2026: Seasonality, Procurement, Payer Access, and Competitive Landscape",
+      "wordCount": 4777,
+      "thin": false,
+      "gap": -2777,
+      "error": null
+    },
+    {
       "pathname": "/hta-studies-saudi-arabia",
       "url": "https://www.bionixus.com/hta-studies-saudi-arabia",
       "finalUrl": "https://www.bionixus.com/hta-studies-saudi-arabia",
@@ -4338,19 +4351,6 @@
       "wordCount": 4771,
       "thin": false,
       "gap": -2771,
-      "error": null
-    },
-    {
-      "pathname": "/uae-influenza-vaccine-report",
-      "url": "https://www.bionixus.com/uae-influenza-vaccine-report",
-      "finalUrl": "https://www.bionixus.com/uae-influenza-vaccine-report",
-      "status": 200,
-      "inSitemap": true,
-      "title": "UAE Influenza Vaccine Market Report 2026 | BioNixus",
-      "h1": "UAE Influenza Vaccine Report 2026: Seasonality, Procurement, Payer Access, and Competitive Landscape",
-      "wordCount": 4766,
-      "thin": false,
-      "gap": -2766,
       "error": null
     },
     {
@@ -4491,9 +4491,9 @@
       "inSitemap": true,
       "title": "Sweden Healthcare Market Research Report 2026 | BioNixus",
       "h1": "Sweden Healthcare Market Report 2026: TLV Reimbursement, NT-rådet Hospital Drug Recommendations, and Commercial Intelligence",
-      "wordCount": 4245,
+      "wordCount": 4231,
       "thin": false,
-      "gap": -2245,
+      "gap": -2231,
       "error": null
     },
     {
@@ -5927,19 +5927,6 @@
       "error": null
     },
     {
-      "pathname": "/saudi-arabia-healthcare-market-report",
-      "url": "https://www.bionixus.com/saudi-arabia-healthcare-market-report",
-      "finalUrl": "https://www.bionixus.com/saudi-arabia-healthcare-market-report",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Saudi Arabia Healthcare Market Report 2026 | BioNixus",
-      "h1": "Saudi Arabia Healthcare Market Report 2026: Market Size, Pharmaceutical Intelligence, and Vision 2030 Strategy",
-      "wordCount": 2478,
-      "thin": false,
-      "gap": -478,
-      "error": null
-    },
-    {
       "pathname": "/uae-in-vitro-diagnostics-devices-market",
       "url": "https://www.bionixus.com/uae-in-vitro-diagnostics-devices-market",
       "finalUrl": "https://www.bionixus.com/uae-in-vitro-diagnostics-devices-market",
@@ -5976,6 +5963,19 @@
       "wordCount": 2468,
       "thin": false,
       "gap": -468,
+      "error": null
+    },
+    {
+      "pathname": "/saudi-arabia-healthcare-market-report",
+      "url": "https://www.bionixus.com/saudi-arabia-healthcare-market-report",
+      "finalUrl": "https://www.bionixus.com/saudi-arabia-healthcare-market-report",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Saudi Arabia Healthcare Market Report 2026 | BioNixus",
+      "h1": "Saudi Arabia Healthcare Market Report 2026: Market Size, Pharmaceutical Intelligence, and Vision 2030 Strategy",
+      "wordCount": 2466,
+      "thin": false,
+      "gap": -466,
       "error": null
     },
     {
@@ -9842,6 +9842,19 @@
       "error": null
     },
     {
+      "pathname": "/bionixus-industries",
+      "url": "https://www.bionixus.com/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Market Research Across Industries | BioNixus",
+      "h1": "One research firm guiding every industry we serve",
+      "wordCount": 1272,
+      "thin": true,
+      "gap": 728,
+      "error": null
+    },
+    {
       "pathname": "/es/about",
       "url": "https://www.bionixus.com/es/about",
       "finalUrl": "https://www.bionixus.com/es/about",
@@ -9917,19 +9930,6 @@
       "wordCount": 1209,
       "thin": true,
       "gap": 791,
-      "error": null
-    },
-    {
-      "pathname": "/bionixus-industries",
-      "url": "https://www.bionixus.com/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Market Research Across Industries | BioNixus",
-      "h1": "One research firm guiding every industry we serve",
-      "wordCount": 1203,
-      "thin": true,
-      "gap": 797,
       "error": null
     },
     {
@@ -12371,9 +12371,9 @@
       "inSitemap": true,
       "title": "Bionixus Industries | BioNixus",
       "h1": "一家研究机构， 服务我们所覆盖的每一个行业",
-      "wordCount": 430,
+      "wordCount": 496,
       "thin": true,
-      "gap": 1570,
+      "gap": 1504,
       "error": null
     },
     {
