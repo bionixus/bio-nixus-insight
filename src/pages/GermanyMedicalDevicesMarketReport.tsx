@@ -44,6 +44,14 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneMedDeviceFaqs([
     answer: 'GKV (statutory health insurers) fund the majority of hospital device costs through DRG reimbursements. The German Hospital Federation (Deutsche Krankenhausgesellschaft, DKG) represents hospital procurement interests at national level. Individual hospital trusts and regional hospital groups negotiate device supply contracts independently or through group purchasing frameworks. University medical centres (Universitätsklinikums) — 34 in total — are the leading procurement accounts for novel and high-complexity devices. Private hospital groups (Helios Kliniken, Asklepios, Sana Kliniken, Rhön-Klinikum) manage independent procurement with centralised category management.',
   },
   {
+    question: 'How long are EU MDR Notified Body review queues affecting German CE marking in 2026?',
+    answer: 'MDR 2017/745 transition deadlines have passed, but Notified Body capacity and clinical-evidence expectations still lengthen dossier review for Class IIb implants and Class III devices. German manufacturers often parallel-track BfArM vigilance reporting, EUDAMED UDI registration, and PMCF plans because MDR technical files are more evidence-dense than legacy MDD submissions. Sponsors should build German launch timelines from Notified Body slot availability—not from historical MDD cycle times—and reserve budget for post-market surveillance commitments that funders now scrutinise during hospital tender evaluation.',
+  },
+  {
+    question: 'Which German hospital groups matter most for high-value device tenders?',
+    answer: 'Beyond the 34 university medical centres, Helios Kliniken, Asklepios, Sana, and Rhön-Klinikum run central category management that can standardise robot-assisted surgery, imaging upgrades, and implant portfolios across dozens of sites. Land-level hospital associations (KV) influence outpatient Hilfsmittel pathways that govern glucose monitoring, wound care, and rehabilitation devices. BioNixus maps account-level procurement norms—whether a trust negotiates nationally or site-by-site—before sizing Germany revenue, because DRG bundling hides device margin inside procedure payments until NUB or separate contracting is secured.',
+  },
+  {
     question: 'How does BioNixus support German medtech companies entering the GCC and MENA market?',
     answer: 'BioNixus supports German and European medical device manufacturers in entering and growing in GCC and MENA markets. Our services include: regulatory pathway mapping for SFDA (Saudi Arabia), MOHAP/DHA/DOH (UAE), HMC (Qatar), and all GCC competent authorities; hospital procurement intelligence at Saudi Arabia\'s MOH, NGHA, and private hospital networks; distributor network mapping and evaluation across all six GCC countries plus Egypt; primary research with biomedical engineers and clinical specialists; and comparative Germany vs. GCC commercial strategy analysis. BioNixus operates from London with in-country research teams across the GCC and Egypt.',
   },
@@ -62,7 +70,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-16',
     mainEntityOfPage: 'https://www.bionixus.com/germany-medical-devices-market-report',
   },
   {
@@ -77,7 +85,7 @@ const jsonLd = [
     countryName: "Germany",
     marketSlug: "germany",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-16",
   })
 ];
 
