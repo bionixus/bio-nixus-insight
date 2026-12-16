@@ -44,6 +44,18 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneMedDeviceFaqs([
     answer: 'India\'s NPPA (National Pharmaceutical Pricing Authority) extended its price control mandate to medical devices following the 2017 coronary stent price cap — one of the most significant government interventions in a device category globally. Coronary stents were capped at INR 7,260–27,890 (a reduction of 60–80% from pre-cap prices). Knee implants were also price-capped in 2017. The NPPA price control framework creates significant commercial risk for device categories that may become subject to pricing regulation. AMTZ (Andhra Pradesh MedTech Zone) and BioAsia engage with international device manufacturers to establish local manufacturing partnerships that may provide greater commercial flexibility under the PLI and price control frameworks.',
   },
   {
+    question: 'How does Ayushman Bharat change hospital device purchasing in India?',
+    answer: 'Ayushman Bharat PM-JAY expanded insurance coverage for secondary and tertiary hospitalisations for hundreds of millions of citizens, concentrating high-acuity procedures in empaneled hospitals that must meet quality standards to remain in the scheme. Device adoption in these facilities is shaped by package rates, utilisation audits, and state health agency purchasing—not only by metropolitan private hospitals. Manufacturers sizing India should segment PM-JAY empaneled tiers from premium corporate chains because procurement authority, brand sensitivity, and price tolerance differ materially between the two channels.',
+  },
+  {
+    question: 'What is the typical CDSCO import registration timeline for Class C and D devices?',
+    answer: 'Class C and D devices require CDSCO technical dossier review and manufacturing or import licensing through the Sugam portal, with State Licensing Authorities handling domestic sites and CDSCO overseeing imports. Abridged routes exist when CE or FDA clearance is already held, but local labelling, authorised agent appointment, and post-market vigilance obligations still apply. Planning assumptions of three to nine months from dossier acceptance to licence issuance are reasonable for novel implants or imaging systems, longer when clinical data gaps trigger queries. BioNixus aligns primary research with registration milestones so hospital surveys do not run before legal marketing status is clear.',
+  },
+  {
+    question: 'How do medical device parks and Make in India affect competitive dynamics?',
+    answer: 'Government-backed Medical Device Parks in Andhra Pradesh, Telangana, Tamil Nadu, and Himachal Pradesh offer shared testing, sterilisation, and export infrastructure that lowers fixed costs for domestic manufacturers. Combined with PLI incentives on incremental sales, these parks encourage local production in imaging components, consumables, and select implants that previously imported entirely from the US, EU, and Japan. International sponsors increasingly evaluate joint ventures or contract manufacturing inside India to defend share against price-capped categories and to supply GCC buyers familiar with Indian-made consumables. Park tenants often pair export documentation support with faster CDSCO liaison than standalone importers.',
+  },
+  {
     question: 'How does BioNixus support Indian medtech companies entering the GCC and MENA market?',
     answer: 'BioNixus supports Indian medical device manufacturers in entering GCC and MENA markets. India\'s growing medtech manufacturing base — particularly in diagnostics, consumables, and commodity medical supplies — has strong natural markets in GCC countries where Indian-manufactured products have established procurement histories. BioNixus provides SFDA (Saudi Arabia), MOHAP/DHA/DOH (UAE), HMC (Qatar), and GCC-wide regulatory pathway intelligence; NUPCO and hospital procurement data; distributor network mapping; and primary research with biomedical engineers and procurement managers. BioNixus operates from London with in-country research teams across the GCC and Egypt.',
   },
@@ -62,7 +74,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-16',
     mainEntityOfPage: 'https://www.bionixus.com/india-medical-devices-market-report',
   },
   {
@@ -77,7 +89,7 @@ const jsonLd = [
     countryName: "India",
     marketSlug: "india",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-16",
   })
 ];
 
