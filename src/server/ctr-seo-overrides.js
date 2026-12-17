@@ -674,6 +674,16 @@ export const CTR_SEO_BY_PATH = {
     description:
       'Top hematology market research companies 2026: BioNixus vs IQVIA, Oracle, Adelphi. Anonymous PRFs, line-of-therapy brand trackers, malignant + benign.',
   },
+  '/fmcg-companies-pakistan': {
+    title: 'Top FMCG Companies in Pakistan (2026) | Karachi & Lahore',
+    description:
+      '2026 list of FMCG companies in Pakistan — Unilever, Nestlé, Engro, National Foods, Shan, and regional leaders, with traditional trade and modern retail coverage.',
+  },
+  '/pharmaceutical-companies-bangladesh': {
+    title: 'Top 20 Pharmaceutical Companies in Bangladesh (2026 List)',
+    description:
+      '2026 ranking of pharmaceutical companies in Bangladesh — Square, Incepta, Beximco, Renata, Opsonin, and exporters, with DGDA registration and market context.',
+  },
   '/fmcg-companies-egypt': {
     title: 'Top FMCG Companies in Egypt (2026) | Traditional Trade',
     description:
