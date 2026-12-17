@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15",
+  "generatedAt": "2026-12-17",
   "source": "data/gsc/current-week/Pages.csv",
   "minImpressions": 100,
   "freezeWeeks": 8,
@@ -376,8 +376,11 @@
     },
     "/fmcg-companies-pakistan": {
       "impressions": 1402,
-      "frozenAt": "2026-10-04",
-      "override": null
+      "frozenAt": "2026-12-17",
+      "override": {
+        "title": "Top FMCG Companies in Pakistan (2026) | Karachi & Lahore",
+        "description": "2026 list of FMCG companies in Pakistan — Unilever, Nestlé, Engro, National Foods, Shan, and regional leaders, with traditional trade and modern retail coverage."
+      }
     },
     "/fmcg-companies-tunisia": {
       "impressions": 773,

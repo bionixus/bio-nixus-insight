@@ -2266,8 +2266,8 @@ async function main() {
     [`${BASE}/healthcare-market-research-italy`]: '2026-12-15',
     [`${BASE}/healthcare-market-research-new-zealand`]: '2026-12-15',
     [`${BASE}/uae-pharmaceutical-market-research`]: '2026-12-15',
-    [`${BASE}/turkey-healthcare-market-report`]: '2026-12-15',
-    [`${BASE}/brazil-healthcare-market-report`]: '2026-12-15',
+    [`${BASE}/turkey-healthcare-market-report`]: '2026-12-17',
+    [`${BASE}/brazil-healthcare-market-report`]: '2026-12-17',
   };
   for (const [loc, floor] of Object.entries(lastmodFloor)) {
     const meta = finalUrls.get(loc);

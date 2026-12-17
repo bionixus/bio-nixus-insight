@@ -52,6 +52,11 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does CONITEC budget-impact evidence differ from private ANS channel uptake?',
     answer: 'CONITEC incorporation decisions depend on SUS budget impact and cost-effectiveness from a public-payer perspective, while ANS-regulated private hospitals may adopt innovative therapies faster through supplementary insurance and premium institutions such as Albert Einstein and Sírio-Libanês. BioNixus separates SUS pathway research from ANS account intelligence so manufacturers do not assume a favourable CONITEC opinion automatically translates into private-sector share — or vice versa.',
   },
+  {
+    question: 'How should manufacturers interpret CMED price bands and state-level SUS procurement in Brazil?',
+    answer:
+      'CMED sets national PMC ceilings, but state health secretariats and municipal SUS buyers run their own tender calendars for high-volume molecules and hospital supplies. ANVISA registration alone does not predict which states will list a product in RENAME or hospital protocols in the same year. BioNixus tracks CONITEC decisions alongside state tender behaviour and ANS Rol expansions so forecasts reflect procurement reality—not only regulatory approval timelines.',
+  },
 ], 'brazil');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/brazil-healthcare-market-report');
@@ -67,7 +72,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-12-15',
+    dateModified: '2026-12-17',
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {
@@ -82,7 +87,7 @@ const jsonLd = [
     countryName: "Brazil",
     marketSlug: "brazil",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-12-15",
+    modifiedDate: "2026-12-17",
   })
 ];
 
