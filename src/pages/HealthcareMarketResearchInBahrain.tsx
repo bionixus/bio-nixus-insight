@@ -58,6 +58,16 @@ const faqItems = [
     answer:
       "King Hamad University Hospital (KHUH) is a major private academic hospital affiliated with the Royal College of Surgeons in Ireland (RCSI) Bahrain campus. Its academic mission and internationally trained specialist base make KHUH physicians disproportionately influential in guideline development and formulary decisions, making it a priority node in any Bahrain KOL mapping exercise.",
   },
+  {
+    question: 'How does Bahrain fit into a GCC sequential launch strategy?',
+    answer:
+      'Bahrain is often used as an early GCC cell because NHRA reviews are relatively fast, the hospital network is compact, and pricing decisions still participate in the wider Gulf reference-price chain once Saudi SFDA approval sets the regional anchor. Research here tests messaging, tender assumptions, and HTA evidence formats before you scale to Saudi Arabia or the UAE — without treating Bahrain volume as a proxy for Gulf-wide demand.',
+  },
+  {
+    question: 'What ethics and data rules apply to healthcare research in Bahrain?',
+    answer:
+      'Clinical and patient-facing studies typically require NHRA or institutional ethics review alongside documented informed consent and de-identified reporting. Commercial HCP attitude-and-usage work follows healthcare research standards: screened respondents, bilingual materials reviewed for clinical accuracy, and secure handling of any limited personal data. BioNixus documents governance in the proposal so medical affairs and compliance teams can sign off before fieldwork starts.',
+  },
 ];
 
 const jsonLd = [

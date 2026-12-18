@@ -48,6 +48,21 @@ const faqItems = [
     answer:
       "Yes. BioNixus designs and executes South Korean patient and HCP research in compliance with Korea's Personal Information Protection Act (PIPA / 개인정보 보호법) and relevant IRB data privacy standards. All research involves documented informed consent, de-identified reporting, and secure data handling.",
   },
+  {
+    question: 'How does the HIRA and NHIS positive list process affect market research?',
+    answer:
+      'A product can be MFDS-approved but commercially constrained until HIRA completes pharmacoeconomic review and NHIS lists it on the positive reimbursement list. Research should map where physicians pause initiation — formulary gap, patient co-pay shock, or hospital budget caps — rather than assuming approval equals uptake. BioNixus designs payer-adjacent interviews and hospital formulary modules aligned to that sequence.',
+  },
+  {
+    question: 'How much does healthcare market research cost in South Korea?',
+    answer:
+      'Custom healthcare market research in South Korea typically ranges from $10,000 to $60,000 depending on methodology, sample size, and whether HIRA payer depth and Big 5 hospital KOL work are included. Korean-language fieldwork and scarce-specialty recruitment add planning time but are essential for clinically valid HCP data; BioNixus confirms feasibility before sample is committed.',
+  },
+  {
+    question: 'How does biosimilar and biologic switching show up in Korean research?',
+    answer:
+      'HIRA sets biosimilar substitution and discount expectations that shape hospital purchasing and outpatient persistence. Studies should capture pharmacist substitution confidence, physician comfort with interchangeability narratives, and originator-defence levers — not only stated guideline intent — because switching policy converts quickly into tender and clinic behaviour in Korea.',
+  },
 ];
 
 const jsonLd = [

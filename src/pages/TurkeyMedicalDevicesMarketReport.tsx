@@ -44,6 +44,18 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneMedDeviceFaqs([
     answer: 'Turkey attracted approximately 1.5 million medical tourists in 2025, generating approximately USD 2.5 billion in medical tourism revenue. Key medical tourism specialties include: hair transplantation (Turkey is the global leader — 500,000+ procedures annually), dental (implants, veneers), aesthetic surgery, ophthalmology (LASIK, cataract), oncology, and cardiac surgery. Private hospitals serving the medical tourism segment — particularly those in Istanbul — procure premium devices to attract international patients comparing quality with EU or GCC alternatives. The medical tourism dynamic means premium device acceptance at private Turkish hospitals significantly exceeds what the domestic patient economy alone would justify, creating a commercially attractive channel for international device manufacturers.',
   },
   {
+    question: 'How does the SGK SUT list govern outpatient versus inpatient device reimbursement?',
+    answer: 'Turkey\'s SGK Sağlık Uygulama Tebliği (SUT) specifies which procedures, materials, and devices attract public reimbursement, with separate pathways for inpatient hospital DRG bundles and outpatient ancillaries. Devices not explicitly listed may require exceptional-use applications or remain cash-pay through private insurance. Medtech teams must map SUT coverage codes to intended clinical setting—cosmetic, dental-tourism, and robotics-led procedures often sit outside standard SGK bundles even when clinically available at private hospitals.',
+  },
+  {
+    question: 'Why do CE-marked devices still need TİTCK registration before Turkish hospital tenders?',
+    answer: 'TİTCK recognises EU technical files for many device classes, but marketing in Turkey still requires national registration, Turkish labelling, and an authorised representative regardless of CE status. Hospital groups such as Medical Park, Medicana, and Acıbadem run due diligence on registration certificates before listing robotics, imaging, or implant lines in tourism-facing facilities. BioNixus recommends aligning KOL and procurement research with TİTCK approval milestones so survey data reflects legally promoted products, not parallel imports or demonstration units.',
+  },
+  {
+    question: 'Which Turkish hospital chains drive premium device adoption?',
+    answer: 'Medical Park, Medicana, Acıbadem, and Memorial compete for regional patients with robotics, advanced imaging, and aesthetic device portfolios marketed in Arabic and English as well as Turkish. University hospitals such as Hacettepe and Istanbul University anchor high-complexity adoption but follow SGK-driven budgeting cycles across Anatolia and coastal provinces. Device forecasts should weight private-group capital expenditure separately from public SGK volume because tender calendars, brand positioning, and acceptable price bands differ materially between the two.',
+  },
+  {
     question: 'How does BioNixus support Turkish medtech companies entering the GCC and MENA market?',
     answer: 'BioNixus supports Turkish medical device manufacturers in entering GCC and MENA markets. Turkish medtech companies — particularly in dental devices, ophthalmology, and aesthetic medicine — have growing GCC market presence. Turkey\'s CE marking adoption creates regulatory evidence directly usable for GCC registrations (SFDA accepts CE; MOHAP accepts CE). BioNixus provides SFDA, MOHAP/DHA/DOH, HMC, and GCC-wide regulatory pathway intelligence; hospital and clinic procurement data; distributor network mapping; and primary research with clinical specialists across the GCC. The Turkey-GCC commercial corridor is strategically significant — Turkey and the GCC share strong trade and cultural relationships that support medical device commercial development.',
   },
@@ -62,7 +74,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-16',
     mainEntityOfPage: 'https://www.bionixus.com/turkey-medical-devices-market-report',
   },
   {
@@ -77,7 +89,7 @@ const jsonLd = [
     countryName: "Turkey",
     marketSlug: "turkey",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-16",
   })
 ];
 
@@ -117,7 +129,8 @@ const TurkeyMedicalDevicesMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Turkey is the largest medical device market between Europe and the GCC — combining CE marking regulatory alignment with a fast-growing private hospital sector and the world's most active medical tourism industry for aesthetic and surgical procedures. The Turkey-GCC commercial corridor for medical devices is strategically significant and growing.</p>
-          <p className="text-muted-foreground leading-relaxed">See also: <Link to="/turkey-healthcare-market-report" className="text-primary hover:underline font-medium">Turkey Healthcare Market Report</Link> and <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">GCC Medical Devices Market Report</Link>.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">See also: <Link to="/turkey-healthcare-market-report" className="text-primary hover:underline font-medium">Turkey Healthcare Market Report</Link> and <Link to="/gcc-medical-devices-market-report" className="text-primary hover:underline font-medium">GCC Medical Devices Market Report</Link>.</p>
+          <p className="text-muted-foreground leading-relaxed">For launch planning, segment Istanbul and Ankara private hospitals that compete for MENA medical tourists from standalone SGK-contracted provincial facilities—device price lists, robotics marketing, and cash-pay aesthetic lines diverge sharply between those channels even under the same TİTCK registration certificate. BioNixus field teams map both channels before sizing robotic surgery, imaging, or dental-tourism device tenders.</p>
         </div>
       </section>
               <MarketIntelligenceSections marketSlug="turkey" countryName="Turkey" variant="medical-devices" />
