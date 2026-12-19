@@ -57,6 +57,11 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     answer:
       'CMED sets national PMC ceilings, but state health secretariats and municipal SUS buyers run their own tender calendars for high-volume molecules and hospital supplies. ANVISA registration alone does not predict which states will list a product in RENAME or hospital protocols in the same year. BioNixus tracks CONITEC decisions alongside state tender behaviour and ANS Rol expansions so forecasts reflect procurement reality—not only regulatory approval timelines.',
   },
+  {
+    question: 'How do ANVISA medical-device registration and DRG-style hospital payments affect medtech uptake in Brazil?',
+    answer:
+      'Medical devices follow ANVISA risk-class registration paths distinct from drug dossiers, while hospital payment reforms and private ANS Rol updates can speed or delay adoption independent of SUS incorporation. BioNixus segments device programmes by public SUS procurement, premium private hospital groups, and distributor-led channels so medtech forecasts do not treat Brazil like a single national formulary.',
+  },
 ], 'brazil');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/brazil-healthcare-market-report');
@@ -72,7 +77,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-12-17',
+    dateModified: '2026-12-19',
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {
@@ -87,7 +92,7 @@ const jsonLd = [
     countryName: "Brazil",
     marketSlug: "brazil",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-12-17",
+    modifiedDate: "2026-12-19",
   })
 ];
 

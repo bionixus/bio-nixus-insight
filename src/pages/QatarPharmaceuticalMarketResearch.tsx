@@ -122,6 +122,11 @@ const faqItems = [
     answer:
       'Yes. We align qualitative depth with declared national priorities — chronic disease, cancer care, rare disease, digital health — and test whether physician and payer stakeholders see new therapies as filling a named strategic gap or competing for the same budget envelope. That lens helps medical and access teams position value for institutional buyers rather than repeating global value dossiers that do not reference Qatar’s public-sector planning.',
   },
+  {
+    question: 'How does Sidra Medicine influence rare-disease and paediatric adoption in Qatar?',
+    answer:
+      'Sidra Medicine concentrates subspecialist referral volume for paediatric and women’s health programmes that spill into adult transition pathways. BioNixus interviews Sidra-affiliated investigators, hospital pharmacists, and referring physicians so launch teams understand when MoPH registration will convert into protocol adoption — especially for rare oncology, metabolic, and gene-therapy assets where HMC and Sidra committees overlap.',
+  },
 ];
 
 const geoPoints = [

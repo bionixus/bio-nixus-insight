@@ -58,6 +58,11 @@ const faqItems = [
     answer:
       'Yes. National AIFA PFN listing does not guarantee uniform uptake when regional SSR formularies, nota limitative, or hospital-group tender rules delay initiation. We measure prescriber confidence in switching, pharmacist substitution behaviour, and Lombardia/Lazio/Veneto-specific access friction so medical and access teams can separate national approval success from regional revenue risk.',
   },
+  {
+    question: 'Can BioNixus support CE-marked medical device launches under the Italian hospital procurement calendar?',
+    answer:
+      'Yes. Device uptake depends on regional SSR tender windows, IRCCS committee review, and AIFA-adjacent reimbursement quirks for high-cost technologies. We recruit hospital procurement, clinical engineering, and specialist users so device forecasts align with Italian purchasing calendars — not only CE certification status.',
+  },
 ];
 
 const jsonLd = [

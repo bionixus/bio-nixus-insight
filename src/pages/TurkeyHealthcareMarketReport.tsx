@@ -71,7 +71,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-12-17',
+    dateModified: '2026-12-19',
     mainEntityOfPage: 'https://www.bionixus.com/turkey-healthcare-market-report',
   },
   {
@@ -86,7 +86,7 @@ const jsonLd = [
     countryName: "Turkey",
     marketSlug: "turkey",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-12-17",
+    modifiedDate: "2026-12-19",
   })
 ];
 
@@ -141,7 +141,9 @@ const TurkeyHealthcareMarketReport = () => (
               <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">global healthcare market research hub</Link>{' '}and our{' '}
               <Link to="/market-research-healthcare" className="text-primary hover:underline font-medium">healthcare market research services</Link>. For therapy-segmented demand and access analysis, see our{' '}
               <Link to="/pharmaceutical-therapy-areas" className="text-primary hover:underline font-medium">pharmaceutical therapy-area coverage</Link>. For TITCK registration steps and a Turkey pharma company directory, see{' '}
-              <Link to="/blog/turkey-pharmaceutical-market-2026-titck-top-companies" className="text-primary hover:underline font-medium">Turkey Pharmaceutical Market 2026: Size, TITCK &amp; Top Companies</Link>.
+              <Link to="/blog/turkey-pharmaceutical-market-2026-titck-top-companies" className="text-primary hover:underline font-medium">Turkey Pharmaceutical Market 2026: Size, TITCK &amp; Top Companies</Link>. For device tenders and PMDA-adjacent exports into MENA, pair this report with our{' '}
+              <Link to="/turkey-medical-devices-market-report" className="text-primary hover:underline font-medium">Turkey medical devices market report</Link>{' '}and{' '}
+              <Link to="/pharmaceutical-companies-turkey" className="text-primary hover:underline font-medium">pharmaceutical companies in Turkey directory</Link>.
             </p>
             <ReportMidPageCta config={REPORT_CONVERSION} className="mt-8" />
           </div>

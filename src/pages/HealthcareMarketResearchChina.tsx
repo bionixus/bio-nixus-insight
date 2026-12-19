@@ -58,6 +58,11 @@ const faqItems = [
     answer:
       'Custom China healthcare programs typically fall in a $10,000–$60,000 band depending on Tier 3A hospital coverage, province spread, qualitative depth, and payer modules. Multi-city oncology or rare-disease KOL work costs more than a single-metropolitan HCP wave; BioNixus issues a scoped proposal within about 48 hours once therapy, audience, and decision gate are defined.',
   },
+  {
+    question: 'How should sponsors research provincial PRLS lists alongside national NRDL decisions?',
+    answer:
+      'Provincial PRLS supplementary formulary decisions can unlock uptake in wealthy coastal provinces before national NRDL renegotiation cycles complete. BioNixus layers hospital-level formulary checks with provincial payer interviews so access forecasts reflect which provinces actually list a SKU — not NMPA approval or NRDL headline inclusion alone.',
+  },
 ];
 
 const jsonLd = [
