@@ -32,7 +32,9 @@ export function getIndexNowConfig() {
     key,
     baseUrl,
     host: new URL(baseUrl).hostname,
-    keyLocation: `${baseUrl}/api/indexnow-key`,
+    // IndexNow verifies a key file named {key}.txt. /api/indexnow-key returns the
+    // same key, but the API rejects that location with HTTP 422.
+    keyLocation: `${baseUrl}/${key}.txt`,
     endpoint,
   };
 }

@@ -45,7 +45,8 @@ async function submitToIndexNow(urls: string[]) {
 
   const baseUrl = getBaseUrl()
   const host = new URL(baseUrl).hostname
-  const keyLocation = `${baseUrl}/api/indexnow-key`
+  // IndexNow verifies a key file named {key}.txt. /api/indexnow-key is rejected.
+  const keyLocation = `${baseUrl}/${key}.txt`
   const endpoint = process.env.INDEXNOW_ENDPOINT || 'https://api.indexnow.org/indexnow'
 
   const resp = await fetch(endpoint, {
