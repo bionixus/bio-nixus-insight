@@ -47,6 +47,20 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus serve Turkey-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Turkish pharmaceutical and medical device companies in expanding into GCC and MENA markets. Turkey\'s pharma industry (including major exporters such as Abdi İbrahim, Eczacıbaşı, Zentiva Turkey) has natural market connections to MENA. BioNixus provides SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender intelligence; physician panel surveys; and comparative Turkey vs. GCC market intelligence. Turkey\'s medical device and pharmaceutical manufacturers — particularly generic and biosimilar producers — have significant commercial opportunities in GCC markets where BioNixus provides the access intelligence needed.',
   },
+  {
+    question: 'What should manufacturers know about Turkish medical tourism and cross-border prescribing?',
+    answer: 'Turkey attracts more than 1.5 million medical tourists annually, many from MENA countries seeking oncology, fertility, orthopaedic, and aesthetic procedures in Istanbul and Ankara private hospitals. TİTCK-registered products used in tourism hospitals may follow different cash-pay pricing and protocol norms than SGK-contracted facilities. BioNixus segments medical-tourism accounts from domestic SGK volume when sizing uptake, so global teams do not confuse tourism-led brand visibility with sustainable SUT-listed revenue.',
+  },
+  {
+    question: 'How do Turkish biosimilar substitution and hospital-group procurement shape launch sequencing?',
+    answer:
+      'SGK applies aggressive biosimilar substitution rules and hospital groups such as Acıbadem, Memorial, and Medical Park negotiate device and biologic portfolios across dozens of facilities. Launch teams need separate evidence for SUT-listed volume, private cash-pay accounts, and export-oriented manufacturing that supplies MENA distributors. BioNixus maps which account archetype will carry first revenue before global teams commit Turkey list prices tied to EU reference baskets.',
+  },
+  {
+    question: 'How should global teams align Turkey TİTCK registration with MENA export planning?',
+    answer:
+      'TİTCK recognition of EMA authorisations accelerates national filing, but SGK reimbursement and private hospital cash-pay pricing still require Turkey-specific health economics. Manufacturers exporting to Iraq, Libya, or GCC distributors should model Turkey as both a revenue market and a regulatory reference — BioNixus separates domestic SUT uptake from export-led brand visibility when sizing.',
+  },
 ], 'turkey');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/turkey-healthcare-market-report');
@@ -62,7 +76,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-20',
     mainEntityOfPage: 'https://www.bionixus.com/turkey-healthcare-market-report',
   },
   {
@@ -77,7 +91,7 @@ const jsonLd = [
     countryName: "Turkey",
     marketSlug: "turkey",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-19",
   })
 ];
 
@@ -132,7 +146,9 @@ const TurkeyHealthcareMarketReport = () => (
               <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">global healthcare market research hub</Link>{' '}and our{' '}
               <Link to="/market-research-healthcare" className="text-primary hover:underline font-medium">healthcare market research services</Link>. For therapy-segmented demand and access analysis, see our{' '}
               <Link to="/pharmaceutical-therapy-areas" className="text-primary hover:underline font-medium">pharmaceutical therapy-area coverage</Link>. For TITCK registration steps and a Turkey pharma company directory, see{' '}
-              <Link to="/blog/turkey-pharmaceutical-market-2026-titck-top-companies" className="text-primary hover:underline font-medium">Turkey Pharmaceutical Market 2026: Size, TITCK &amp; Top Companies</Link>.
+              <Link to="/blog/turkey-pharmaceutical-market-2026-titck-top-companies" className="text-primary hover:underline font-medium">Turkey Pharmaceutical Market 2026: Size, TITCK &amp; Top Companies</Link>. For device tenders and PMDA-adjacent exports into MENA, pair this report with our{' '}
+              <Link to="/turkey-medical-devices-market-report" className="text-primary hover:underline font-medium">Turkey medical devices market report</Link>{' '}and{' '}
+              <Link to="/pharmaceutical-companies-turkey" className="text-primary hover:underline font-medium">pharmaceutical companies in Turkey directory</Link>.
             </p>
             <ReportMidPageCta config={REPORT_CONVERSION} className="mt-8" />
           </div>

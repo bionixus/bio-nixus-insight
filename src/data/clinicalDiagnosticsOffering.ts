@@ -284,6 +284,36 @@ export const faqItems = [
     answer:
       'Book an alignment call on use-case, sample grid, market focus, and timeline. BioNixus issues a definitive statement of work, then kickoff with scoping note and source plan in week one.',
   },
+  {
+    question: 'How does QC diagnostics research differ from general IVD syndicated data?',
+    answer:
+      'Syndicated panels answer installed base and share at rollup level. QC and middleware programmes need branch-level behaviour: how labs validate runs, when they switch control lots, how middleware gates releases, and which EQA participation signals trust. BioNixus designs instruments around those operational decisions rather than repeating vendor share tables.',
+  },
+  {
+    question: 'What procurement logic should immunohematology studies capture in GCC hospitals?',
+    answer:
+      'Blood-bank automation, gel versus tube workflows, donor-screening versus patient-testing mix, and NUPCO or ministry tender calendars change competitive battles independently of clinical preference. Phase 2 procurement interviews explain bundle scoring and substitution rules that quantitative field alone cannot infer.',
+  },
+  {
+    question: 'Can clinical diagnostics research align with medtech market reports BioNixus publishes?',
+    answer:
+      'Yes. Country device reports on Saudi Arabia, UAE, Egypt, and GCC sizing provide regulatory and procurement context; this offering adds lab-line depth for QC and IH. Sponsors use reports for market structure and commission the programme when account-level behaviour must be validated.',
+  },
+  {
+    question: 'How does BioNixus localise diagnostics fieldwork across MENA and Europe?',
+    answer:
+      'Harmonised cores keep multi-country governance comparable while screeners respect local accreditation bodies, public versus private lab mixes, and language requirements. Gulf programmes use bilingual moderators; EU5 cells embed regional HTA and tender idiom without diluting analytics comparability.',
+  },
+  {
+    question: 'What mistakes should sponsors avoid when scoping diagnostics market research?',
+    answer:
+      'Treating hospital IVD spend as a single funnel, ignoring blood-bank autonomy from central procurement, or fielding before feasibility confirms scarce specialist pools are common failure modes. BioNixus validates respondent routes in week one and documents screen-failure expectations before full launch.',
+  },
+  {
+    question: 'Who should sponsor clinical diagnostics market research inside a pharma or medtech organisation?',
+    answer:
+      'IVD franchise leads, blood-bank portfolio owners, and regional market-access teams commissioning GCC or EU5 expansion most often own the brief. BioNixus aligns stakeholders in week zero so QC middleware questions and IH automation modules share one programme spine instead of duplicating hospital outreach.',
+  },
 ];
 
 /** @deprecated Use CLINICAL_DIAGNOSTICS_PATH — redirect target for legacy URL */

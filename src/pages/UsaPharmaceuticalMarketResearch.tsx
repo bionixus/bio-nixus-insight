@@ -61,6 +61,26 @@ const faqItems = [
     answer:
       'Yes. US modules can run standalone or with comparable cells in the UK, Germany, France, Brazil, Saudi Arabia, or UAE using consistent instruments — enabling global portfolio committees to benchmark US market dynamics against international markets with one research partner.',
   },
+  {
+    question: 'When should a US brand team commission primary research instead of syndicated prescription data?',
+    answer:
+      'Syndicated audit and claims feeds answer national share and trend questions. Commission primary research when a PBM medical director blocks prior authorization, an integrated delivery network P&T committee delists your brand, or a launch committee needs message testing at named accounts. BioNixus is built for those decision moments — IRB-compliant HCP work, paired physician–payer qual, and account-level competitive intelligence that dashboards rarely explain.',
+  },
+  {
+    question: 'How does BioNixus handle scarce US specialist recruitment for oncology and rare disease?',
+    answer:
+      'Scarce specialties require NCI-designated cancer centre networks, rare-disease registries, and patient-advocacy routing rather than broad email panels. BioNixus documents verification steps, screen failure expectations, and timeline buffers before fielding so sponsors do not discover feasibility limits after instruments are finalised.',
+  },
+  {
+    question: 'What timeline should US pharmaceutical market research programmes expect in 2026?',
+    answer:
+      'Focused physician surveys typically complete in three to four weeks once IRB pathways are clear. Mixed-method access programmes with PBM interviews, KOL depth work, and advisory modules usually run six to ten weeks depending on therapy area and respondent scarcity. Oncology and rare-disease KOL mapping may need extended planning when multiple academic medical centres must be represented in one readout.',
+  },
+  {
+    question: 'How should US teams link pharmaceutical research to the healthcare market research hub?',
+    answer:
+      'Pharmaceutical BOFU pages such as this one pair with the United States healthcare market research landing and therapy-area indices. BioNixus keeps instruments aligned so commercial, medical, and access teams cite one evidence story across FDA launch work, PBM negotiations, and lifecycle tracking.',
+  },
 ];
 
 const geoPoints = [
@@ -105,7 +125,7 @@ const jsonLd = [
     url: PAGE_URL,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-20',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'BioNixus' },
   },
