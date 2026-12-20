@@ -63,6 +63,16 @@ const faqItems = [
     answer:
       'We send a scoped, project-priced proposal within 48 hours of a brief. Priority modules typically move to field-ready instruments in 2–4 weeks.',
   },
+  {
+    question: 'How does UAE pharmaceutical research reflect the December 2025 EDE transition?',
+    answer:
+      'Federal pricing and registration workflows moved under the Emirates Drug Establishment (EDE) from MOHAP in December 2025, while DHA and DOH still govern emirate-level formulary and reimbursement. BioNixus separates EDE registration and price-file expectations from Dubai and Abu Dhabi payer committees so access evidence matches the authority that will actually approve uptake — not a blended “UAE average” assumption.',
+  },
+  {
+    question: 'Does BioNixus research Abu Dhabi UPP markup-only reimbursement for innovators?',
+    answer:
+      'Yes. Department of Health – Abu Dhabi’s Unified Purchasing Program reimburses markup only on flagged medicines within Thiqa and mandated benefits, which changes net-to-hospital economics for innovators. We interview procurement, medical-policy, and insurer stakeholders to document how UPP shifts listing conversations, and we model scenarios sponsors can use before ex-factory price publication.',
+  },
 ];
 
 const services = [
