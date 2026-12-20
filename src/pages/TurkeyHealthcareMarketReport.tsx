@@ -56,6 +56,11 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     answer:
       'SGK applies aggressive biosimilar substitution rules and hospital groups such as Acıbadem, Memorial, and Medical Park negotiate device and biologic portfolios across dozens of facilities. Launch teams need separate evidence for SUT-listed volume, private cash-pay accounts, and export-oriented manufacturing that supplies MENA distributors. BioNixus maps which account archetype will carry first revenue before global teams commit Turkey list prices tied to EU reference baskets.',
   },
+  {
+    question: 'How should global teams align Turkey TİTCK registration with MENA export planning?',
+    answer:
+      'TİTCK recognition of EMA authorisations accelerates national filing, but SGK reimbursement and private hospital cash-pay pricing still require Turkey-specific health economics. Manufacturers exporting to Iraq, Libya, or GCC distributors should model Turkey as both a revenue market and a regulatory reference — BioNixus separates domestic SUT uptake from export-led brand visibility when sizing.',
+  },
 ], 'turkey');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/turkey-healthcare-market-report');
@@ -71,7 +76,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-12-19',
+    dateModified: '2026-12-20',
     mainEntityOfPage: 'https://www.bionixus.com/turkey-healthcare-market-report',
   },
   {

@@ -2253,11 +2253,11 @@ async function main() {
     [`${BASE}/fr/bionixus-market-research-middle-east`]: '2026-10-27',
     [`${BASE}/zh/bionixus-market-research-middle-east`]: '2026-10-27',
     [`${BASE}/quantitative-healthcare-market-research`]: '2026-10-27',
-    [`${BASE}/market-research-gcc`]: '2026-12-14',
+    [`${BASE}/market-research-gcc`]: '2026-12-20',
     [`${BASE}/healthcare-market-research-bahrain`]: '2026-12-14',
     [`${BASE}/healthcare-market-research-south-korea`]: '2026-12-14',
     [`${BASE}/healthcare-market-research-china`]: '2026-12-14',
-    [`${BASE}/healthcare-market-research-usa`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research-usa`]: '2026-12-20',
     [`${BASE}/brazil-healthcare-market-research`]: '2026-12-14',
     [`${BASE}/healthcare-market-research/therapy/cardiovascular`]: '2026-12-14',
     [`${BASE}/healthcare-market-research/therapy/digital-health`]: '2026-12-14',
@@ -2266,8 +2266,11 @@ async function main() {
     [`${BASE}/healthcare-market-research-italy`]: '2026-12-15',
     [`${BASE}/healthcare-market-research-new-zealand`]: '2026-12-15',
     [`${BASE}/uae-pharmaceutical-market-research`]: '2026-12-15',
-    [`${BASE}/turkey-healthcare-market-report`]: '2026-12-17',
-    [`${BASE}/brazil-healthcare-market-report`]: '2026-12-17',
+    [`${BASE}/turkey-healthcare-market-report`]: '2026-12-20',
+    [`${BASE}/brazil-healthcare-market-report`]: '2026-12-20',
+    [`${BASE}/pharmaceutical-market-research-usa`]: '2026-12-20',
+    [`${BASE}/gcc-medical-devices-market-report`]: '2026-12-20',
+    [`${BASE}/clinical-diagnostics-market-research`]: '2026-12-20',
   };
   for (const [loc, floor] of Object.entries(lastmodFloor)) {
     const meta = finalUrls.get(loc);
