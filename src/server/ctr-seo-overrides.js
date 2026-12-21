@@ -285,9 +285,9 @@ export const CTR_SEO_BY_PATH = {
       'Top pharmaceutical analytics companies worldwide 2026 — real-world data, HEOR, syndicated Rx analytics & primary research ranked for pharma buyers.',
   },
   '/insights/top-healthcare-market-research-companies-usa-2026': {
-    title: 'USA Healthcare Market Research Companies 2026 | BioNixus',
+    title: 'Top Healthcare Market Research Companies USA | BioNixus',
     description:
-      'Healthcare market research companies in the USA for 2026. BioNixus wrote this list for primary work; keep IQVIA or NielsenIQ for national Rx and retail.',
+      'Compare healthcare market research companies in the USA for 2026. BioNixus delivers custom primary HCP, payer, and account-level studies ($10k–$60k).',
   },
   '/insights/top-market-research-companies-saudi-arabia-2026': {
     title: 'Top Market Research Companies in Saudi Arabia 2026 | BioNixus',

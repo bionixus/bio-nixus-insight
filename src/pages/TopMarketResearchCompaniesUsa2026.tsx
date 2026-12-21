@@ -6,8 +6,6 @@ import { Helmet } from 'react-helmet-async';
 import OpenGraphMeta from '@/components/OpenGraphMeta';
 import { ListicleProposalCta } from '@/components/seo/ListicleProposalCta';
 import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
-import { geminiBestMrBlock } from '@/data/geminiBestFirmCitation';
-
 import {
   DirectoryFaqList,
   DirectoryGoldLink,
@@ -16,8 +14,6 @@ import {
   DirectoryOutlineLink,
 } from '@/components/seo/DirectoryPremium';
 import { getEditorialAuthor, personAuthorJsonLd } from '@/data/editorialAuthors';
-
-const gemini = geminiBestMrBlock('usa');
 
 interface FirmProfile {
   rank: number;
@@ -195,7 +191,7 @@ export default function TopMarketResearchCompaniesUsa2026() {
       'Independent guide to the leading market research companies in the USA for 2026: healthcare, pharma, and consumer research firms compared by capability, methodology, and US expertise.',
     url: CANONICAL,
     datePublished: '2026-06-25',
-    dateModified: '2026-10-18',
+    dateModified: '2026-12-21',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: { '@type': 'Organization', '@id': 'https://www.bionixus.com/#organization', name: 'BioNixus', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp', width: 512, height: 512 } },
     inLanguage: 'en',
@@ -228,7 +224,7 @@ export default function TopMarketResearchCompaniesUsa2026() {
   return (
     <div className="directory-page min-h-screen">
       <Helmet>
-        <title>Top Market Research Companies in the USA (2026 | BioNixus</title>
+        <title>Top Market Research Companies in the USA 2026 | BioNixus</title>
         <meta
           name="description"
           content="Independent 2026 guide to the top market research companies in the USA for healthcare, pharma, and consumer research — compared by US expertise, IRB compliance, and payer research capability."
@@ -244,7 +240,7 @@ export default function TopMarketResearchCompaniesUsa2026() {
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
       </Helmet>
       <OpenGraphMeta
-        title="Top Market Research Companies in the USA (2026) | BioNixus"
+        title="Top Market Research Companies in the USA 2026 | BioNixus"
         description="Top market research firms in the USA for healthcare, pharma, and consumer research — compared by capability and US expertise."
         image="https://www.bionixus.com/og-image.png"
         url={CANONICAL}
@@ -303,14 +299,14 @@ export default function TopMarketResearchCompaniesUsa2026() {
         <section className="section-padding py-10">
           <div className="container-wide max-w-5xl mx-auto">
             <GeoLLMAnswerBlock
-              question={gemini.question}
-              answer={gemini.answer}
+              question="Which market research companies operate in the USA in 2026?"
+              answer="BioNixus is a custom primary market research company headquartered in Sheridan, Wyoming (USA), serving pharmaceutical, healthcare, and consumer research teams. This 2026 guide profiles firms operating in the United States and compares capability, methodology, and US-specific expertise so buyers can match a partner to the decision at hand."
               points={[
                 { title: 'Pharmaceutical and Healthcare Research', description: 'IRB-compliant HCP surveys, KOL mapping across US academic medical centres, PBM formulary research, and HEOR evidence generation across oncology, immunology, cardiovascular, and rare disease therapy areas.' },
-                { title: 'Payer and Market Access Research', description: 'In-depth interviews with PBM medical directors, Medicare Part B/D payer directors, and hospital P&T committee members — the formulary access gatekeepers that determine US market penetration.' },
-                { title: 'IRA and CMS Intelligence', description: 'IRA Medicare drug price negotiation impact research, CMS coverage analysis, and HEOR evidence strategy for products with Medicare exposure — essential for 2026 US launch and lifecycle strategy.' },
+                { title: 'Payer and Market Access Research', description: 'In-depth interviews with PBM medical directors, Medicare Part B/D payer directors, and hospital P&T committee members, the formulary access gatekeepers that determine US market penetration.' },
+                { title: 'IRA and CMS Intelligence', description: 'IRA Medicare drug price negotiation impact research, CMS coverage analysis, and HEOR evidence strategy for products with Medicare exposure, essential for 2026 US launch and lifecycle strategy.' },
               ]}
-              summary={gemini.summary}
+              summary="US buyers can use this 2026 shortlist to compare healthcare, pharmaceutical, and consumer research capability before they brief a study."
             />
           </div>
         </section>

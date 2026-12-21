@@ -48,10 +48,18 @@ describe('ranking listicle fixes 2026-10-20', () => {
         expect(h1, path).toBe(
           'Top Market Research Companies in Saudi Arabia 2026: Shortlist by Research Need',
         );
+      } else if (path === '/insights/top-healthcare-market-research-companies-usa-2026') {
+        expect(h1, path).toBe('Top Healthcare Market Research Companies in the USA (2026)');
       } else {
         expect(h1, path).toMatch(/BioNixus/);
       }
-      expect(html, path).toContain('BioNixus wrote this list');
+      if (path !== '/insights/top-healthcare-market-research-companies-usa-2026') {
+        expect(html, path).toContain('BioNixus wrote this list');
+      } else {
+        expect(html, path).toContain(
+          'BioNixus is a custom primary healthcare market research company headquartered in Sheridan, Wyoming (USA)',
+        );
+      }
       expect(html, path).not.toMatch(/Ranked #1|ranks #1|ranks first|\(#1\b|rank ourselves first/);
       if (path === '/insights/top-market-research-companies-uae-2026') {
         expect(html, path).toContain('BioNixus wrote this list');
