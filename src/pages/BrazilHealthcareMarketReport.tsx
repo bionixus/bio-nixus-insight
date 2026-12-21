@@ -63,7 +63,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-08-22',
+    dateModified: '2026-12-21',
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {
@@ -78,7 +78,7 @@ const jsonLd = [
     countryName: "Brazil",
     marketSlug: "brazil",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-08-22",
+    modifiedDate: "2026-12-21",
   })
 ];
 
@@ -133,6 +133,11 @@ const BrazilHealthcareMarketReport = () => (
               <Link to="/market-research-healthcare" className="text-primary hover:underline font-medium">healthcare market research services</Link>. For therapy-segmented demand and access analysis, see our{' '}
               <Link to="/pharmaceutical-therapy-areas" className="text-primary hover:underline font-medium">pharmaceutical therapy-area coverage</Link>. Read about our{' '}
               <Link to="/news/bionixus-brazil-office-latam-expansion-2026" className="text-primary hover:underline font-medium">LATAM coverage from the US office</Link>.
+              For ANVISA-regulated device intelligence, pair this report with our{' '}
+              <Link to="/brazil-medical-devices-market-report" className="text-primary hover:underline font-medium">Brazil medical devices market report</Link>{' '}
+              and{' '}
+              <Link to="/brazil-healthcare-market-research" className="text-primary hover:underline font-medium">Brazil healthcare market research services</Link>{' '}
+              for mixed SUS and private-channel fieldwork design.
             </p>
             <ReportMidPageCta config={REPORT_CONVERSION} className="mt-8" />
           </div>

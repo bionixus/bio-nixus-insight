@@ -278,6 +278,8 @@ const rawRoutes: RouteObject[] = [
   { path: '/zh/bionixus-market-research-middle-east', element: <ZhBionixusMarketResearchMiddleEast /> },
   { path: '/bionixus-middle-east-africa', element: <BionixusMiddleEastAfrica /> },
   { path: '/bionixus-vs-iqvia-mena', element: <Navigate to="/iqvia-alternative" replace /> },
+  { path: '/bionixus-alternatives', element: <Navigate to="/iqvia-alternative" replace /> },
+  { path: '/bionixus-alternative', element: <Navigate to="/iqvia-alternative" replace /> },
   { path: '/bionixus-vs-nielsen', element: <Navigate to="/nielsen-alternative" replace /> },
   { path: '/bionixus-vs-nielseniq', element: <Navigate to="/nielsen-alternative" replace /> },
   { path: '/nielseniq-alternative', element: <Navigate to="/nielsen-alternative" replace /> },

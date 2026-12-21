@@ -284,6 +284,16 @@ export const faqItems = [
     answer:
       'Book an alignment call on use-case, sample grid, market focus, and timeline. BioNixus issues a definitive statement of work, then kickoff with scoping note and source plan in week one.',
   },
+  {
+    question: 'How is clinical diagnostics market research different from syndicated IVD trackers?',
+    answer:
+      'Syndicated feeds estimate category size from secondary data. BioNixus triangulates tenders, branch-level procurement interviews, and hospital laboratory respondents so QC and immunohematology chapters reflect how NUPCO, EKAP, and private chains actually buy — including bundle, reagent-rental, and substitution rules that do not appear in revenue tables.',
+  },
+  {
+    question: 'When should a diagnostics sponsor brief primary research in KSA or Türkiye?',
+    answer:
+      'Brief primary research when launch or tender strategy depends on account behaviour — for example, post-NUPCO award share shifts, CBAHI accreditation-driven QC upgrades, Turkish FX-driven reagent contracts, or immunohematology automation bids. BioNixus scopes Phase 1 quantitative branches first, then optional Phase 2 procurement-director depth when tender logic must be explained, not inferred.',
+  },
 ];
 
 /** @deprecated Use CLINICAL_DIAGNOSTICS_PATH — redirect target for legacy URL */

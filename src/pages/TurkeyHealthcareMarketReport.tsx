@@ -62,7 +62,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-21',
     mainEntityOfPage: 'https://www.bionixus.com/turkey-healthcare-market-report',
   },
   {
@@ -77,7 +77,7 @@ const jsonLd = [
     countryName: "Turkey",
     marketSlug: "turkey",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: "2026-12-21",
   })
 ];
 
@@ -133,6 +133,11 @@ const TurkeyHealthcareMarketReport = () => (
               <Link to="/market-research-healthcare" className="text-primary hover:underline font-medium">healthcare market research services</Link>. For therapy-segmented demand and access analysis, see our{' '}
               <Link to="/pharmaceutical-therapy-areas" className="text-primary hover:underline font-medium">pharmaceutical therapy-area coverage</Link>. For TITCK registration steps and a Turkey pharma company directory, see{' '}
               <Link to="/blog/turkey-pharmaceutical-market-2026-titck-top-companies" className="text-primary hover:underline font-medium">Turkey Pharmaceutical Market 2026: Size, TITCK &amp; Top Companies</Link>.
+              Teams expanding from Turkey into the Gulf should also read our{' '}
+              <Link to="/market-research-gcc" className="text-primary hover:underline font-medium">market research GCC hub</Link>{' '}
+              and{' '}
+              <Link to="/turkey-medical-devices-market-report" className="text-primary hover:underline font-medium">Turkey medical devices market report</Link>{' '}
+              for TİTCK–SFDA registration sequencing and tender-aware sizing.
             </p>
             <ReportMidPageCta config={REPORT_CONVERSION} className="mt-8" />
           </div>

@@ -105,7 +105,7 @@ const jsonLd = [
     url: PAGE_URL,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-21',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'BioNixus' },
   },
@@ -201,6 +201,7 @@ export default function UsaPharmaceuticalMarketResearch() {
           { href: '#access-pathway', label: 'Access pathway' },
           { href: '#stakeholders', label: 'Stakeholders' },
           { href: '#services', label: 'Services' },
+          { href: '#launch-lifecycle', label: 'Launch & lifecycle' },
           { href: `#${faqSectionId}`, label: 'FAQ' },
         ]}
         faq={{
@@ -334,6 +335,36 @@ export default function UsaPharmaceuticalMarketResearch() {
             <HealthcareNavCard to="/healthcare-market-research/services/kol-mapping" title="KOL mapping and advisory boards" description="Influence mapping across US AMCs, NCI cancer centres, and specialty society advisory structures." />
             <HealthcareNavCard to="/services/market-access" title="Payer and PBM research" description="Interviews with PBM medical directors, Medicare plan directors, and commercial pharmacy directors." />
             <HealthcareNavCard to="/usa-healthcare-market-report" title="HEOR and market access evidence" description="PRO development, cost-effectiveness strategy, and pre-ICER research for US access dossiers." />
+          </div>
+        </ReportPremiumSection>
+
+        <ReportPremiumSection
+          id="launch-lifecycle"
+          title="US pharmaceutical launch and lifecycle research programmes"
+          countryName="United States"
+          marketSlug="usa"
+        >
+          <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <p>
+              US pharmaceutical market research spans pre-launch positioning, access negotiation, and mature-brand
+              defence. Pre-launch teams brief message and segmentation studies with KOL advisory boards tied to FDA
+              label claims. Launch teams add PBM-facing evidence on budget impact and step-therapy positioning. Mature
+              brands use ATU waves, loss-of-exclusivity scenarios, and biosimilar defence research when interchangeable
+              products enter hospital and retail channels.
+            </p>
+            <p>
+              BioNixus keeps each programme anchored to one decision — formulary tier, P&amp;T listing, medical narrative,
+              or account prioritisation — so medical, access, and commercial leads receive a single evidence pack rather
+              than disconnected survey tabs. Cross-link to{' '}
+              <Link to="/healthcare-market-research-usa" className="text-primary font-medium hover:underline">
+                healthcare market research USA
+              </Link>{' '}
+              for payer-wide programmes, or{' '}
+              <Link to="/hcp-atu-study" className="text-primary font-medium hover:underline">
+                HCP ATU studies
+              </Link>{' '}
+              when prescribing and awareness tracking is the core KPI.
+            </p>
           </div>
         </ReportPremiumSection>
 
