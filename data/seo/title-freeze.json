@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11",
+  "generatedAt": "2026-12-21",
   "source": "data/gsc/current-week/Pages.csv",
   "minImpressions": 100,
   "freezeWeeks": 8,
@@ -819,10 +819,10 @@
     },
     "/iqvia-alternative": {
       "impressions": 3608,
-      "frozenAt": "2026-12-10",
+      "frozenAt": "2026-12-21",
       "override": {
         "title": "IQVIA Alternatives & Competitors: Primary Research 2026",
-        "description": "IQVIA alternatives and competitors compared for pharma: keep syndicated audits for sizing; brief BioNixus for Middle East HCP fieldwork. 127 studies in 2026."
+        "description": "IQVIA alternatives and companies like IQVIA compared: keep syndicated Rx feeds for sizing; brief BioNixus for account-level HCP fieldwork in GCC, USA and MENA. 127 studies in 2026."
       }
     },
     "/italy-medical-devices-market-report": {
