@@ -112,6 +112,21 @@ const faqItems = [
     answer:
       'Yes. Qatar modules can run standalone or with comparable UAE, Saudi Arabia, or Kuwait cells using consistent instruments for regional portfolio committees.',
   },
+  {
+    question: 'How does Hamad Medical Corporation (HMC) procurement shape Qatar uptake after MoPH registration?',
+    answer:
+      'MoPH marketing authorisation does not automatically place a product on HMC formularies or hospital protocols. Centralised committees, therapeutic class reviews, and budget cycles can delay initiation even when private hospitals move faster. BioNixus maps which HMC versus private accounts will drive first revenue, how medical-policy language is framed, and where prior authorisation friction appears — so forecasts separate regulatory approval from institutional adoption.',
+  },
+  {
+    question: 'Does BioNixus research Qatar National Health Strategy 2023–2030 priorities for innovators?',
+    answer:
+      'Yes. We align qualitative depth with declared national priorities — chronic disease, cancer care, rare disease, digital health — and test whether physician and payer stakeholders see new therapies as filling a named strategic gap or competing for the same budget envelope. That lens helps medical and access teams position value for institutional buyers rather than repeating global value dossiers that do not reference Qatar’s public-sector planning.',
+  },
+  {
+    question: 'How does Sidra Medicine influence rare-disease and paediatric adoption in Qatar?',
+    answer:
+      'Sidra Medicine concentrates subspecialist referral volume for paediatric and women’s health programmes that spill into adult transition pathways. BioNixus interviews Sidra-affiliated investigators, hospital pharmacists, and referring physicians so launch teams understand when MoPH registration will convert into protocol adoption — especially for rare oncology, metabolic, and gene-therapy assets where HMC and Sidra committees overlap.',
+  },
 ];
 
 const geoPoints = [

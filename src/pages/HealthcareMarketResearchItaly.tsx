@@ -48,6 +48,21 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does BioNixus align Italian research with AIFA CTS and CPR timelines?',
+    answer:
+      'AIFA’s CTS benefit classification and CPR price negotiation often run on fixed calendar windows that do not wait for a sponsor’s global launch narrative. BioNixus scopes Italian modules so physician adoption barriers, comparator positioning, and budget-impact assumptions are field-ready before CTS dossier cut-offs and CPR negotiation rounds — rather than delivering qualitative colour after listing decisions are already framed.',
+  },
+  {
+    question: 'Does BioNixus cover Italian biosimilar switching and regional SSR uptake?',
+    answer:
+      'Yes. National AIFA PFN listing does not guarantee uniform uptake when regional SSR formularies, nota limitative, or hospital-group tender rules delay initiation. We measure prescriber confidence in switching, pharmacist substitution behaviour, and Lombardia/Lazio/Veneto-specific access friction so medical and access teams can separate national approval success from regional revenue risk.',
+  },
+  {
+    question: 'Can BioNixus support CE-marked medical device launches under the Italian hospital procurement calendar?',
+    answer:
+      'Yes. Device uptake depends on regional SSR tender windows, IRCCS committee review, and AIFA-adjacent reimbursement quirks for high-cost technologies. We recruit hospital procurement, clinical engineering, and specialist users so device forecasts align with Italian purchasing calendars — not only CE certification status.',
+  },
 ];
 
 const jsonLd = [
