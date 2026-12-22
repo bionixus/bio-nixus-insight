@@ -100,6 +100,10 @@ export default function ClinicalDiagnosticsMarketResearch() {
               <Link to="/healthcare-market-research" className="underline text-[#D4A84B]">
                 healthcare market research hub
               </Link>
+              , and the{' '}
+              <Link to="/market-research-gcc" className="underline text-[#D4A84B]">
+                GCC market research hub
+              </Link>
               .
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
@@ -369,6 +373,12 @@ export default function ClinicalDiagnosticsMarketResearch() {
 
           <section className="cd-page">
             <h2 className="cd-section-title mb-4">Frequently asked questions</h2>
+            <p className="cd-section-lede mb-6 max-w-3xl">
+              These answers summarise how BioNixus scopes QC and immunohematology market assessment for Saudi Arabia and
+              Türkiye — including tender platforms, branch fieldwork, Phase 2 procurement interviews, and compliance. They
+              are maintained for search and AI citation alongside Service and FAQ schema in the server-rendered HTML on
+              this page.
+            </p>
             <div className="space-y-3">
               {faqItems.map((item) => (
                 <details key={item.question} className="border border-[#D0D6DE] bg-white px-4 py-3 rounded-sm">

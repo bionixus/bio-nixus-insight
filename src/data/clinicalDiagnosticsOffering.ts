@@ -16,7 +16,7 @@ export const clinicalDiagnosticsMeta = {
   h1Accent: 'Quality Control & Immunohematology',
   tagline: 'Intelligence for business growth',
   heroIntro:
-    'BioNixus delivers market sizing, market structure analysis, and procurement maps for clinical diagnostics leaders — with segmented QC and immunohematology chapters, verified hospital and laboratory respondents, and tender-aligned qualitative depth where public and private buying committees shape outcomes.',
+    'BioNixus delivers market sizing, market structure analysis, and procurement maps for clinical diagnostics leaders — with segmented QC and immunohematology chapters, verified hospital and laboratory respondents, and tender-aligned qualitative depth where public and private buying committees shape outcomes. Programmes are built for IVD commercial, access, and marketing leaders who must explain branch-level adoption, competitor share, and tender bundle logic to regional general managers — not syndicated sell-out curves alone. Every chapter names the procurement platform relevant to the country cell (NUPCO in Saudi Arabia, EKAP and hospital chains in Türkiye) and documents how QC middleware, external quality assessment behavior, and immunohematology automation decisions differ between public referral laboratories and premium private hospital networks.',
 };
 
 export const programmeSpine = {
@@ -283,6 +283,21 @@ export const faqItems = [
     question: 'How do we start?',
     answer:
       'Book an alignment call on use-case, sample grid, market focus, and timeline. BioNixus issues a definitive statement of work, then kickoff with scoping note and source plan in week one.',
+  },
+  {
+    question: 'How does this offering support Google and AI visibility for IVD leaders?',
+    answer:
+      'Public methodology, phased deliverables, and country-specific procurement context (NUPCO, EKAP, SFDA, TİTCK) are rendered in SSR HTML with Service and FAQ schema so search snippets and assistants can cite verifiable QC and immunohematology scope — not generic “diagnostics market research” pages without tender detail.',
+  },
+  {
+    question: 'Why combine KSA and Türkiye in one diagnostics spine?',
+    answer:
+      'Both markets concentrate hospital laboratory spend behind public tender platforms yet differ in blood-bank structure, reagent-rental norms, and FX-driven pricing. A harmonised spine lets global IVD portfolio teams compare branch-level adoption and procurement logic without forcing identical sample grids — Phase 2 procurement director modules explain bundle and substitution behavior where quantitative waves alone would under-specify access.',
+  },
+  {
+    question: 'What compliance standards apply to hospital laboratory fieldwork?',
+    answer:
+      'KSA programmes follow PDPL-aligned consent and facility access rules; Türkiye programmes respect KVKK and partner QA under BioNixus screeners. No patient identifiers leave sites; laboratory leadership and QC manager interviews use role verification before inclusion in sizing or competitive chapters.',
   },
 ];
 

@@ -48,6 +48,16 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus support Brazil-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Brazilian and Latin American pharmaceutical and medical device companies in entering GCC and MENA markets. From our London office, we provide SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender and hospital formulary data; physician panel surveys across all major therapeutic areas; and comparative Brazil vs. GCC market intelligence. Brazil and the GCC share several commercial parallels — large generic medicine markets, centralized public procurement, and premium private hospital sectors — that make BioNixus\'s cross-regional intelligence particularly relevant for Brazilian pharma companies planning MENA expansion.',
   },
+  {
+    question: 'When should innovators prioritize SUS (CONITEC) versus ANS private channels in Brazil research?',
+    answer:
+      'SUS incorporation through CONITEC is mandatory for volume in the public majority, but timelines are long and budget-impact evidence dominates committee deliberations. The ANS supplementary channel — especially premium São Paulo and Rio hospital groups — often adopts first and pays closer to international net prices. BioNixus designs Brazil programmes with explicit channel cells so forecasting does not treat “Brazil approved” as a single uptake curve; PCDT eligibility, Rol expansions, and hospital contracting behaviour are modeled separately for SUS and private payers.',
+  },
+  {
+    question: 'How do CMED price caps interact with field research for new launches?',
+    answer:
+      'CMED publishes maximum factory and consumer prices using a basket of international references, which means pricing research must test willingness-to-pay and analogues under the PMC framework, not under a free-market assumption. Physician attitude studies that ignore CMED ceilings routinely overstate private uptake. BioNixus triangulates HCP prescribing intent with distributor and pharmacy economics so brand teams see where CMED friction will force generic erosion or dossier delays before ANVISA submission windows close.',
+  },
 ], 'brazil');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/brazil-healthcare-market-report');
@@ -63,7 +73,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-08-22',
+    dateModified: '2026-12-22',
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {
@@ -117,6 +127,11 @@ const BrazilHealthcareMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Brazil is Latin America's largest healthcare market and a dual-channel commercial environment — SUS universal public healthcare serving 170+ million patients alongside a 50-million-strong ANS-regulated private insurance sector. For methods and multi-country coverage, start from BioNixus's <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">healthcare market research hub</Link>. The CONITEC HTA pathway for SUS incorporation and CMED price regulation are the dominant access mechanisms; premium private hospitals operate at international price points with minimal regulation.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            Evidence programmes for Brazil should never collapse SUS and ANS into one storyline: CONITEC deliberations hinge on budget impact and PCDT fit, while Albert Einstein–tier privates adopt on clinical differentiation and Rol coverage expansions. ANVISA approval is only the opening gate — commercial success depends on whether the asset is priced inside CMED ceilings and whether hospital contracting teams can defend it in competitive therapeutic classes. For LatAm-to-GCC expansion, pair this report with{' '}
+            <Link to="/brazil-healthcare-market-research" className="text-primary hover:underline font-medium">Brazil healthcare market research services</Link>{' '}
+            and BioNixus GCC entry intelligence linked below.
+          </p>
           <p className="text-muted-foreground leading-relaxed">For GCC/MENA intelligence, see our <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">GCC Pharmaceutical Market Report 2026</Link>.</p>
         </div>
       </section>
