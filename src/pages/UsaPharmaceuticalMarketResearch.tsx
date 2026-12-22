@@ -61,6 +61,16 @@ const faqItems = [
     answer:
       'Yes. US modules can run standalone or with comparable cells in the UK, Germany, France, Brazil, Saudi Arabia, or UAE using consistent instruments — enabling global portfolio committees to benchmark US market dynamics against international markets with one research partner.',
   },
+  {
+    question: 'When should US launch teams brief primary research instead of syndicated Rx data?',
+    answer:
+      'Syndicated audits answer national share and trend; they rarely explain PBM prior-auth friction, IRA Maximum Fair Price exposure, or why a community oncology group chose a competitor. Brief BioNixus when the committee owns a formulary, negotiation, or sequencing decision within the next two quarters — especially for biologics, GLP-1 franchises, or IRA-selected molecules where payer behavior moved faster than claims feeds.',
+  },
+  {
+    question: 'Does BioNixus publish pricing for US pharmaceutical studies on this page?',
+    answer:
+      'No rate card — scope drives investment. Focused US physician quant waves often start in the low-to-mid five figures USD; mixed-method access programmes with PBM mapping and KOL depth run higher. BioNixus scopes to one decision per phase so sponsors avoid unfocused multi-audience fieldwork; proposal turnaround is typically 48 hours once objectives, audience, and timeline are defined via the contact form.',
+  },
 ];
 
 const geoPoints = [
@@ -105,7 +115,7 @@ const jsonLd = [
     url: PAGE_URL,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-05',
+    dateModified: '2026-12-22',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: { '@type': 'Organization', '@id': ORG_ID, name: 'BioNixus' },
   },
@@ -201,6 +211,7 @@ export default function UsaPharmaceuticalMarketResearch() {
           { href: '#access-pathway', label: 'Access pathway' },
           { href: '#stakeholders', label: 'Stakeholders' },
           { href: '#services', label: 'Services' },
+          { href: '#ira-syndicated-bridge', label: 'IRA & primary evidence' },
           { href: `#${faqSectionId}`, label: 'FAQ' },
         ]}
         faq={{
@@ -335,6 +346,25 @@ export default function UsaPharmaceuticalMarketResearch() {
             <HealthcareNavCard to="/services/market-access" title="Payer and PBM research" description="Interviews with PBM medical directors, Medicare plan directors, and commercial pharmacy directors." />
             <HealthcareNavCard to="/usa-healthcare-market-report" title="HEOR and market access evidence" description="PRO development, cost-effectiveness strategy, and pre-ICER research for US access dossiers." />
           </div>
+        </ReportPremiumSection>
+
+        <ReportPremiumSection id="ira-syndicated-bridge" title="IRA, syndicated data, and primary US pharma evidence" variant="cream" countryName="United States" marketSlug="usa">
+          <div className="space-y-4 text-muted-foreground leading-relaxed">
+            <p>
+              The first IRA Maximum Fair Price cohort reshaped 2026 contracting for ten high-spend Medicare Part D
+              medicines. Syndicated claims show the shock after it lands; primary research shows which medical directors
+              will defend placement, which PBMs will tighten step therapy, and which community accounts still have
+              switching headroom before budgets reset.
+            </p>
+            <p>
+              BioNixus designs US pharmaceutical modules around those forward-looking questions: pre-negotiation payer
+              depth, HCP message testing under new co-pay assumptions, and hospital P&amp;T simulations for products with
+              overlapping Part B and Part D utilization. Outputs feed brand, access, and policy teams from the same
+              evidence pack — structured for leadership readouts and FAQ-rich HTML so Google and AI assistants can cite
+              verifiable US payer mechanics instead of generic “market research” blurbs.
+            </p>
+          </div>
+          <ReportMidPageCta config={conversionConfig} className="mt-8" />
         </ReportPremiumSection>
 
         <RelatedPages currentSlug="united-states" relatedCountries={['uk', 'germany']} relatedTherapies={['oncology', 'immunology']} />

@@ -47,6 +47,16 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus serve Turkey-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Turkish pharmaceutical and medical device companies in expanding into GCC and MENA markets. Turkey\'s pharma industry (including major exporters such as Abdi İbrahim, Eczacıbaşı, Zentiva Turkey) has natural market connections to MENA. BioNixus provides SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender intelligence; physician panel surveys; and comparative Turkey vs. GCC market intelligence. Turkey\'s medical device and pharmaceutical manufacturers — particularly generic and biosimilar producers — have significant commercial opportunities in GCC markets where BioNixus provides the access intelligence needed.',
   },
+  {
+    question: 'How does SGK exchange-rate linkage affect pharmaceutical pricing research in Turkey?',
+    answer:
+      'SGK resets manufacturer ceiling prices on a scheduled cycle tied to EUR and USD reference baskets, so a commercial model that looked viable in January can be underwater after the next Ministry of Finance notification. Research for Turkey therefore needs both prescriber demand signals and payer affordability stress tests — not a static “price corridor” copied from EU5. BioNixus models SGK reference-price mechanics alongside hospital private-insurance supplements and out-of-pocket pharmacy tiers so launch and access teams see where margin pressure will hit before TİTCK listing is filed.',
+  },
+  {
+    question: 'Where should global teams start Turkey fieldwork: Istanbul, Ankara, or Aegean hubs?',
+    answer:
+      'Istanbul and Ankara concentrate tertiary referrals, SGK contracting offices, and medical-tourism-heavy private hospitals, while Izmir and the Aegean coast anchor export-oriented manufacturers and high outpatient volume. Oncology, rare disease, and advanced therapy work usually requires named specialists at university hospitals in the megacities; chronic therapies with heavy retail pharmacy share need Aegean and Marmara sampling in parallel. BioNixus sizes cells by therapy and channel rather than reporting one national average, which keeps Turkey–GCC crossover briefs comparable for portfolio committees.',
+  },
 ], 'turkey');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/turkey-healthcare-market-report');
@@ -62,7 +72,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-22',
     mainEntityOfPage: 'https://www.bionixus.com/turkey-healthcare-market-report',
   },
   {
@@ -117,6 +127,11 @@ const TurkeyHealthcareMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Turkey is the largest healthcare market between Europe and the GCC — a 87-million-population market with near-universal SGK coverage, EMA-aligned regulation, and the world's fourth-largest medical tourism sector. Its position at the Europe-MENA crossroads creates natural strategic relevance for pharmaceutical companies managing multi-regional portfolios.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            For primary research, Turkey behaves like two markets in one file: SGK’s SUT-driven hospital channel, where step therapy and reimbursement notes gate volume, and a fast-growing private-insurance tier that can adopt novel biologics and devices months earlier than the public formulary. TİTCK registration reciprocity with EMA reduces regulatory duplication for EU-origin assets, but SGK price revisions and mandatory generic substitution still compress margins — so evidence plans must pair clinical adoption work with payer stress tests. Teams expanding from Turkey into the Gulf should read this briefing alongside our{' '}
+            <Link to="/healthcare-market-research/turkey" className="text-primary hover:underline font-medium">Turkey healthcare market research hub</Link>{' '}
+            and the GCC pages linked below.
+          </p>
           <p className="text-muted-foreground leading-relaxed">For GCC/MENA intelligence, see our <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">GCC Pharmaceutical Market Report 2026</Link>.</p>
         </div>
       </section>

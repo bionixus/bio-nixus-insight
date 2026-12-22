@@ -48,6 +48,16 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How do regional SSR formularies affect Italian launch sequencing?',
+    answer:
+      'National AIFA Class A listing is necessary but not sufficient: Lombardia, Lazio, Veneto, and Emilia-Romagna can impose PT Regionali, hospital-specific restrictions, or delayed uptake despite PFN inclusion. BioNixus maps SSR payer interviews and hospital formulary checks in parallel with HCP work so access teams see the second-layer barriers that syndicated EU5 trackers miss.',
+  },
+  {
+    question: 'Can BioNixus support AIFA CPR and CTS evidence planning before negotiation?',
+    answer:
+      'Yes. Teams approaching CTS innovation classification or CPR price negotiation need Italian clinician and payer narratives on comparators, unmet need, and budget impact framed in AIFA language. BioNixus runs pre-CTS qualitative depth, nota limitativa impact scans, and IRCCS KOL mapping so medical and access functions share one evidence storyline before formal HTA clocks start.',
+  },
 ];
 
 const jsonLd = [
