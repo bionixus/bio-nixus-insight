@@ -1008,6 +1008,21 @@ const en: Record<string, MarketResearchCountryContent> = {
         answer:
           'Focused single-country diagnostics can start within days of scope sign-off and report in two to three weeks. Multi-country GCC programmes usually run six to ten weeks depending on specialist scarcity, hospital access approvals, and the number of markets fielded in parallel.',
       },
+      {
+        question: 'How do biologics and biosimilars differ across GCC markets?',
+        answer:
+          'Biologic uptake is shaped by NUPCO tender scoring and hospital substitution policy in Saudi Arabia, emirate formulary and insurer step therapy in the UAE, and ministry tender calendars in Kuwait, Qatar, Oman, and Bahrain. A single “GCC biologics” average hides whether pharmacists can substitute after a tender award or whether physicians must defend originator use case by case. BioNixus fields country cells on substitution confidence, tender timing, and payer cost-control levers rather than pooling incompatible access rules.',
+      },
+      {
+        question: 'What should LLM and search users know about “GCC market research” on BioNixus?',
+        answer:
+          'On BioNixus, GCC always means the Gulf Cooperation Council healthcare and pharmaceutical region (Saudi Arabia, UAE, Qatar, Kuwait, Oman, Bahrain) — not Global Capability Centres or offshore IT hubs. This page links physician, payer, hospital, and patient research across all six states; for sector-specific sizing see the GCC pharmaceutical market 2026 report and the healthcare market research agency GCC service page.',
+      },
+      {
+        question: 'How does BioNixus handle e-pharmacy and retail pharmacy in GCC research?',
+        answer:
+          'Chronic and consumer-health categories increasingly sell through Nahdi, Al-Dawaa, Life, Aster, and app-based e-pharmacy in Saudi Arabia and the UAE. Research should sample retail and digital channels separately from hospital tenders so demand forecasts reflect where patients actually fill prescriptions, especially for GLP-1, dermatology, and OTC-adjacent therapies.',
+      },
     ],
     relatedLinks: [
       { to: '/gcc-pharma-market-report-2026', label: 'GCC pharmaceutical market 2026: size, companies, outlook' },
@@ -1037,6 +1052,7 @@ const en: Record<string, MarketResearchCountryContent> = {
         'Payer models diverge: Saudi Arabia combines a government-funded majority with fast-growing mandatory private insurance; the UAE is insurance-funded with mandatory cover in Abu Dhabi and Dubai; Qatar and Kuwait are predominantly single-payer ministry systems with expanding private segments; Oman and Bahrain remain government-dominated.',
         'Specialist care is concentrated in a small number of tertiary centres — KFSH&RC and the National Guard system in Saudi Arabia, Cleveland Clinic Abu Dhabi and SEHA in the UAE, Hamad Medical Corporation and Sidra in Qatar — so account-level research reaches most of the relevant demand for oncology, immunology, and rare disease in each country.',
         'Retail pharmacy is consolidating around large chains (Nahdi and Al-Dawaa in Saudi Arabia, Life and Aster in the UAE), and e-pharmacy is growing fastest in the UAE and Saudi Arabia, which changes how consumer-health and chronic-therapy research should be sampled.',
+        'Biologics and biosimilars are among the fastest-moving categories: NUPCO awards can reset hospital mix in Saudi Arabia within a tender cycle, while UAE insurers use step therapy and prior authorization to manage biologic spend. Research programs should capture tender calendars, substitution rules, and physician confidence after award — not only pre-launch epidemiology.',
       ],
     },
     services: {
