@@ -1724,6 +1724,26 @@ const STATIC_PAGE_FILES = {
   '/pharmaceutical-market-research-jordan': ['src/pages/JordanPharmaceuticalMarketResearch.tsx'],
   '/pharmaceutical-market-research-india': ['src/pages/IndiaPharmaceuticalMarketResearch.tsx'],
   '/brazil-healthcare-market-research': ['src/pages/BrazilHealthcareMarketResearch.tsx'],
+  '/market-research-gcc': ['src/pages/MarketResearchGcc.tsx', 'src/data/marketResearchCountryContent.ts'],
+  '/healthcare-market-research-china': ['src/pages/HealthcareMarketResearchChina.tsx'],
+  '/healthcare-market-research-south-korea': ['src/pages/HealthcareMarketResearchSouthKorea.tsx'],
+  '/healthcare-market-research-usa': ['src/pages/HealthcareMarketResearchUsa.tsx'],
+  '/healthcare-market-research/therapy/cardiovascular': [
+    'src/pages/healthcare-research/TherapyPage.tsx',
+    'src/data/seo/therapyExpandedPageContent.ts',
+  ],
+  '/healthcare-market-research/therapy/digital-health': [
+    'src/pages/healthcare-research/TherapyPage.tsx',
+    'src/data/seo/therapyExpandedPageContent.ts',
+  ],
+  '/healthcare-market-research/therapy/neurology-cns': [
+    'src/pages/healthcare-research/TherapyPage.tsx',
+    'src/data/seo/therapyExpandedPageContent.ts',
+  ],
+  '/healthcare-market-research/therapy/dermatology': [
+    'src/pages/healthcare-research/TherapyPage.tsx',
+    'src/data/seo/therapyExpandedPageContent.ts',
+  ],
   '/egypt-healthcare-market-research': ['src/pages/HealthcareMarketResearchInEgypt.tsx'],
   '/healthcare-market-research-india': ['src/pages/HealthcareMarketResearchIndia.tsx'],
   '/insights/top-market-research-companies-india-2026': ['src/pages/TopMarketResearchCompaniesIndia2026.tsx'],
@@ -2233,6 +2253,21 @@ async function main() {
     [`${BASE}/fr/bionixus-market-research-middle-east`]: '2026-10-27',
     [`${BASE}/zh/bionixus-market-research-middle-east`]: '2026-10-27',
     [`${BASE}/quantitative-healthcare-market-research`]: '2026-10-27',
+    [`${BASE}/market-research-gcc`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research-bahrain`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research-south-korea`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research-china`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research-usa`]: '2026-12-14',
+    [`${BASE}/brazil-healthcare-market-research`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research/therapy/cardiovascular`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research/therapy/digital-health`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research/therapy/neurology-cns`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research/therapy/dermatology`]: '2026-12-14',
+    [`${BASE}/healthcare-market-research-italy`]: '2026-12-15',
+    [`${BASE}/healthcare-market-research-new-zealand`]: '2026-12-15',
+    [`${BASE}/uae-pharmaceutical-market-research`]: '2026-12-15',
+    [`${BASE}/turkey-healthcare-market-report`]: '2026-12-15',
+    [`${BASE}/brazil-healthcare-market-report`]: '2026-12-15',
   };
   for (const [loc, floor] of Object.entries(lastmodFloor)) {
     const meta = finalUrls.get(loc);
