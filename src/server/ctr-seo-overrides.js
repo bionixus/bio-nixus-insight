@@ -149,9 +149,10 @@ export const CTR_SEO_BY_PATH = {
   },
   '/iqvia-alternative': {
     // 10 Dec 2026: GSC 11 Nov–8 Dec. "iqvia competitors" and "iqvia alternatives" lost clicks after the singular Middle East title. Restore plural query match. No Ranked/#1.
+    // 23 Dec 2026: "bionixus alternatives" pos ~1.7 with 0% CTR — explicit brand + competitor intent in snippet.
     title: 'IQVIA Alternatives & Competitors: Primary Research 2026',
     description:
-      'IQVIA alternatives and competitors compared for pharma: keep syndicated audits for sizing; brief BioNixus for Middle East HCP fieldwork. 127 studies in 2026.',
+      'IQVIA alternatives & BioNixus as agile competitor for GCC and global primary research — syndicated audits for sizing, named HCP fieldwork from $20k. Compare Kantar, Ipsos.',
   },
   '/blog/healthcare-overview-egypt-market-2026': {
     // GSC 17 Sep–14 Oct 2026: 1,838 impr, pos 3.05, 0.27% CTR — keep H1 meaning, rewrite snippet.

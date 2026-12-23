@@ -62,7 +62,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: '2026-12-23',
     mainEntityOfPage: 'https://www.bionixus.com/turkey-healthcare-market-report',
   },
   {
@@ -117,7 +117,20 @@ const TurkeyHealthcareMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Turkey is the largest healthcare market between Europe and the GCC — a 87-million-population market with near-universal SGK coverage, EMA-aligned regulation, and the world's fourth-largest medical tourism sector. Its position at the Europe-MENA crossroads creates natural strategic relevance for pharmaceutical companies managing multi-regional portfolios.</p>
-          <p className="text-muted-foreground leading-relaxed">For GCC/MENA intelligence, see our <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">GCC Pharmaceutical Market Report 2026</Link>.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            SGK reference pricing tracks EU5 corridors while TİTCK still expects CTD-quality dossiers and Turkish-language pharmacovigilance — exchange-rate resets can erode margins overnight, so access teams model FX scenarios alongside clinical value. Medical tourism volumes from Iraq, Libya, and the Gulf mean Istanbul private hospitals sometimes adopt devices and molecules before provincial SGK hospitals, which is why Turkey research must split Istanbul premium centres from Anatolian public pathways.
+          </p>
+          <p className="text-muted-foreground leading-relaxed">
+            For GCC/MENA intelligence, see our{' '}
+            <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">
+              GCC pharmaceutical market report 2026
+            </Link>{' '}
+            and{' '}
+            <Link to="/healthcare-market-research-turkey" className="text-primary hover:underline font-medium">
+              healthcare market research in Turkey
+            </Link>
+            .
+          </p>
         </div>
       </section>
               <MarketIntelligenceSections marketSlug="turkey" countryName="Turkey" variant="healthcare" />

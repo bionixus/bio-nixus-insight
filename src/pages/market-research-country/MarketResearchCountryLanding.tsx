@@ -13,6 +13,7 @@ import {
   DirectoryOutlineLink,
   DirectorySection,
 } from '@/components/seo/DirectoryPremium';
+import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
 import { buildBreadcrumbSchema, buildFAQSchema } from '@/lib/seo/schemas';
 import {
   getMarketResearchCountryContent,
@@ -222,6 +223,19 @@ export default function MarketResearchCountryLanding({
                 )}
               </p>
             ) : null}
+            {contentKey === 'gcc' && (
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                Compare syndicated auditors with our{' '}
+                <Link to="/iqvia-alternative" className="text-primary underline font-medium">
+                  IQVIA alternatives guide
+                </Link>{' '}
+                and the{' '}
+                <Link to="/insights/top-market-research-companies-gcc-2026" className="text-primary underline font-medium">
+                  top market research companies in the GCC (2026)
+                </Link>{' '}
+                — then return here to scope a six-country BioNixus programme.
+              </p>
+            )}
             {showEgyptBofuCta ? (
               <p className="mt-4 text-muted-foreground leading-relaxed">
                 {isRtl ? (
@@ -258,6 +272,35 @@ export default function MarketResearchCountryLanding({
             </>
           }
         />
+
+        {contentKey === 'gcc' ? (
+          <section className="section-padding pt-0">
+            <div className="container-wide max-w-4xl mx-auto">
+              <GeoLLMAnswerBlock
+                question="What is market research in the GCC for pharma and healthcare?"
+                answer="Market research in the GCC is primary evidence work across Saudi Arabia, the UAE, Qatar, Kuwait, Oman, and Bahrain — sizing, physician and payer interviews, hospital procurement intelligence, and pricing research aligned to SFDA, NUPCO, MOHAP, and emirate insurers."
+                points={[
+                  {
+                    title: 'Six markets, one reference-price chain',
+                    description:
+                      'Saudi SFDA pricing typically anchors later Gulf listings; studies model the cascade before launch sequence is fixed.',
+                  },
+                  {
+                    title: 'Bilingual field teams',
+                    description:
+                      'BioNixus fields Arabic–English programmes from Al Khobar, Dubai, and Cairo with verified hospital rosters instead of generic panels.',
+                  },
+                  {
+                    title: 'IQVIA-alternative positioning',
+                    description:
+                      'Syndicated audits size the market; BioNixus delivers named-specialist primary research when access and tender decisions matter.',
+                  },
+                ]}
+                summary="Use the country pages below for regulator detail, or request a scoped GCC proposal from BioNixus."
+              />
+            </div>
+          </section>
+        ) : null}
 
         <DirectoryJumpNav
           items={[
