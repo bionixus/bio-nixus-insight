@@ -63,7 +63,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-08-22',
+    dateModified: '2026-12-23',
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {
@@ -117,7 +117,20 @@ const BrazilHealthcareMarketReport = () => (
             </div>
           </div>
           <p className="text-muted-foreground leading-relaxed mb-4">Brazil is Latin America's largest healthcare market and a dual-channel commercial environment — SUS universal public healthcare serving 170+ million patients alongside a 50-million-strong ANS-regulated private insurance sector. For methods and multi-country coverage, start from BioNixus's <Link to="/healthcare-market-research" className="text-primary hover:underline font-medium">healthcare market research hub</Link>. The CONITEC HTA pathway for SUS incorporation and CMED price regulation are the dominant access mechanisms; premium private hospitals operate at international price points with minimal regulation.</p>
-          <p className="text-muted-foreground leading-relaxed">For GCC/MENA intelligence, see our <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">GCC Pharmaceutical Market Report 2026</Link>.</p>
+          <p className="text-muted-foreground leading-relaxed mb-4">
+            ANVISA registration, CMED price caps, and CONITEC incorporation evidence remain the three gates multinational manufacturers rehearse before allocating LATAM field budgets. Private hospital groups in São Paulo and Rio de Janeiro often adopt innovative devices years ahead of SUS listings — segmentation between SUS, supplementary private insurance, and out-of-pocket premium care is therefore mandatory in any Brazil sizing model, not an optional appendix.
+          </p>
+          <p className="text-muted-foreground leading-relaxed">
+            For GCC/MENA intelligence, see our{' '}
+            <Link to="/gcc-pharma-market-report-2026" className="text-primary hover:underline font-medium">
+              GCC pharmaceutical market report 2026
+            </Link>{' '}
+            and the{' '}
+            <Link to="/brazil-medtech-market-research" className="text-primary hover:underline font-medium">
+              Brazil MedTech market research
+            </Link>{' '}
+            programme page.
+          </p>
         </div>
       </section>
               <MarketIntelligenceSections marketSlug="brazil" countryName="Brazil" variant="healthcare" />

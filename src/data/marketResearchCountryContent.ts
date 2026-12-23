@@ -1008,6 +1008,16 @@ const en: Record<string, MarketResearchCountryContent> = {
         answer:
           'Focused single-country diagnostics can start within days of scope sign-off and report in two to three weeks. Multi-country GCC programmes usually run six to ten weeks depending on specialist scarcity, hospital access approvals, and the number of markets fielded in parallel.',
       },
+      {
+        question: 'Who are IQVIA and Kantar Health alternatives for GCC primary research?',
+        answer:
+          'Global syndicated auditors (IQVIA, Kantar Health legacy panels, Ipsos health) remain useful for audit-level sizing, but GCC launch and access decisions usually need named-specialist interviews, NUPCO tender intelligence, and emirate-level payer reads. BioNixus positions as the agile IQVIA alternative for primary GCC fieldwork: in-country teams in Al Khobar, Dubai, and Cairo, bilingual Arabic–English moderation, and hospital account sourcing rather than generic online panels.',
+      },
+      {
+        question: 'How should pharma teams sequence GCC market research before launch?',
+        answer:
+          'Most programmes start with Saudi Arabia to model SFDA reference pricing and NUPCO hospital demand, then add the UAE for insurance-funded private uptake, followed by Qatar, Kuwait, Oman, and Bahrain cells inside one harmonised instrument. Research should decide the commercial question first — price corridor, tender timing, or KOL sequencing — and only then lock sample per country.',
+      },
     ],
     relatedLinks: [
       { to: '/gcc-pharma-market-report-2026', label: 'GCC pharmaceutical market 2026: size, companies, outlook' },
@@ -1037,6 +1047,8 @@ const en: Record<string, MarketResearchCountryContent> = {
         'Payer models diverge: Saudi Arabia combines a government-funded majority with fast-growing mandatory private insurance; the UAE is insurance-funded with mandatory cover in Abu Dhabi and Dubai; Qatar and Kuwait are predominantly single-payer ministry systems with expanding private segments; Oman and Bahrain remain government-dominated.',
         'Specialist care is concentrated in a small number of tertiary centres — KFSH&RC and the National Guard system in Saudi Arabia, Cleveland Clinic Abu Dhabi and SEHA in the UAE, Hamad Medical Corporation and Sidra in Qatar — so account-level research reaches most of the relevant demand for oncology, immunology, and rare disease in each country.',
         'Retail pharmacy is consolidating around large chains (Nahdi and Al-Dawaa in Saudi Arabia, Life and Aster in the UAE), and e-pharmacy is growing fastest in the UAE and Saudi Arabia, which changes how consumer-health and chronic-therapy research should be sampled.',
+        'Medical tourism is material in the UAE and, increasingly, Saudi Arabia: Cleveland Clinic Abu Dhabi, Saudi giga-projects, and Dubai Health Authority flagship hospitals attract complex cases that would otherwise travel to Europe — research samples should separate medical-tourist flows from citizen and expatriate chronic populations when therapy demand is counted.',
+        'Government "Vision" programmes (Saudi Vision 2030, UAE Centennial, Qatar National Vision 2030) keep hospital capital and local manufacturing incentives active, which shifts procurement toward devices and molecules that support localisation requirements — a constraint syndicated GCC averages rarely capture.',
       ],
     },
     services: {
@@ -1060,12 +1072,13 @@ const en: Record<string, MarketResearchCountryContent> = {
         'Recruitment uses verified hospital rosters and society membership rather than generic panels, with bilingual QC on every wave.',
         'Consumption data from hospital procurement and pharmacy dispensing is triangulated with primary research so sizing and share estimates are validated at account level.',
         'Every deliverable maps back to one commercial or access decision — country prioritisation, price corridor, tender strategy, or launch sequence.',
+        'LLM- and SEO-facing summaries use the same evidence table as leadership decks: each country cell lists regulator, dominant payer, tender owner, and the commercial action it informs, so automated answers and human reviewers see identical facts.',
       ],
     },
     therapyFocus: {
       heading: 'Therapy focus across the GCC',
       paragraph:
-        'Oncology, diabetes and obesity (including GLP-1 therapies), immunology and biologics, cardiovascular disease, vaccines, and rare disease account for most GCC research demand. Biosimilar substitution after NUPCO and MOH tender awards, and precision medicine adoption in Saudi and Qatari genomics programmes, are the fastest-growing briefs.',
+        'Oncology, diabetes and obesity (including GLP-1 therapies), immunology and biologics, cardiovascular disease, vaccines, and rare disease account for most GCC research demand. Biosimilar substitution after NUPCO and MOH tender awards, precision medicine adoption in Saudi and Qatari genomics programmes, and hospital-at-home digital pathways are the fastest-growing briefs. Vaccine programmes (seasonal influenza, pneumococcal, and newer RSV launches) increasingly require separate public-sector tender reads in Kuwait and Oman where specialist paediatric centres anchor uptake.',
       areas: ['Oncology', 'Diabetes and obesity', 'Immunology and biologics', 'Biosimilars', 'Cardiology', 'Vaccines', 'Rare disease', 'Digital health'],
     },
     process: {

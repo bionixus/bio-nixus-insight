@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { SEOHead } from '@/components/seo/SEOHead';
 import { BreadcrumbNav } from '@/components/seo/BreadcrumbNav';
 import { FAQSection } from '@/components/healthcare-research/FAQSection';
+import { GeoLLMAnswerBlock } from '@/components/seo/GeoLLMAnswerBlock';
 import { buildBreadcrumbSchema } from '@/lib/seo/schemas';
 import { getStandaloneReportConfig } from '@/data/reportConversionConfig';
 import { MarketIntelligenceSections } from '@/components/market-intelligence';
@@ -17,8 +18,21 @@ import {
 import { ReportPremiumHero } from '@/components/report-premium';
 import { finalizeStandaloneMedDeviceFaqs } from '@/data/standaloneCountryReportContent';
 
+const PAGE_MODIFIED = '2026-12-23';
+
+function SegmentRow({ segment, share, note }: { segment: string; share: string; note: string }) {
+  return (
+    <tr className="border-b border-border last:border-b-0">
+      <td className="py-3 pl-4 pr-4 text-sm text-foreground font-medium">{segment}</td>
+      <td className="py-3 px-4 text-sm text-muted-foreground">{share}</td>
+      <td className="py-3 pl-4 pr-4 text-sm text-muted-foreground leading-relaxed">{note}</td>
+    </tr>
+  );
+}
+
 const breadcrumbItems = [
   { name: 'Home', href: '/' },
+  { name: 'Healthcare Market Research', href: '/healthcare-market-research' },
   { name: 'UK Medical Devices Market Report', href: '/uk-medical-devices-market-report' },
 ];
 
@@ -47,6 +61,16 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneMedDeviceFaqs([
     question: 'How does BioNixus serve UK-based medical device companies expanding to MENA?',
     answer: 'BioNixus\'s London office serves as the commercial intelligence hub for UK and European medical device companies expanding into GCC and MENA markets. We provide MOHAP (UAE), SFDA (Saudi Arabia), HMC (Qatar), and GCC-wide regulatory pathway intelligence; hospital procurement research at major GCC accounts; distributor network mapping; and primary research with biomedical engineers, procurement managers, and clinical specialists across the region. BioNixus connects UK medtech expertise with the GCC\'s rapidly growing hospital and medtech demand.',
   },
+  {
+    question: 'How does the MHRA Innovative Devices Access Pathway (IDAP) work?',
+    answer:
+      'IDAP pairs accelerated MHRA assessment with parallel NHS England engagement so novel devices can generate real-world evidence while pursuing UKCA certification. It is conceptually similar to pharmaceutical ILAP but device-specific. Manufacturers use IDAP when standard Notified Body timelines would delay NHS uptake; success still requires NHS Supply Chain or trust-level procurement acceptance for volume revenue.',
+  },
+  {
+    question: 'What is the difference between NHS Supply Chain and devolved nation procurement?',
+    answer:
+      'NHS Supply Chain manages framework agreements for English acute trusts, but Scotland (NSS), Wales (NWSSP), and Northern Ireland (BSO) operate separate aggregation models. A device on an English framework is not automatically listed in Edinburgh or Belfast — regional field plans must reflect four procurement regimes plus private hospital groups (HCA, Spire, Nuffield, Ramsay).',
+  },
 ], 'uk');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/uk-medical-devices-market-report');
@@ -62,7 +86,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-05-27',
+    dateModified: PAGE_MODIFIED,
     mainEntityOfPage: 'https://www.bionixus.com/uk-medical-devices-market-report',
   },
   {
@@ -77,7 +101,7 @@ const jsonLd = [
     countryName: "United Kingdom",
     marketSlug: "uk",
     publishedDate: "2026-05-27",
-    modifiedDate: "2026-05-27",
+    modifiedDate: PAGE_MODIFIED,
   })
 ];
 
@@ -106,6 +130,32 @@ const UkMedicalDevicesMarketReport = () => (
           ]}
         />
       <ReportContentWithAside config={REPORT_CONVERSION}>
+        <section className="section-padding pb-0" id="geo-answer">
+          <div className="container-wide max-w-4xl mx-auto">
+            <GeoLLMAnswerBlock
+              question="How big is the UK medical devices market in 2026?"
+              answer="The UK medical devices market is approximately GBP 12–13 billion (USD 15–16 billion) in 2026, growing near 5.5% CAGR, combining NHS Supply Chain procurement with premium private hospital capital spending."
+              points={[
+                {
+                  title: 'UKCA and MHRA',
+                  description:
+                    'Great Britain requires UKCA marking and MHRA device registration post-Brexit; Northern Ireland continues CE acceptance under the Windsor Framework.',
+                },
+                {
+                  title: 'NHS Supply Chain frameworks',
+                  description:
+                    'Category towers cover imaging, IVD, orthopaedics, and cardiovascular — framework inclusion drives English NHS volume.',
+                },
+                {
+                  title: 'IDAP early access',
+                  description:
+                    'MHRA\'s Innovative Devices Access Pathway accelerates novel technologies alongside NHS evidence collection.',
+                },
+              ]}
+              summary="BioNixus connects UK medtech intelligence with GCC hospital procurement programmes from its London hub."
+            />
+          </div>
+        </section>
         <section className="section-padding bg-cream-dark" id="executive-summary">
         <div className="container-wide max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">Executive Summary</h2>
@@ -123,6 +173,35 @@ const UkMedicalDevicesMarketReport = () => (
       </section>
 
         <MarketIntelligenceSections marketSlug="uk" countryName="United Kingdom" variant="medical-devices" />
+        <section className="section-padding bg-cream-dark" id="market-segments">
+          <div className="container-wide max-w-4xl mx-auto">
+            <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">
+              UK Medical Device Market Segments 2026
+            </h2>
+            <p className="text-muted-foreground leading-relaxed mb-6">
+              NHS England spends concentrate in IVD, cardiovascular implants, diagnostic imaging, orthopaedics, and surgical robotics, while private hospitals adopt premium capital faster — both channels matter for share models.
+            </p>
+            <div className="overflow-x-auto rounded-xl border border-border bg-white shadow-sm">
+              <table className="w-full text-left">
+                <thead>
+                  <tr className="border-b-2 border-primary/20 bg-primary/5">
+                    <th className="py-3 pl-4 pr-4 text-sm font-semibold text-foreground">Segment</th>
+                    <th className="py-3 px-4 text-sm font-semibold text-foreground">Relative weight</th>
+                    <th className="py-3 pl-4 pr-4 text-sm font-semibold text-foreground">Key drivers</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <SegmentRow segment="In vitro diagnostics" share="Largest NHS spend category" note="Molecular, POCT, and lab automation renewal cycles" />
+                  <SegmentRow segment="Cardiovascular devices" share="High-value structural growth" note="CRM, electrophysiology, TAVR — aging population and NHS waiting-list pressure" />
+                  <SegmentRow segment="Diagnostic imaging" share="Major capital renewal" note="MRI/CT/ultrasound replacements tied to NHS capital programmes" />
+                  <SegmentRow segment="Orthopaedics" share="Elective recovery volume" note="Hip/knee robotics and trauma fixation across trusts" />
+                  <SegmentRow segment="Surgical robotics" share="Premium hospital growth" note="da Vinci and competitive platforms in NHS and private centres" />
+                  <SegmentRow segment="Digital health & remote monitoring" share="Fastest policy tailwind" note="NHS virtual wards and RPM pilots expanding reimbursable digital pathways" />
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
       <section className="section-padding" id="regulatory">
         <div className="container-wide max-w-4xl mx-auto">
           <h2 className="text-2xl md:text-3xl font-display font-semibold text-foreground mb-6">UK Medical Device Regulatory Framework 2026</h2>
