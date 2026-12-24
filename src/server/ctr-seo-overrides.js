@@ -151,7 +151,7 @@ export const CTR_SEO_BY_PATH = {
     // 10 Dec 2026: GSC 11 Nov–8 Dec. "iqvia competitors" and "iqvia alternatives" lost clicks after the singular Middle East title. Restore plural query match. No Ranked/#1.
     title: 'IQVIA Alternatives & Competitors: Primary Research 2026',
     description:
-      'IQVIA alternatives and competitors compared for pharma: keep syndicated audits for sizing; brief BioNixus for Middle East HCP fieldwork. 127 studies in 2026.',
+      'Companies like IQVIA compared for pharma and medtech: keep syndicated audits for sizing; brief BioNixus for HCP fieldwork, hospital procurement & GCC access. 127 studies in 2026.',
   },
   '/blog/healthcare-overview-egypt-market-2026': {
     // GSC 17 Sep–14 Oct 2026: 1,838 impr, pos 3.05, 0.27% CTR — keep H1 meaning, rewrite snippet.
@@ -183,9 +183,16 @@ export const CTR_SEO_BY_PATH = {
       "Brazil's healthcare and pharmaceutical market in 2026 — market size, ANVISA regulation, top companies and forecast. By Bionixus.",
   },
   '/gcc-medical-devices-market-report': {
-    title: 'GCC Medical Devices Market 2026: $9.0B Size & Forecast',
+    // GSC 12–24 Dec 2026: 6,337 impr @ pos ~58, 0% CTR — add “market report” + procurement hook for device-intent queries.
+    title: 'GCC Medical Devices Market Report 2026: $9.0B Size & Forecast',
     description:
-      'GCC medical devices market $9.0B in 2026 → $16.2B by 2035 (6.7% CAGR). Saudi & UAE share, IVD, hospital procurement & SFDA/MOHAP pathways — BioNixus.',
+      'GCC medical devices market report: $9.0B in 2026, $16.2B by 2035. Saudi & UAE IVD share, NUPCO hospital procurement, SFDA/MOHAP registration steps — by BioNixus.',
+  },
+  '/uk-medical-devices-market-report': {
+    // GSC: 2,496 impr @ pos ~70, 0% CTR — fix truncated React meta; match UKCA/MHRA/NHS query intent.
+    title: 'UK Medical Devices Market Report 2026: UKCA, MHRA & NHS Procurement',
+    description:
+      'UK medical devices market ~£12.5B in 2026. UKCA marking, MHRA registration, NHS Supply Chain frameworks, IDAP access and private hospital adoption — BioNixus report.',
   },
   '/gcc-pharmaceutical-market-research': {
     title: 'GCC Biologics & Generic Injectables Market 2026 | BioNixus',

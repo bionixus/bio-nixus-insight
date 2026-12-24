@@ -41,11 +41,11 @@ const GCC_DEVICES_SIZE = {
 
 const PAGE_PATH = '/gcc-medical-devices-market-report';
 const PAGE_URL = `https://www.bionixus.com${PAGE_PATH}`;
-const DATE_MODIFIED = '2026-08-18';
+const DATE_MODIFIED = '2026-12-24';
 
-const SEO_TITLE = 'GCC Medical Devices Market 2026: $9.0B Size & Forecast';
+const SEO_TITLE = 'GCC Medical Devices Market Report 2026: $9.0B Size & Forecast';
 const SEO_DESCRIPTION =
-  'GCC medical devices market $9.0B in 2026 → $16.2B by 2035 (6.7% CAGR). Saudi & UAE share, IVD, hospital procurement & SFDA/MOHAP pathways — BioNixus.';
+  'GCC medical devices market report: $9.0B in 2026, $16.2B by 2035. Saudi & UAE IVD share, NUPCO hospital procurement, SFDA/MOHAP registration steps — by BioNixus.';
 
 const breadcrumbItems = [
   { name: 'Home', href: '/' },
