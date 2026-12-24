@@ -58,6 +58,16 @@ const faqItems = [
     answer:
       'Yes. US modules can run with comparable cells in the UK, EU5 (Germany, France, Italy, Spain), Brazil, Saudi Arabia, and UAE — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How do US teams choose between IQVIA syndicated data and BioNixus primary research?',
+    answer:
+      'IQVIA, Definitive Healthcare, and Clarivate remain the right tools for national prescription trends, claims extracts, and pipeline dashboards. BioNixus is briefed when the decision is account-level — a named IDN P&T committee, a PBM medical director’s prior-auth criteria, KOL message testing ahead of a launch, or IRA-sensitive pricing research. Affiliates typically keep syndicated contracts and add BioNixus for 3–10 week primary modules rather than replacing enterprise audits.',
+  },
+  {
+    question: 'Which healthcare market research companies serve US pharma and medtech launches in 2026?',
+    answer:
+      'Global agencies (IQVIA, Kantar Health, ZS) deliver syndicated and large-scale custom programmes. Boutique and regional specialists win on speed, therapy focus, or geography. BioNixus competes on agile primary research: IRB-compliant HCP surveys, payer depth interviews, KOL mapping across AMC networks, and international cells that mirror US instruments in the UK, EU5, and GCC — see the USA companies shortlist linked from this page for a buyer-side comparison. Minimum engagement is typically aligned to a single decision-grade module rather than an enterprise audit subscription.',
+  },
 ];
 
 const jsonLd = [
@@ -83,7 +93,7 @@ const jsonLd = [
     url: `https://www.bionixus.com${canonicalPath}`,
     image: 'https://www.bionixus.com/og-image.png',
     datePublished: '2026-06-25',
-    dateModified: '2026-09-27',
+    dateModified: '2026-12-24',
     author: personAuthorJsonLd(PAGE_AUTHOR),
     publisher: {
       '@type': 'Organization',
@@ -368,6 +378,13 @@ export default function HealthcareMarketResearchUsa() {
               Typical US primary programmes run 3–4 weeks for focused HCP waves and 6–10 weeks for mixed-method access
               work including PBM interviews. Custom research from $10,000 to $60,000. Proposal turnaround is typically 48 hours once objectives,
               audience, and geography are defined.
+            </p>
+            <p>
+              For buyers comparing vendors, we publish transparent methodology notes on{' '}
+              <Link to="/methodology" className="text-primary font-medium hover:underline">
+                healthcare market research methodology
+              </Link>{' '}
+              and maintain in-region field teams so US survey instruments stay consistent when parallel research cells run in London, Frankfurt, or Riyadh.
             </p>
           </div>
         </ReportPremiumSection>
