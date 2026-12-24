@@ -26,6 +26,15 @@ export const europeMarketIntelligence: Record<string, MarketIntelligence> = {
       { step: 6, action: "Cancer Drugs Fund (CDF) access (oncology)", body: "NHS England / NICE", timeline: "Conditional approval pending further evidence", notes: "Parallel CDF listing available during uncertain evidence period" },
       { step: 7, action: "Integrated Care Board (ICB) formulary adoption", body: "42 ICBs across England", timeline: "3–12 months post-national recommendation", notes: "Regional variation in adoption speed; Scotland, Wales, Northern Ireland have separate HTA processes" },
     ],
+    deviceRegistrationSteps: [
+      { step: 1, action: "Determine device risk class (UK MDR 2002 / AIMDD)", body: "Manufacturer regulatory affairs", timeline: "Before dossier preparation", notes: "Class I (self-certification), Class IIa/IIb/III require UK Approved Body under UK MDR — separate from EU Notified Bodies for GB market" },
+      { step: 2, action: "Appoint UK Responsible Person and prepare technical documentation", body: "Manufacturer + UK RP", timeline: "2–6 months", notes: "ISO 13485 QMS, clinical evaluation, post-market surveillance plan; Northern Ireland continues CE marking under Windsor Framework" },
+      { step: 3, action: "UK Approved Body assessment (Class IIa and above)", body: "BSI UK, SGS, TÜV SÜD UK, or other UK AB", timeline: "3–12 months by class", notes: "UKCA marking on device and IFU; transitional acceptance of CE marking has been extended for many legacy device lines — check MHRA deadlines" },
+      { step: 4, action: "MHRA device registration on the MHRA device database", body: "MHRA", timeline: "Before UK market placement", notes: "Mandatory registration for all device classes; manufacturer or UK RP submits UK Responsible Person declaration" },
+      { step: 5, action: "NHS Supply Chain or trust procurement evaluation", body: "NHS Supply Chain category towers / individual NHS trusts", timeline: "3–18 months", notes: "Framework inclusion for volume NHS England procurement; Scotland (NSS), Wales (NWSSP), and NI (BSO) operate parallel routes" },
+      { step: 6, action: "Private hospital capital and consumables adoption", body: "HCA UK, Spire, Nuffield, Ramsay procurement", timeline: "2–9 months", notes: "Independent of NHS frameworks; clinical champion and biomedical engineering evaluation for novel capital equipment" },
+      { step: 7, action: "Post-market vigilance and vigilance reporting to MHRA", body: "Manufacturer / UK RP", timeline: "Ongoing", notes: "Serious incident and field-safety-corrective-action reporting; MHRA IDAP may accelerate novel-technology adoption when eligible" },
+    ],
     therapySegments: [
       { area: "Oncology", marketSize2026: "GBP 5.5–6.5B", cagr: "9.5% CAGR", keyDrivers: "Cancer Drugs Fund (CDF) managed access; NCRAS cancer audit data; NHS Long Term Plan oncology investment" },
       { area: "Cardiovascular", marketSize2026: "GBP 3.8–4.5B", cagr: "6% CAGR", keyDrivers: "Statins, ACE inhibitors, NOACs at high volume; TAVI/structural heart devices" },
