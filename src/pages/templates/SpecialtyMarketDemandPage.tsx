@@ -51,6 +51,9 @@ export default function SpecialtyMarketDemandPage({ content }: { content: Specia
     { href: '#research', label: 'Research' },
     { href: '#drivers', label: 'Drivers' },
     { href: '#structure', label: 'Structure' },
+    ...(content.deepDiveSections?.length
+      ? content.deepDiveSections.map((s) => ({ href: `#${s.id}`, label: s.title.split('(')[0].trim().slice(0, 24) }))
+      : []),
     ...(content.signalGrid ? [{ href: '#signals', label: 'Signals' }] : []),
     ...(content.calendarBlocks ? [{ href: '#calendar', label: 'Calendar' }] : []),
     { href: '#audiences', label: 'Audiences' },
@@ -143,6 +146,24 @@ export default function SpecialtyMarketDemandPage({ content }: { content: Specia
             ))}
           </div>
         </DirectorySection>
+
+        {content.deepDiveSections?.map((section) => (
+          <DirectorySection
+            key={section.id}
+            id={section.id}
+            surface="cream"
+            eyebrow="Deep dive"
+            title={section.title}
+          >
+            <div className="space-y-4 max-w-3xl">
+              {section.paragraphs.map((para) => (
+                <p key={para.slice(0, 48)} className="text-muted-foreground leading-relaxed">
+                  {para}
+                </p>
+              ))}
+            </div>
+          </DirectorySection>
+        ))}
 
         {content.signalGrid ? (
           <DirectorySection id="signals" surface="cream" eyebrow="Signals" title={content.signalGrid.heading}>

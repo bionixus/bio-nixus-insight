@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generatedAt": "2026-12-24T04:00:35.974Z",
+    "generatedAt": "2026-12-25T04:11:46.157Z",
     "baseUrl": "https://www.bionixus.com",
     "wordThreshold": 2000,
     "totalAudited": 678,
@@ -844,32 +844,6 @@
       "error": null
     },
     {
-      "pathname": "/pt/bionixus-industries",
-      "url": "https://www.bionixus.com/pt/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/pt/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Pesquisa de mercado em todas as indústrias | BioNixus",
-      "h1": "Uma firma de pesquisa a orientar cada indústria que servimos",
-      "wordCount": 1395,
-      "thin": true,
-      "gap": 605,
-      "error": null
-    },
-    {
-      "pathname": "/es/bionixus-industries",
-      "url": "https://www.bionixus.com/es/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/es/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Investigación de mercado en todas las industrias | BioNixus",
-      "h1": "Una firma de investigación que guía cada industria que servimos",
-      "wordCount": 1376,
-      "thin": true,
-      "gap": 624,
-      "error": null
-    },
-    {
       "pathname": "/fmcg-companies-oman",
       "url": "https://www.bionixus.com/fmcg-companies-oman",
       "finalUrl": "https://www.bionixus.com/fmcg-companies-oman",
@@ -909,6 +883,19 @@
       "error": null
     },
     {
+      "pathname": "/pt/bionixus-industries",
+      "url": "https://www.bionixus.com/pt/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/pt/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Pesquisa de mercado em todas as indústrias | BioNixus",
+      "h1": "Uma firma de pesquisa a orientar cada indústria que servimos",
+      "wordCount": 1326,
+      "thin": true,
+      "gap": 674,
+      "error": null
+    },
+    {
       "pathname": "/ar/insights/top-market-research-companies-egypt-2026",
       "url": "https://www.bionixus.com/ar/insights/top-market-research-companies-egypt-2026",
       "finalUrl": "https://www.bionixus.com/ar/insights/top-market-research-companies-egypt-2026",
@@ -932,6 +919,19 @@
       "wordCount": 1311,
       "thin": true,
       "gap": 689,
+      "error": null
+    },
+    {
+      "pathname": "/es/bionixus-industries",
+      "url": "https://www.bionixus.com/es/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/es/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Investigación de mercado en todas las industrias | BioNixus",
+      "h1": "Una firma de investigación que guía cada industria que servimos",
+      "wordCount": 1307,
+      "thin": true,
+      "gap": 693,
       "error": null
     },
     {
@@ -1026,19 +1026,6 @@
       "error": null
     },
     {
-      "pathname": "/bionixus-industries",
-      "url": "https://www.bionixus.com/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Market Research Across Industries | BioNixus",
-      "h1": "One research firm guiding every industry we serve",
-      "wordCount": 1272,
-      "thin": true,
-      "gap": 728,
-      "error": null
-    },
-    {
       "pathname": "/es/about",
       "url": "https://www.bionixus.com/es/about",
       "finalUrl": "https://www.bionixus.com/es/about",
@@ -1091,19 +1078,6 @@
       "error": null
     },
     {
-      "pathname": "/ru/bionixus-industries",
-      "url": "https://www.bionixus.com/ru/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/ru/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Исследования рынка во всех отраслях | BioNixus",
-      "h1": "Одна исследовательская компания, сопровождающая каждую отрасль, которую мы обслуживаем",
-      "wordCount": 1235,
-      "thin": true,
-      "gap": 765,
-      "error": null
-    },
-    {
       "pathname": "/ar/about",
       "url": "https://www.bionixus.com/ar/about",
       "finalUrl": "https://www.bionixus.com/ar/about",
@@ -1127,6 +1101,19 @@
       "wordCount": 1209,
       "thin": true,
       "gap": 791,
+      "error": null
+    },
+    {
+      "pathname": "/bionixus-industries",
+      "url": "https://www.bionixus.com/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Market Research Across Industries | BioNixus",
+      "h1": "One research firm guiding every industry we serve",
+      "wordCount": 1203,
+      "thin": true,
+      "gap": 797,
       "error": null
     },
     {
@@ -1218,6 +1205,19 @@
       "wordCount": 1168,
       "thin": true,
       "gap": 832,
+      "error": null
+    },
+    {
+      "pathname": "/ru/bionixus-industries",
+      "url": "https://www.bionixus.com/ru/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/ru/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Исследования рынка во всех отраслях | BioNixus",
+      "h1": "Одна исследовательская компания, сопровождающая каждую отрасль, которую мы обслуживаем",
+      "wordCount": 1163,
+      "thin": true,
+      "gap": 837,
       "error": null
     },
     {
@@ -4016,19 +4016,6 @@
       "error": null
     },
     {
-      "pathname": "/bionixus-industries/insights",
-      "url": "https://www.bionixus.com/bionixus-industries/insights",
-      "finalUrl": "https://www.bionixus.com/bionixus-industries/insights",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Global Industry Market Research Insights | BioNixus",
-      "h1": "Global market research across industries",
-      "wordCount": 7750,
-      "thin": false,
-      "gap": -5750,
-      "error": null
-    },
-    {
       "pathname": "/kuwait-market-access-research",
       "url": "https://www.bionixus.com/kuwait-market-access-research",
       "finalUrl": "https://www.bionixus.com/kuwait-market-access-research",
@@ -4065,6 +4052,19 @@
       "wordCount": 7286,
       "thin": false,
       "gap": -5286,
+      "error": null
+    },
+    {
+      "pathname": "/bionixus-industries/insights",
+      "url": "https://www.bionixus.com/bionixus-industries/insights",
+      "finalUrl": "https://www.bionixus.com/bionixus-industries/insights",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Global Industry Market Research Insights | BioNixus",
+      "h1": "Global market research across industries",
+      "wordCount": 6889,
+      "thin": false,
+      "gap": -4889,
       "error": null
     },
     {
@@ -4328,6 +4328,19 @@
       "error": null
     },
     {
+      "pathname": "/uae-influenza-vaccine-report",
+      "url": "https://www.bionixus.com/uae-influenza-vaccine-report",
+      "finalUrl": "https://www.bionixus.com/uae-influenza-vaccine-report",
+      "status": 200,
+      "inSitemap": true,
+      "title": "UAE Influenza Vaccine Market Report 2026 | BioNixus",
+      "h1": "UAE Influenza Vaccine Report 2026: Seasonality, Procurement, Payer Access, and Competitive Landscape",
+      "wordCount": 4777,
+      "thin": false,
+      "gap": -2777,
+      "error": null
+    },
+    {
       "pathname": "/hta-studies-saudi-arabia",
       "url": "https://www.bionixus.com/hta-studies-saudi-arabia",
       "finalUrl": "https://www.bionixus.com/hta-studies-saudi-arabia",
@@ -4338,19 +4351,6 @@
       "wordCount": 4771,
       "thin": false,
       "gap": -2771,
-      "error": null
-    },
-    {
-      "pathname": "/uae-influenza-vaccine-report",
-      "url": "https://www.bionixus.com/uae-influenza-vaccine-report",
-      "finalUrl": "https://www.bionixus.com/uae-influenza-vaccine-report",
-      "status": 200,
-      "inSitemap": true,
-      "title": "UAE Influenza Vaccine Market Report 2026 | BioNixus",
-      "h1": "UAE Influenza Vaccine Report 2026: Seasonality, Procurement, Payer Access, and Competitive Landscape",
-      "wordCount": 4766,
-      "thin": false,
-      "gap": -2766,
       "error": null
     },
     {
@@ -4491,9 +4491,9 @@
       "inSitemap": true,
       "title": "Sweden Healthcare Market Research Report 2026 | BioNixus",
       "h1": "Sweden Healthcare Market Report 2026: TLV Reimbursement, NT-rådet Hospital Drug Recommendations, and Commercial Intelligence",
-      "wordCount": 4245,
+      "wordCount": 4231,
       "thin": false,
-      "gap": -2245,
+      "gap": -2231,
       "error": null
     },
     {
@@ -4634,9 +4634,9 @@
       "inSitemap": true,
       "title": "UK Healthcare Market Research Report 2026 | BioNixus",
       "h1": "UK Healthcare Market Report 2026: NHS Pharmaceutical Market, NICE Access, and Commercial Intelligence",
-      "wordCount": 3779,
+      "wordCount": 3789,
       "thin": false,
-      "gap": -1779,
+      "gap": -1789,
       "error": null
     },
     {
@@ -4894,9 +4894,9 @@
       "inSitemap": true,
       "title": "Qatar Healthcare Market Report 2026 | BioNixus",
       "h1": "Qatar Healthcare Market Report 2026: Pharmaceutical Intelligence, HMC Access, and HTA Landscape",
-      "wordCount": 3344,
+      "wordCount": 3357,
       "thin": false,
-      "gap": -1344,
+      "gap": -1357,
       "error": null
     },
     {
@@ -6200,6 +6200,19 @@
       "error": null
     },
     {
+      "pathname": "/usa-healthcare-market-report",
+      "url": "https://www.bionixus.com/usa-healthcare-market-report",
+      "finalUrl": "https://www.bionixus.com/usa-healthcare-market-report",
+      "status": 200,
+      "inSitemap": true,
+      "title": "USA Healthcare Market Research Report 2026 | BioNixus",
+      "h1": "USA Healthcare Market Report 2026: FDA Approval, Medicare IRA Negotiations, and Commercial Market Intelligence",
+      "wordCount": 2337,
+      "thin": false,
+      "gap": -337,
+      "error": null
+    },
+    {
       "pathname": "/fr/bionixus-market-research-middle-east",
       "url": "https://www.bionixus.com/fr/bionixus-market-research-middle-east",
       "finalUrl": "https://www.bionixus.com/fr/bionixus-market-research-middle-east",
@@ -6275,19 +6288,6 @@
       "wordCount": 2326,
       "thin": false,
       "gap": -326,
-      "error": null
-    },
-    {
-      "pathname": "/usa-healthcare-market-report",
-      "url": "https://www.bionixus.com/usa-healthcare-market-report",
-      "finalUrl": "https://www.bionixus.com/usa-healthcare-market-report",
-      "status": 200,
-      "inSitemap": true,
-      "title": "USA Healthcare Market Research Report 2026 | BioNixus",
-      "h1": "USA Healthcare Market Report 2026: FDA Approval, Medicare IRA Negotiations, and Commercial Market Intelligence",
-      "wordCount": 2323,
-      "thin": false,
-      "gap": -323,
       "error": null
     },
     {
@@ -9660,32 +9660,6 @@
       "error": null
     },
     {
-      "pathname": "/pt/bionixus-industries",
-      "url": "https://www.bionixus.com/pt/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/pt/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Pesquisa de mercado em todas as indústrias | BioNixus",
-      "h1": "Uma firma de pesquisa a orientar cada indústria que servimos",
-      "wordCount": 1395,
-      "thin": true,
-      "gap": 605,
-      "error": null
-    },
-    {
-      "pathname": "/es/bionixus-industries",
-      "url": "https://www.bionixus.com/es/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/es/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Investigación de mercado en todas las industrias | BioNixus",
-      "h1": "Una firma de investigación que guía cada industria que servimos",
-      "wordCount": 1376,
-      "thin": true,
-      "gap": 624,
-      "error": null
-    },
-    {
       "pathname": "/fmcg-companies-oman",
       "url": "https://www.bionixus.com/fmcg-companies-oman",
       "finalUrl": "https://www.bionixus.com/fmcg-companies-oman",
@@ -9725,6 +9699,19 @@
       "error": null
     },
     {
+      "pathname": "/pt/bionixus-industries",
+      "url": "https://www.bionixus.com/pt/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/pt/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Pesquisa de mercado em todas as indústrias | BioNixus",
+      "h1": "Uma firma de pesquisa a orientar cada indústria que servimos",
+      "wordCount": 1326,
+      "thin": true,
+      "gap": 674,
+      "error": null
+    },
+    {
       "pathname": "/ar/insights/top-market-research-companies-egypt-2026",
       "url": "https://www.bionixus.com/ar/insights/top-market-research-companies-egypt-2026",
       "finalUrl": "https://www.bionixus.com/ar/insights/top-market-research-companies-egypt-2026",
@@ -9748,6 +9735,19 @@
       "wordCount": 1311,
       "thin": true,
       "gap": 689,
+      "error": null
+    },
+    {
+      "pathname": "/es/bionixus-industries",
+      "url": "https://www.bionixus.com/es/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/es/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Investigación de mercado en todas las industrias | BioNixus",
+      "h1": "Una firma de investigación que guía cada industria que servimos",
+      "wordCount": 1307,
+      "thin": true,
+      "gap": 693,
       "error": null
     },
     {
@@ -9842,19 +9842,6 @@
       "error": null
     },
     {
-      "pathname": "/bionixus-industries",
-      "url": "https://www.bionixus.com/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Market Research Across Industries | BioNixus",
-      "h1": "One research firm guiding every industry we serve",
-      "wordCount": 1272,
-      "thin": true,
-      "gap": 728,
-      "error": null
-    },
-    {
       "pathname": "/es/about",
       "url": "https://www.bionixus.com/es/about",
       "finalUrl": "https://www.bionixus.com/es/about",
@@ -9907,19 +9894,6 @@
       "error": null
     },
     {
-      "pathname": "/ru/bionixus-industries",
-      "url": "https://www.bionixus.com/ru/bionixus-industries",
-      "finalUrl": "https://www.bionixus.com/ru/bionixus-industries",
-      "status": 200,
-      "inSitemap": true,
-      "title": "Исследования рынка во всех отраслях | BioNixus",
-      "h1": "Одна исследовательская компания, сопровождающая каждую отрасль, которую мы обслуживаем",
-      "wordCount": 1235,
-      "thin": true,
-      "gap": 765,
-      "error": null
-    },
-    {
       "pathname": "/ar/about",
       "url": "https://www.bionixus.com/ar/about",
       "finalUrl": "https://www.bionixus.com/ar/about",
@@ -9943,6 +9917,19 @@
       "wordCount": 1209,
       "thin": true,
       "gap": 791,
+      "error": null
+    },
+    {
+      "pathname": "/bionixus-industries",
+      "url": "https://www.bionixus.com/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Market Research Across Industries | BioNixus",
+      "h1": "One research firm guiding every industry we serve",
+      "wordCount": 1203,
+      "thin": true,
+      "gap": 797,
       "error": null
     },
     {
@@ -10034,6 +10021,19 @@
       "wordCount": 1168,
       "thin": true,
       "gap": 832,
+      "error": null
+    },
+    {
+      "pathname": "/ru/bionixus-industries",
+      "url": "https://www.bionixus.com/ru/bionixus-industries",
+      "finalUrl": "https://www.bionixus.com/ru/bionixus-industries",
+      "status": 200,
+      "inSitemap": true,
+      "title": "Исследования рынка во всех отраслях | BioNixus",
+      "h1": "Одна исследовательская компания, сопровождающая каждую отрасль, которую мы обслуживаем",
+      "wordCount": 1163,
+      "thin": true,
+      "gap": 837,
       "error": null
     },
     {

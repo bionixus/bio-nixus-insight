@@ -711,6 +711,12 @@ export const CTR_SEO_BY_PATH = {
     description:
       '2026 list of FMCG companies in Qatar — Baladna, AMTF, MNCs, and traditional grocers. Account-level research by BioNixus.',
   },
+  '/fmcg-companies-pakistan': {
+    // GSC 25 Dec 2026: "fmcg" pos 7.4 @ 1,299 impr, 0.23% CTR — page-1 generic query; sharpen listicle snippet.
+    title: 'Top FMCG Companies in Pakistan (2026) | Brands & Retail',
+    description:
+      '2026 list of FMCG companies in Pakistan — Nestlé, Unilever, Engro Foods, National Foods, Shan, Mitchells, and modern-trade vs kirana reach. Account-level research by BioNixus.',
+  },
   '/retail-companies-egypt': {
     title: 'Top Retail Companies in Egypt (2026) | Banners + Trade',
     description:

@@ -97,7 +97,7 @@ const jsonLd = [
       logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' },
     },
     datePublished: '2026-07-04',
-    dateModified: '2026-07-04',
+    dateModified: '2026-12-25',
     mainEntityOfPage: CANONICAL,
   },
   {
@@ -117,9 +117,12 @@ const jsonLd = [
     countryName: 'Brazil',
     marketSlug: 'brazil',
     publishedDate: '2026-07-04',
-    modifiedDate: '2026-07-04',
+    modifiedDate: '2026-12-25',
   }),
 ];
+
+const BRAZIL_MR_SEO_DESCRIPTION =
+  'Healthcare market research in Brazil: Portuguese HCP surveys, SUS/CONITEC access evidence, ANS private-sector studies, ANVISA-aligned devices research, and LGPD-compliant patient programmes — BioNixus.';
 
 export default function BrazilHealthcareMarketResearch() {
   return (
@@ -127,7 +130,7 @@ export default function BrazilHealthcareMarketResearch() {
       <Navbar />
       <SEOHead
         title="Healthcare Market Research Company in Brazil | BioNixus"
-        description="BioNixus is a healthcare market research company in Brazil — HCP surveys, KOL mapping, SUS/CONITEC access evidence, ANS private-sector research, and."
+        description={BRAZIL_MR_SEO_DESCRIPTION}
         canonical={CANONICAL}
         jsonLd={jsonLd}
       />
@@ -197,6 +200,9 @@ export default function BrazilHealthcareMarketResearch() {
               </p>
               <p className="text-muted-foreground leading-relaxed mb-4">
                 Primary healthcare market research in Brazil requires LGPD (Lei Geral de Proteção de Dados) compliance for all health data processing and CEP ethics clearance for patient and caregiver research under Resolution CNS 510/2016. BioNixus is a healthcare market research company experienced in Brazil's dual-channel regulatory environment — designing research programs that are legally compliant, scientifically rigorous, and decision-ready for both public and private-sector stakeholders.
+              </p>
+              <p className="text-muted-foreground leading-relaxed mb-4">
+                Fieldwork is scoped to the decision you own: a CONITEC incorporation dossier needs different respondents than an ANS formulary win or a Class III device tender under RDC 751. BioNixus aligns sample frames to São Paulo–Rio prescriber density while weighting Nordeste, Sul, and Centro-Oeste regions when national claims are required — avoiding the common mistake of treating Albert Einstein or Sírio-Libanês preferences as Brazil-wide truth. Oncology, diabetes, immunology, and infectious-disease programmes can run in parallel public and private tracks so brand teams see where SUS volume and ANS margin pull in opposite directions on the same molecule or platform. Deliverables are formatted for Brazilian affiliate medical affairs and global portfolio committees alike.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 For pharmaceutical-specific research, see our{' '}
