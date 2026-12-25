@@ -14,19 +14,19 @@ const sitemap = read('public/sitemap.xml');
 
 const IQVIA_TITLE = 'IQVIA Alternatives & Competitors: Primary Research 2026';
 const IQVIA_DESCRIPTION =
-  'IQVIA alternatives and competitors compared for pharma: keep syndicated audits for sizing; brief BioNixus for Middle East HCP fieldwork. 127 studies in 2026.';
+  'Companies like IQVIA compared for pharma and medtech: keep syndicated audits for sizing; brief BioNixus for HCP fieldwork, hospital procurement & GCC access. 127 studies in 2026.';
 
 describe('Japan, IQVIA alternatives, and China device inlinks (Nov 2026)', () => {
   it('ships the Middle East IQVIA title and keeps 127 studies in 2026', () => {
     const ctr = getCtrSeo('/iqvia-alternative');
     expect(ctr?.title).toBe(IQVIA_TITLE);
     expect(ctr?.description).toBe(IQVIA_DESCRIPTION);
-    expect(ctr!.description).toMatch(/^IQVIA alternatives and competitors/);
+    expect(ctr!.description).toMatch(/^Companies like IQVIA compared/);
     expect(freeze.entries['/iqvia-alternative']?.override).toEqual(ctr);
     const html = read('public/conf/iqvia-alternative.html');
     expect(html).toContain(`<title>${IQVIA_TITLE}</title>`);
     expect(html).toContain(IQVIA_DESCRIPTION);
-    expect(html).toContain('"dateModified":"2026-12-10"');
+    expect(html).toContain('"dateModified":"2026-12-24"');
     expect(html).toContain('127 studies in 2026');
     expect(html).toContain('Scale (2026):</strong> 127 studies');
     expect(html).not.toContain('127 projects in 2025');
@@ -77,7 +77,7 @@ describe('Japan, IQVIA alternatives, and China device inlinks (Nov 2026)', () =>
   });
 
   it('bumps sitemap lastmod for the changed pages', () => {
-    expect(sitemap).toMatch(/\/iqvia-alternative<\/loc>\s*<lastmod>2026-12-10<\/lastmod>/);
+    expect(sitemap).toMatch(/\/iqvia-alternative<\/loc>\s*<lastmod>2026-12-24<\/lastmod>/);
     for (const path of [
       '/insights/top-market-research-companies-japan-2026',
       '/pharmaceutical-companies-japan',
