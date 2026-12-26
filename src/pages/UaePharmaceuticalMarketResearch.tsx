@@ -49,6 +49,11 @@ const faqItems = [
       'Each layer gets its own module. EDE covers federal pricing and registration (transferred from MOHAP, effective December 2025). DHA covers Dubai formularies. DOH covers Abu Dhabi reimbursement, including UPP. MOHAP covers Northern Emirates facilities. Outputs are payer maps, formulary-criteria readouts and pricing research.',
   },
   {
+    question: 'What should pharma teams know about EDE pricing and emirate formulary divergence in 2026?',
+    answer:
+      'With the Emirates Drug Establishment assuming federal drug pricing and registration functions, manufacturers must reconcile EDE circulars with emirate-specific hospital and insurer pathways that still move on different calendars. Dubai DHA and Abu Dhabi DOH (including UPP and mandating rules) can list or restrict products before Northern Emirates MOH facilities align procurement. BioNixus fields payer, pharmacist, and hospital P&T interviews emirate by emirate so access dossiers name the committee that actually gates uptake — not a single “UAE launch” assumption.',
+  },
+  {
     question: 'Do you run patient research in the UAE?',
     answer:
       'Yes. Patient journey studies map diagnosis-to-treatment pathways, switching, adherence and care gaps across public and private settings, in Arabic and English.',

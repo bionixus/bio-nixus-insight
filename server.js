@@ -779,9 +779,12 @@ async function startServer() {
   });
 
   /** 301 cannibal URL — one IQVIA-alternative page. */
-  app.get(['/bionixus-vs-iqvia-mena', '/bionixus-vs-iqvia-mena/'], (_req, res) => {
-    res.redirect(301, '/iqvia-alternative');
-  });
+  app.get(
+    ['/bionixus-vs-iqvia-mena', '/bionixus-vs-iqvia-mena/', '/bionixus-alternatives', '/bionixus-alternatives/'],
+    (_req, res) => {
+      res.redirect(301, '/iqvia-alternative');
+    },
+  );
 
   /** 301 cannibal / alias URLs — one Nielsen-alternative page. */
   app.get(

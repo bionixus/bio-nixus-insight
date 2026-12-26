@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. New Zealand modules can run with comparable cells in the USA, UK, EU5 (Germany, France, Italy, Spain), Canada, Japan, Singapore, South Korea, and Australia — using consistent instruments for global portfolio committees managing multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How does PHARMAC use its nine Factors for Consideration in 2026 listings?',
+    answer:
+      'PHARMAC’s Factors for Consideration remain the statutory decision lens: need, health benefits, costs and savings, suitability, and health sector objectives, weighted for each medicine. In 2026, committees still trade incremental QALYs against fixed pharmaceutical budgets, so manufacturers must show New Zealand–specific epidemiology and utilisation — not imported models alone. Provisional listings, sole-supplier contracts, and biosimilar sole-supply switches can move faster than full schedule changes, which is why launch teams commission parallel HCP and funder interviews before assuming Medsafe approval equals uptake.',
+  },
 ];
 
 const jsonLd = [

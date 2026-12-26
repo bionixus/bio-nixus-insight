@@ -145,6 +145,10 @@ const faqItems = [
     q: '¿Cómo elegir una empresa de investigación de mercado para Argentina?',
     a: 'Los criterios clave incluyen: experiencia con la volatilidad macroeconómica argentina (análisis ajustado por inflación, dinámicas cambiarias); infraestructura de campo local más allá de Buenos Aires; experiencia en la categoría (FMCG, salud o ambos); conocimiento regulatorio si el foco es salud/farma; informes multilingüe (español + inglés); y capacidad de aplicar estándares globales de metodología dentro de los condicionantes locales. BioNixus ofrece metodología global con ejecución en LATAM, con la exclusiva capacidad de cubrir tanto FMCG como salud.',
   },
+  {
+    q: '¿Cómo influyen ANMAT y las obras sociales en la investigación farmacéutica argentina en 2026?',
+    a: 'ANMAT regula registro y farmacovigilancia, pero el acceso comercial depende de inclusiones en el Nomenclador, negociaciones con obras sociales y la estructura de PAMI para cohortes de alto costo. Un estudio de mercado que solo entrevista gerentes de marketing en CABA sin mapear pagadores provinciales suele subestimar fricción de precio y sustitución. BioNixus combina módulos con médicos, farmacias y decisores de cobertura cuando el brief exige lectura real de formulario y no solo share de categoría.',
+  },
 ];
 
 const comparisonCriteria = [
