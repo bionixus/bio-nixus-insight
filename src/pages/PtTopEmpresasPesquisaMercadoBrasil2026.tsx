@@ -166,6 +166,10 @@ const faqItems = [
     q: 'Qual é o tamanho do mercado de pesquisa de mercado no Brasil?',
     a: 'O Brasil é o maior mercado de pesquisa de mercado da América Latina e um dos 10 maiores do mundo, com gastos estimados em pesquisa primária e sindicada de USD 800 milhões a USD 1,2 bilhão anuais. O mercado é liderado por FMCG e bens de consumo, seguido por serviços financeiros, saúde e farmacêutica, tecnologia e telecomunicações, e governo/setor público. O Brasil é também o maior mercado de pesquisa online da América Latina, com alta penetração de smartphones e painéis digitais bem desenvolvidos.',
   },
+  {
+    q: 'Como a LGPD e os dados do setor público afetam briefings de pesquisa no Brasil em 2026?',
+    a: 'A LGPD exige base legal documentada, consentimento informado e minimização de dados pessoais em estudos com consumidores, pacientes e profissionais de saúde — especialmente quando há cruzamento com bases hospitalares ou programas pagos pelo SUS. Briefings que misturam auditoria sindicada com entrevistas identificáveis precisam separar amostras e retenção. A BioNixus projeta roteiros e fluxos de campo em português com trilha de auditoria para equipes farmacêuticas e de FMCG que reportam a comitês globais de privacidade.',
+  },
 ];
 
 const breadcrumbSchema = {

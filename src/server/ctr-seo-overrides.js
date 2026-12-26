@@ -148,10 +148,10 @@ export const CTR_SEO_BY_PATH = {
       'Complete 2026 list of pharmaceutical companies in Canada — Apotex, Bausch, MNCs, wholesalers, Health Canada/CADTH context. Research by BioNixus.',
   },
   '/iqvia-alternative': {
-    // 10 Dec 2026: GSC 11 Nov–8 Dec. "iqvia competitors" and "iqvia alternatives" lost clicks after the singular Middle East title. Restore plural query match. No Ranked/#1.
-    title: 'IQVIA Alternatives & Competitors: Primary Research 2026',
+    // 26 Dec 2026: GSC pos ~8, "bionixus alternatives" pos 1.7 @ 0% CTR — brand + IQVIA cluster in title/description.
+    title: 'BioNixus vs IQVIA: Alternatives & Competitors (2026)',
     description:
-      'IQVIA alternatives and competitors compared for pharma: keep syndicated audits for sizing; brief BioNixus for Middle East HCP fieldwork. 127 studies in 2026.',
+      'Compare BioNixus with IQVIA competitors for pharma: syndicated audits for sizing, BioNixus for GCC/MENA HCP fieldwork without enterprise minimums. 127 studies in 2026.',
   },
   '/blog/healthcare-overview-egypt-market-2026': {
     // GSC 17 Sep–14 Oct 2026: 1,838 impr, pos 3.05, 0.27% CTR — keep H1 meaning, rewrite snippet.
@@ -183,9 +183,14 @@ export const CTR_SEO_BY_PATH = {
       "Brazil's healthcare and pharmaceutical market in 2026 — market size, ANVISA regulation, top companies and forecast. By Bionixus.",
   },
   '/gcc-medical-devices-market-report': {
-    title: 'GCC Medical Devices Market 2026: $9.0B Size & Forecast',
+    title: 'GCC Medical Devices Market Report 2026: Size, SFDA & NUPCO',
     description:
-      'GCC medical devices market $9.0B in 2026 → $16.2B by 2035 (6.7% CAGR). Saudi & UAE share, IVD, hospital procurement & SFDA/MOHAP pathways — BioNixus.',
+      'GCC medical devices market report 2026: $9.0B size, Saudi NUPCO tenders, UAE SFDA/MOHAP, IVD share and hospital procurement forecasts. Primary research by BioNixus.',
+  },
+  '/fmcg-companies-pakistan': {
+    title: 'FMCG Companies in Pakistan 2026: Unilever, Nestlé & Trade',
+    description:
+      'Complete 2026 list of FMCG companies in Pakistan — kiryana trade, masala brands, Unilever Pakistan, Nestlé, Engro Foods and PSQCA context. Research by BioNixus.',
   },
   '/gcc-pharmaceutical-market-research': {
     title: 'GCC Biologics & Generic Injectables Market 2026 | BioNixus',

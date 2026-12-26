@@ -48,6 +48,10 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus support Brazil-based pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Brazilian and Latin American pharmaceutical and medical device companies in entering GCC and MENA markets. From our London office, we provide SFDA (Saudi Arabia), MOHAP (UAE), and GCC-wide regulatory pathway intelligence; NUPCO tender and hospital formulary data; physician panel surveys across all major therapeutic areas; and comparative Brazil vs. GCC market intelligence. Brazil and the GCC share several commercial parallels — large generic medicine markets, centralized public procurement, and premium private hospital sectors — that make BioNixus\'s cross-regional intelligence particularly relevant for Brazilian pharma companies planning MENA expansion.',
   },
+  {
+    question: 'What changed in Brazil CMED pricing and CONITEC timelines for innovative medicines in 2026?',
+    answer: 'Brazil\'s CMED continues semi-annual PMC adjustments tied to reference baskets and currency movements, so launch teams must model private-channel price ceilings separately from SUS incorporation economics. CONITEC remains the SUS gatekeeper for new technologies: dossiers need Brazilian cost-effectiveness and budget-impact evidence, often with INCT-linked clinical centres named in the protocol. In 2026, ANS Rol expansions and judicial health mandates still pull high-cost oncology and rare-disease therapies into supplementary insurance faster than CONITEC national incorporation — creating a split market where premium hospitals adopt before SUS PCDT updates. Fieldwork should map which accounts sit in each channel before assuming national access.',
+  },
 ], 'brazil');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/brazil-healthcare-market-report');
@@ -63,7 +67,7 @@ const jsonLd = [
     author: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com' },
     publisher: { '@type': 'Organization', name: 'BioNixus', url: 'https://www.bionixus.com', logo: { '@type': 'ImageObject', url: 'https://www.bionixus.com/bionixus-logo.webp' } },
     datePublished: '2026-05-27',
-    dateModified: '2026-08-22',
+    dateModified: '2026-12-26',
     mainEntityOfPage: 'https://www.bionixus.com/brazil-healthcare-market-report',
   },
   {

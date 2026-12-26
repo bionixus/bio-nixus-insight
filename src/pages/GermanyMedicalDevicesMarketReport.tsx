@@ -47,6 +47,10 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneMedDeviceFaqs([
     question: 'How does BioNixus support German medtech companies entering the GCC and MENA market?',
     answer: 'BioNixus supports German and European medical device manufacturers in entering and growing in GCC and MENA markets. Our services include: regulatory pathway mapping for SFDA (Saudi Arabia), MOHAP/DHA/DOH (UAE), HMC (Qatar), and all GCC competent authorities; hospital procurement intelligence at Saudi Arabia\'s MOH, NGHA, and private hospital networks; distributor network mapping and evaluation across all six GCC countries plus Egypt; primary research with biomedical engineers and clinical specialists; and comparative Germany vs. GCC commercial strategy analysis. BioNixus operates from London with in-country research teams across the GCC and Egypt.',
   },
+  {
+    question: 'What is the 2026 outlook for German hospital NUB and DRG updates for novel devices?',
+    answer: 'InEK’s annual G-DRG catalog updates continue to reprice procedure bundles that absorb implant and capital-equipment costs, while NUB applications remain the main bridge for robotics, advanced imaging, and high-cost implants before full DRG integration. Hospital CFO scrutiny tightened after multiple years of energy and staffing inflation, so NUB status 1 decisions increasingly require German real-world utilisation and comparator economics, not EU pilot data alone. Field research with hospital biomedical engineering, OR committees, and regional purchasing cooperatives helps medtech teams time capital tenders and outpatient versus inpatient site-of-care shifts.',
+  },
 ], 'germany');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/germany-medical-devices-market-report');

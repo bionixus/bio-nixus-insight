@@ -47,6 +47,10 @@ const REPORT_FAQ_ITEMS = finalizeStandaloneHealthcareFaqs([
     question: 'How does BioNixus serve Indian pharmaceutical companies expanding to MENA?',
     answer: 'BioNixus supports Indian pharmaceutical companies — including major generic manufacturers and innovative biotech companies — in expanding into GCC and MENA markets. Indian generic manufacturers are major suppliers to GCC countries, and SFDA, MOHAP, and GCC regulatory authorities increasingly reference CDSCO and WHO-GMP certification as part of their registration processes. BioNixus provides SFDA tender intelligence, NUPCO formulary data, competitive brand positioning, and physician and pharmacist research across Saudi Arabia, UAE, Kuwait, Qatar, Bahrain, Oman, and Egypt — helping Indian manufacturers optimise their GCC commercial strategies.',
   },
+  {
+    question: 'How do state tender systems and PMRDA reforms affect India pharma access in 2026?',
+    answer: 'Beyond national CDSCO approvals, much Indian volume still flows through state medical services corporations, hospital rate contracts, and Jan Aushadhi/Kendra procurement — each with different lead times and price caps. States are tightening e-tender transparency and local-content preferences for devices and selected formulations, while AB-PMJAY empanelment expands private uptake in districts that historically relied on metro hospitals. Launch models therefore need state-by-state wholesaler, chemist, and hospital-pharmacy fieldwork, not a single “India average” forecast tied only to metro audit panels.',
+  },
 ], 'india');
 
 const REPORT_CONVERSION = getStandaloneReportConfig('/india-healthcare-market-report');

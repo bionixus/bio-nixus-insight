@@ -48,6 +48,11 @@ const faqItems = [
     answer:
       'Yes. Italian modules can run with comparable cells in Germany, France, Spain, and the UK — and beyond to the USA, Canada, Japan, and other markets — using consistent instruments for global portfolio committees managing EU5 and multi-market access strategy from one research partner.',
   },
+  {
+    question: 'How do regional SSR systems in Lombardia and Lazio affect AIFA-listed medicines in 2026?',
+    answer:
+      'National AIFA PFN listing is only the first access gate in Italy. Each of the 20 regional SSR systems can impose additional formulary restrictions, prescribing quotas, or budget ceilings through PT Regionale decisions — Lombardia, Lazio, Veneto and Emilia-Romagna often move first on high-cost oncology and biologics. In 2026, launch teams still see divergence between Northern SSRs that accelerate hospital uptake and Southern regions where hospital commissioning cycles lag. BioNixus maps regional payer committees, IRCCS P&T practice, and community-prescribing limits so access models do not assume uniform Italian uptake after a single national price negotiation.',
+  },
 ];
 
 const jsonLd = [
